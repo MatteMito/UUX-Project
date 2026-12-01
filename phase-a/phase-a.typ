@@ -36,16 +36,14 @@ e Ospedaliere del territorio.
 
 #heading(level: 5, numbering: none, outlined: false)[Descrizione del cliente]
 
-Ente pubblico regionale che coordina i servizi sanitari di tutta
-l’Emilia-Romagna attraverso le Aziende Sanitarie locali
+La Regione coordina i servizi sanitari di tutta l’Emilia-Romagna tramite
+le Aziende Sanitarie locali
 (AUSL Bologna, AUSL Romagna, AUSL Modena, AUSL Parma, AUSL Reggio
-Emilia, AUSL Ferrara e le Aziende Ospedaliero-Universitarie). Il cliente
-ha già una presenza digitale matura e consolidata: gestisce la piattaforma
-web di prenotazione CUPweb, numeri verdi dedicati delle singole AUSL e una rete di sportelli fisici e farmacie
-convenzionate (FarmaCUP). Nel caso progettuale si ipotizza che una società di consulenza UX presenti
-a un system integrator una proposta per conto di Lepida. Questa cornice definisce il destinatario e
-le ragioni dell'investimento; non descrive un incarico professionale
-ricevuto dalla Regione.
+Emilia, AUSL Ferrara e le Aziende Ospedaliero-Universitarie). La Regione offre già un servizio digitale consolidato con la piattaforma
+web di prenotazione CUPweb. Dispone anche dei numeri verdi delle singole
+AUSL e di una rete di sportelli e farmacie convenzionate (FarmaCUP). Nel caso progettuale si ipotizza che una società di consulenza UX presenti
+a un system integrator una proposta per conto di Lepida. L'ipotesi permette di individuare il destinatario e le ragioni
+dell'investimento. La Regione non ha conferito un incarico professionale.
 
 #strong[Nome del servizio.] CUPweb (www.cupweb.it), servizio web di prenotazione delle prestazioni
 sanitarie specialistiche della Regione Emilia-Romagna, disponibile
@@ -60,9 +58,9 @@ esterna al perimetro.
 
 #heading(level: 5, numbering: none, outlined: false)[Modalità di accesso al servizio]
 
-Via browser web all’indirizzo www.cupweb.it, tramite credenziali SPID, CIE o credenziali regionali
-CUPweb; consente di prenotare, disdire o modificare visite ed esami per sé
-stessi e per i familiari o assistiti delegati.
+L'utente accede da browser all'indirizzo www.cupweb.it con SPID, CIE o le
+credenziali regionali CUPweb. Può prenotare, disdire o modificare visite ed
+esami per sé e per i familiari o assistiti per cui ha ricevuto una delega.
 
 #heading(level: 5, numbering: none, outlined: false)[Obiettivi della riprogettazione]
 
@@ -94,11 +92,10 @@ linea con i target nazionali di digitalizzazione della sanità pubblica
 
 #heading(level: 5, numbering: none, outlined: false)[Identità del servizio]
 
-Rafforzare la percezione di una sanità pubblica regionale efficiente e
-accessibile, capace di accompagnare i cittadini più fragili nell'uso dei
-servizi. La promessa di una sanità digitale inclusiva deve trovare
-riscontro in percorsi comprensibili, possibilità di recupero e assistenza
-riconoscibile.
+Rafforzare la percezione della sanità pubblica regionale come servizio
+efficiente e accessibile. Per aiutare i cittadini più fragili a usarli, il
+portale deve offrire percorsi chiari, possibilità di recuperare dagli errori
+e assistenza facile da trovare.
 
 #heading(level: 5, numbering: none, outlined: false)[Indicatori di successo]
 
@@ -191,11 +188,11 @@ con l’assistito)]
 #heading(level: 5, numbering: none, outlined: false)[Perché le combinazioni scelte sono più rappresentative, sfidanti
 ed espressive delle altre]
 
-Le combinazioni selezionate mettono a confronto bassa autonomia digitale e
-assistenza competente a distanza: la difficoltà progettuale consiste nel
-ridurre le barriere per il paziente senza perdere la visibilità necessaria
-al caregiver. I dati nazionali sul divario digitale e sul caregiving
-motivano la rilevanza del tema; valori e ambito delle fonti sono riportati nei #link(<doc:a:04a>)[Documento~04a] e #link(<doc:a:04b>)[Documento~04b].
+I segmenti accostano pazienti con bassa autonomia digitale e caregiver in
+grado di aiutarli a distanza. Il progetto deve ridurre le barriere per il
+paziente e permettere al caregiver di seguire la pratica. I dati nazionali
+sul divario digitale e sul caregiving motivano la scelta. Valori e ambito
+delle fonti sono riportati nei #link(<doc:a:04a>)[Documento~04a] e #link(<doc:a:04b>)[Documento~04b].
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto atteso sulla progettazione]
 
@@ -223,10 +220,9 @@ sempre fisicamente presente.
 
 #heading(level: 5, numbering: none, outlined: false)[Motivazione della scelta]
 
-È il segmento più esposto al rischio di esclusione digitale
-nell’accesso ai servizi sanitari essenziali, e quello su
-cui un redesign centrato sulla fiducia e sull’autonomia
-deve dimostrare il maggiore impatto.
+Questo segmento è il più esposto al rischio di esclusione digitale
+nell'accesso ai servizi sanitari essenziali. È il segmento in cui il redesign deve mostrare i maggiori miglioramenti
+in termini di fiducia e autonomia.
 
 // Titolo breve: Statistiche disponibili
 
@@ -402,17 +398,16 @@ rete e distinguere gli episodi ricordati dalle osservazioni dirette.
 
 Le statistiche motivano l'attenzione al divario digitale; i casi di Carla
 e Giorgio illustrano come l'incertezza possa riguardare sia l'accesso sia
-le condizioni della prestazione. L'episodio sul pagamento estende
-l'esplorazione a due decisioni: riconoscere dove si sta proseguendo e
-individuare i dati da inserire.
+le condizioni della prestazione. L'episodio sul pagamento mette in luce altri due passaggi: riconoscere la
+destinazione e individuare i dati da inserire.
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto sulla progettazione]
 
 Per Carla sono pertinenti un accesso a bassa soglia, conferme leggibili e
 recupero guidato dall'errore; per Giorgio, spiegazioni su regime, costo e sede
-consultabili senza perdere le scelte. Nel pagamento occorre inoltre
-spiegare l'eventuale destinazione esterna e aiutare a individuare i dati
-sul documento pertinente, senza presumere che siano tutti sulla ricetta.
+consultabili senza perdere le scelte. Nel percorso di pagamento occorre indicare l'eventuale destinazione esterna
+e mostrare su quale documento cercare ciascun dato. Alcuni dati possono
+trovarsi su documenti diversi dalla ricetta.
 L'assistenza di familiari, farmacia o operatori dovrebbe permettere di
 chiarire il dubbio mantenendo il controllo dell'azione. Queste esigenze
 sono formalizzate nelle raccomandazioni del #link(<doc:a:07>)[Documento~07].
@@ -494,11 +489,11 @@ Silvia riceve le richieste della madre prevalentemente tramite telefonate serali
 
 Racconta di aver provato in passato a guidare la madre al telefono per farle effettuare l’accesso a CUPweb, ma il tentativo è fallito quasi subito a causa della complessità dell’autenticazione SPID e dei messaggi d’errore poco espliciti, costringendo Silvia a riprendere il controllo totale della procedura per esasperazione: "Se ogni volta devo interrompere quello che sto facendo per risolvere un blocco a distanza, finisco per fare tutto io, anche se vorrei che lei mantenesse un minimo di indipendenza."
 
-Per fidarsi e delegare nuovamente, Silvia non chiede che la madre faccia tutto da sola, ma vorrebbe un’interfaccia dotata di passaggi guidati inequivocabili e di una modalità di supervisione o riepilogo: uno strumento che mostri chiaramente alla madre cosa sta confermando e che al contempo notifichi alla figlia l’esito della prenotazione o l’eventuale blocco, senza costringerla a cedere o scambiarsi credenziali personali. Segnala inoltre la difficoltà di gestire le visite periodiche di controllo, lamentando che l’assenza di promemoria integrati obbliga a tenere scadenze sanitarie su agende personali esterne.
+Per fidarsi di nuovo e lasciare alla madre parte del compito, Silvia vorrebbe passaggi guidati e una modalità di supervisione o riepilogo. La madre dovrebbe capire che cosa sta confermando e Silvia dovrebbe ricevere una notifica sull'esito della prenotazione o su un eventuale blocco, senza dover condividere credenziali personali. Silvia segnala anche che, in assenza di promemoria nel portale, deve tenere traccia delle visite periodiche e delle scadenze sanitarie su agende personali.
 
 #heading(level: 4, numbering: none, outlined: false)[Soggetto: Fatima R.]
 
- (35 anni secondo la descrizione dell'intervista; impiegata, convive con il proprio nucleo familiare allargato), rappresenta il ruolo di caregiver convivente che assiste quotidianamente la suocera anziana ipovedente. L'età riportata la colloca fuori dalla fascia target 45-60 anni: il suo contributo va quindi interpretato come caso esplorativo sul ruolo di assistenza, non come copertura anagrafica del segmento.
+Fatima è impiegata e vive con la famiglia allargata. Ogni giorno assiste la suocera, anziana e ipovedente. La descrizione dell'intervista le attribuisce 35 anni, fuori dalla fascia target di 45-60 anni. L'intervista è quindi un caso esplorativo sul ruolo di caregiver convivente.
 
 Fatima gestisce le pratiche sanitarie della famiglia tra gli impegni
 lavorativi e domestici, coordinandosi con il cognato per i trasporti e
@@ -1962,10 +1957,10 @@ conferme condivisibili e alla preparazione dei dati di pagamento.
 
 #heading(level: 3, numbering: none, outlined: false)[Raccomandazioni progettuali preliminari]
 
-Le raccomandazioni traducono l'analisi in direzioni di intervento:
-le raccomandazioni da R-01 a R-06 riprendono i bisogni iniziali e l'assessment; quelle da R-07 a R-09
-rispondono alle criticità delle schede di test; R-10 affronta l'ipotesi
-aggiuntiva sulla preparazione al pagamento.
+Le raccomandazioni da R-01 a R-06 riprendono i bisogni iniziali e
+l'assessment. Quelle da R-07 a R-09 rispondono alle criticità documentate
+nelle schede di test. R-10 riguarda l'ipotesi aggiuntiva sulla preparazione
+al pagamento.
 
 Nel redesign si distinguono due forme di collaborazione:
 

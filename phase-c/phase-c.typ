@@ -11,13 +11,13 @@
 
 #heading(level: 3, numbering: none)[Documento 01: 4.0 Adozione di un modello di progettazione] <doc:c:01>
 
-A partire dagli obiettivi degli utenti emersi nelle Fasi A e B~#cite(<cooperAboutFace2007>), la proposta è stata sviluppata con un processo iterativo~#cite(<iso9241210_2019>). Le scelte progettuali sono organizzate in cinque piani~#cite(<garrettElements2011>).
+La progettazione è partita dagli obiettivi degli utenti emersi nelle Fasi A e B~#cite(<cooperAboutFace2007>). La proposta è stata sviluppata per iterazioni~#cite(<iso9241210_2019>). Le scelte progettuali sono organizzate in cinque piani~#cite(<garrettElements2011>).
 
 #enum(
   [#strong[Strategy Plane:] allinea gli obiettivi del servizio sanitario regionale (riduzione dell'abbandono digitale e inclusione delle fasce fragili) ai bisogni emersi dalle quattro personas: autonomia protetta sul PC di casa per Pina, rapidità di gestione per Elena, trasparenza dei costi per Renato e continuità operativa per Amina.],
   [#strong[Scope Plane:] definisce il perimetro funzionale del portale, affiancando alla navigazione autonoma due modalità di supporto familiare: la #emph[modalità co-pilota] (collaborazione sincrona a distanza) e la #emph[modalità delega] (gestione asincrona per conto dell'assistito).],
-  [#strong[Structure Plane:] organizza l'architettura dell'informazione per compiti utente e modella i flussi di interazione attraverso sei blueprint di struttura.],
-  [#strong[Skeleton Plane:] definisce la gerarchia spaziale e i componenti di navigazione attraverso la suite di diciannove wireframe per computer desktop.],
+  [#strong[Structure Plane:] organizza l'architettura dell'informazione per compiti e descrive i flussi di interazione in sei blueprint di struttura.],
+  [#strong[Skeleton Plane:] definisce la gerarchia spaziale e i componenti di navigazione nei diciannove wireframe per computer desktop.],
   [#strong[Surface Plane:] applica una codifica cromatica coerente, controlli di leggibilità del testo e un linguaggio chiaro privo di burocratismi (#emph[Plain Language]).],
 )
 
@@ -25,7 +25,7 @@ L'architettura combina un approccio #strong[top-down], che deriva le macro-aree 
 
 #heading(level: 4, numbering: none, outlined: false)[Sintesi dei requisiti guida]
 
-La proposta recepisce i requisiti definiti nelle conclusioni di Fase A (da REQ-01 a REQ-10) e nelle schede di Fase B. La tabella seguente riassume le principali scelte progettuali adottate.
+La proposta riprende i requisiti delle conclusioni di Fase A (da REQ-01 a REQ-10) e delle schede di Fase B. La tabella riassume le principali scelte di progetto.
 
 #[#[
 #set text(size: 10pt)
@@ -271,7 +271,7 @@ Il sesto diagramma (Figura~#ref(<fig:bp-06>, supplement: none)) illustra il modu
 
 #heading(level: 4, numbering: none, outlined: false)[Impostazione generale della suite di Wireframe]
 
-La proposta progettuale è rappresentata attraverso diciannove schermate desktop (da WF-01 a WF-19) che traducono visivamente l'architettura dell'informazione e i flussi definiti nei blueprint. Tutte le viste mantengono un'impostazione costante: intestazione superiore con selettore di dimensione del testo e profilo attivo, barra di navigazione globale con le cinque sezioni principali a sinistra e i due comandi di supporto a destra, e una codifica cromatica chiara che distingue le azioni ordinarie e le conferme (verde), i pagamenti pagoPA (blu), le funzioni legate al caregiver (arancione) e i comandi di cancellazione (rosso).
+Le diciannove schermate desktop (da WF-01 a WF-19) mostrano l'architettura dell'informazione e i flussi definiti nei blueprint. In ogni schermata l'intestazione mostra il selettore della dimensione del testo e il profilo attivo. Nella barra di navigazione, le cinque sezioni principali sono a sinistra e i due comandi di supporto a destra. Il verde indica azioni ordinarie e conferme, il blu i pagamenti pagoPA, l'arancione le funzioni per il caregiver e il rosso i comandi di cancellazione.
 
 #heading(level: 4, numbering: none, outlined: false)[Accesso e Cruscotto iniziale (WF-01 e WF-02)]
 
@@ -483,7 +483,7 @@ Il pagamento online e il recupero delle ricevute in CUPweb rinviano a un portale
 #heading(level: 4, numbering: none, outlined: false)[Supporto collaborativo e continuità operativa (novità assenti in CUPweb)]
 
 #block(breakable: false)[
-La proposta HPHP introduce inoltre funzionalità di cooperazione e assistenza #strong[completamente assenti nell'attuale CUPweb]: la #strong[Modalità Co-pilota] (WF-07), che consente la condivisione dello schermo con audio e puntatore remoto del caregiver senza cedere il controllo del mouse; la sezione #strong[Deleghe] (WF-15) per l'operatività trasparente a favore dei familiari assistiti; e il modulo #strong[Salva il tuo punto] (WF-19), che genera un codice temporizzato (24h) per sospendere e riprendere la sessione senza perdere il lavoro svolto.
+HPHP aggiunge tre funzioni di collaborazione e assistenza assenti in CUPweb. In #strong[Modalità Co-pilota] (WF-07), l'utente condivide lo schermo e l'audio. Il caregiver può usare un puntatore remoto e l'utente mantiene il controllo del mouse. La sezione #strong[Deleghe] (WF-15) rende riconoscibili le operazioni svolte per conto dei familiari assistiti. #strong[Salva il tuo punto] (WF-19) genera un codice valido 24 ore per sospendere la sessione e riprenderla senza perdere il lavoro svolto.
 ]
 
 

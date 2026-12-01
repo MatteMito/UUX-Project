@@ -63,21 +63,21 @@
 
 #heading(outlined: false, numbering: none)[Abstract]
 
-Il presente elaborato documenta il progetto #emph[Help People Help People],
-dedicato alla riprogettazione dell'esperienza di prenotazione e disdetta
-sanitaria online su CUPweb della Regione Emilia-Romagna, con il pagamento
-come percorso accessorio. Il redesign privilegia l'uso da computer e prevede
-un adattamento responsive secondario per smartphone. Il lavoro affronta le
-barriere di accesso degli utenti anziani e il ruolo dei caregiver familiari,
-sostenendo l'autonomia dell'anziano senza sostituirla. Interviste qualitative,
-ispezione con linee guida e test preliminari di usabilità su CUPweb e
-MioDottore sono tradotti in requisiti, personas, scenari, architettura
-dell'informazione e in una suite di 19 wireframe. La valutazione combina
-un'ispezione interna con un test del prototipo su cinque partecipanti.
-Sono stati completati 15 compiti su 15. Nei tre partecipanti valutati in
-entrambe le fasi, il SUS medio è passato da 39,17 a 84,17. L'elaborato si articola in ricerca e valutazione del
-servizio, studio di fattibilità, proposta progettuale e valutazione del
-redesign.
+Il progetto #emph[Help People Help People] riprogetta la prenotazione e la
+disdetta online di prestazioni sanitarie su CUPweb, il portale della Regione
+Emilia-Romagna. Il pagamento è un percorso accessorio. Il redesign privilegia
+l'uso da computer e prevede un adattamento responsive secondario per smartphone.
+L'obiettivo è ridurre le barriere di accesso e permettere ai caregiver
+familiari di aiutare gli utenti anziani a mantenere la propria autonomia.
+
+Le interviste qualitative, l'ispezione con linee guida e i test preliminari
+di usabilità su CUPweb e MioDottore hanno orientato i requisiti, le personas,
+gli scenari, l'architettura dell'informazione e i 19 wireframe. La valutazione
+ha combinato un'ispezione interna e un test del prototipo con cinque
+partecipanti, che hanno completato 15 compiti su 15. Nei tre partecipanti
+valutati in entrambe le fasi, il SUS medio è passato da 39,17 a 84,17.
+Il report presenta la ricerca e la valutazione del servizio, lo studio di
+fattibilità, la proposta progettuale e la valutazione del redesign.
 
 // Integrazione dei rami: A/B provengono da phase-b (main 9dd9364);
 // C/D dalla linea phase-c-start (prima del merge: b10d2d6).

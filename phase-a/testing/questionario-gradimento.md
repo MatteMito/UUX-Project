@@ -7,7 +7,7 @@
 **Modalità** ☐ A voce · ☐ Per iscritto\
 **Momento della raccolta** ☐ A fine sessione · ☐ In un ricontatto
 
-Una scheda per partecipante e servizio. [Protocollo di test](protocollo-test-utente.md)
+Compilare una scheda per ogni partecipante e per ogni servizio valutato. [Protocollo di test](protocollo-test-utente.md)
 
 1. **Cosa ti è piaciuto di più di questo strumento?**
 
