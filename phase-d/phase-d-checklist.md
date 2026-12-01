@@ -42,7 +42,7 @@ Per la consegna del gruppo, la Team card compare una sola volta nel Documento 01
 - [x] Motivare l'uso degli stessi partecipanti o di partecipanti diversi.
 - [x] Mantenere un intervallo adeguato tra test ripetuti.
 - [x] Documentare i compiti del redesign e il collegamento con la Fase A.
-- [ ] Chiarire l’interpretazione del confronto sui tempi: T1 comprende il pagamento assistito in D, T3 cambia perimetro e T1/T3 usano Thinking Aloud.
+- [x] Chiarire l’interpretazione del confronto sui tempi: T1 comprende il pagamento assistito in D, T3 cambia perimetro e T1/T3 usano Thinking Aloud.
 - [x] Applicare metriche consolidate.
 - [x] Includere almeno una misura di soddisfazione.
 - [x] Eseguire un pilot del protocollo.
@@ -104,4 +104,4 @@ Il Documento 04 propone una campagna sommativa separata come sviluppo successivo
 - [x] Tabelle quantitative incluse nella documentazione.
 - [ ] Iterazioni motivate dai risultati.
 - [x] Confronto finale con il sistema originale completato.
-- [x] Conclusion card presente con risultati, limiti e lavoro futuro. La verifica sul confronto dei tempi resta aperta.
+- [x] Conclusion card presente con risultati, limiti e lavoro futuro. Il confronto sui tempi è descritto con i limiti di comparabilità dei compiti.

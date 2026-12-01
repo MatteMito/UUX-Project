@@ -72,10 +72,9 @@ sostenendo l'autonomia dell'anziano senza sostituirla. Interviste qualitative,
 ispezione con linee guida e test preliminari di usabilità su CUPweb e
 MioDottore sono tradotti in requisiti, personas, scenari, architettura
 dell'informazione e in una suite di 19 wireframe. La valutazione combina
-un'ispezione interna con un test utente su cinque partecipanti, tre dei quali
-richiamati dalla Fase A: tutti i 15 task sono stati completati con successo,
-il SUS medio passa da 38,75 a 83,00 e il tempo medio di sessione da 09:11 a
-04:08. L'elaborato si articola in ricerca e valutazione del
+un'ispezione interna con un test del prototipo su cinque partecipanti.
+Sono stati completati 15 compiti su 15. Nei tre partecipanti valutati in
+entrambe le fasi, il SUS medio è passato da 39,17 a 84,17. L'elaborato si articola in ricerca e valutazione del
 servizio, studio di fattibilità, proposta progettuale e valutazione del
 redesign.
 

@@ -14,7 +14,7 @@
 
 #heading(level: 2, numbering: none)[5\. Valutazione del progetto]
 
-La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). In primo luogo, un'ispezione interna condotta dal team di valutazione mediante Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) verifica la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità della suite di 19 wireframe (da WF-01 a WF-19). Successivamente, una sessione di User Testing con cinque partecipanti reali (#link(<doc:d:03>)[Documento~03]) ripropone protocollo, compiti e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), per misurare l'efficacia sul campo del redesign. Il #link(<doc:d:04>)[Documento~04] sintetizza gli obiettivi raggiunti, analizza criticamente i problemi residui e formula le raccomandazioni conclusive.
+La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). In primo luogo, un'ispezione interna condotta dal team di valutazione mediante Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) verifica la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità della suite di 19 wireframe (da WF-01 a WF-19). Successivamente, una valutazione di usabilità con cinque partecipanti (#link(<doc:d:03>)[Documento~03]) riprende metodi e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), e adatta i compiti alle funzionalità del prototipo. Il #link(<doc:d:04>)[Documento~04] sintetizza gli obiettivi raggiunti, analizza criticamente i problemi residui e formula le raccomandazioni conclusive.
 
 // --- Card 02a ----------------------------------------------------
 
@@ -79,14 +79,14 @@ La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun pass
   table.hline(stroke: 0.75pt),
 )],
   kind: table,
-  caption: figure.caption(position: top, [Cognitive Walkthrough sul percorso di prenotazione guidata (persona Pina)]),
+  caption: figure.caption(position: top, [Cognitive Walkthrough dei percorsi di prenotazione guidata e disdetta protetta (persona Pina)]),
 ) <tab:d-cw>
 
 La scheda riporta 31 esiti positivi e uno parziale su 32 verifiche. Il team ha segnalato la somiglianza visiva tra gli indicatori di mobilità e i pulsanti di scelta della sede.
 
 #heading(level: 5, numbering: none, outlined: false)[Action Analysis: CUPweb originale vs redesign]
 
-La Tabella~#ref(<tab:d-action-analysis>, supplement: none) confronta il carico procedurale del compito di prenotazione con ricetta elettronica sul portale originale e sul redesign.
+La Tabella~#ref(<tab:d-action-analysis>, supplement: none) confronta il carico procedurale della prenotazione con ricetta elettronica mediante i conteggi dell'ispezione di Fase D. I test preliminari di Fase A si fermavano all'individuazione del percorso di prenotazione (#link(<doc:a:06a>)[Documento~06a]).
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -103,9 +103,9 @@ La Tabella~#ref(<tab:d-action-analysis>, supplement: none) confronta il carico p
     [#strong[Parametro]], [#strong[CUPweb originale]], [#strong[Redesign HPHP]], [#strong[Variazione]],
     table.hline(stroke: 0.45pt + luma(150)),
   ),
-  [Cambi di dominio web], [3], [1 ambiente unico], [−66,7%],
-  [Autenticazioni bloccanti], [Ogni sessione (SPID + OTP)], [1 PIN, valido 30 giorni], [−100%],
-  [Caratteri da digitare], [$>=$ 31], [4 (solo PIN)], [−87,1%],
+  [Domini web coinvolti], [3], [1], [−66,7%],
+  [Accesso nel percorso analizzato], [SPID con OTP], [Inserimento del PIN già attivo], [—],
+  [Caratteri da digitare], [$>=$ 31], [4 (solo PIN)], [Riduzione di almeno l'87,1% circa],
   [Schermate per una visita ricorrente], [8], [3], [−62,5%],
   [Clic per una prenotazione standard], [14], [6], [−57,1%],
   [Condivisione del promemoria], [Non supportata], [1 clic], [Introdotta],
@@ -118,7 +118,7 @@ La Tabella~#ref(<tab:d-action-analysis>, supplement: none) confronta il carico p
 ]
 ]
 
-Il redesign riduce dell'87,1% le digitazioni, perché la ricetta si seleziona dal Fascicolo Sanitario invece di trascrivere le 15 cifre dell'NRE, e del 57,1% i clic, azzerando i salti tra domini diversi che in Fase A avevano compromesso la fiducia (#link(<req:ID-02>)[ID-02]).
+Nel percorso analizzato, i caratteri da digitare passano da almeno 31 a 4 e i clic da 14 a 6 (−57,1%). Il conteggio parte con il PIN già attivo: comprende le quattro cifre dell'accesso abituale, mentre la ricetta si seleziona dal Fascicolo Sanitario. La Fase A documenta tre domini coinvolti (#link(<req:ID-02>)[ID-02]); il flusso del redesign è rappresentato in un unico ambiente.
 
 // --- Card 02b ----------------------------------------------------
 
@@ -153,37 +153,37 @@ Nella scheda di ispezione il codice 1 indica un problema cosmetico e il codice 2
 
 #heading(level: 5, numbering: none, outlined: false)[Valutazione euristica]
 
-La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) sintetizza il grado complessivo di aderenza del prototipo alle 10 euristiche, evidenziando i punti di forza strutturali e le soluzioni incorporate nel design. Il giudizio qualitativo (#emph[Buono] o #emph[Eccellente]) sintetizza l'aderenza a ciascuna euristica.
+La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscontri qualitativi del team per le dieci euristiche.
 
 #figure(
   [#set text(size: 10pt)
 #set par(justify: false)
 #set table.cell(breakable: false)
 #table(
-  columns: (29fr, 14fr, 57fr,),
-  align: (left, center, left,),
+  columns: (27%, 1fr,),
+  align: (left, left,),
   inset: (x: 4pt, y: 3.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
-    [#strong[Euristica]], [#strong[Aderenza]], [#strong[Riscontro nel redesign desktop]],
+    [#strong[Euristica]], [#strong[Riscontro nel redesign desktop]],
     table.hline(stroke: 0.45pt + luma(170)),
     table.hline(stroke: 0.45pt + luma(150)),
   ),
-  [1. Visibilità dello stato del sistema], [Buono], [Stepper a 4 passi, breadcrumb e indicatore del profilo attivo. Solo nel banner di disdetta (WF-14) il momento di invio dell'SMS al caregiver beneficia di un chiarimento esplicito (#link(<req:H-02>)[H-02]).],
-  [2. Corrispondenza con il mondo reale], [Eccellente], [Compiti in linguaggio naturale, bollettino pagoPA riprodotto fedelmente con richiami numerici ai campi (WF-17) e glossa esplicativa per la Libera Professione.],
-  [3. Controllo e libertà dell'utente], [Buono], [Ritorno ai passi precedenti senza perdere le scelte, comando evidente “Termina condivisione” nel Co-pilota (WF-07) e ripensamento di 10 minuti sulla disdetta (WF-14).],
-  [4. Coerenza e standard], [Eccellente], [Codifica cromatica costante: verde per le azioni primarie, blu per i pagamenti, arancione per il caregiver, rosso solo per la disdetta. Il badge statico in WF-05 richiede solo di non apparire cliccabile (#link(<req:H-01>)[H-01]).],
-  [5. Prevenzione degli errori], [Eccellente], [Bersagli ampi, raggruppamento in quartine e convalida sintattica del Codice Avviso pagoPA (WF-17, WF-18), e comandi “Sposta” e “Disdici” nettamente distanziati.],
-  [6. Riconoscimento anziché ricordo], [Eccellente], [Ricette pre-caricate dal Fascicolo, strutture ordinate per distanza e fac-simile annotato pagoPA eliminano ogni trascrizione mnemonica di codici. Il pulsante “Disdici” in WF-12 beneficia di un'ancora visiva in testa alla scheda (#link(<req:H-03>)[H-03]).],
-  [7. Flessibilità ed efficienza d'uso], [Buono], [Prenotazione rapida da cruscotto e delega diretta; con tre o più assistiti le card di WF-15 traggono vantaggio da una vista compatta (#link(<req:H-04>)[H-04]).],
-  [8. Design estetico e minimalista], [Eccellente], [Un solo compito decisionale per schermata, alto contrasto, assenza di elementi decorativi superflui e selettore del testo A/A+ sempre presente.],
-  [9. Recupero dagli errori], [Eccellente], [WF-08 offre alternative orarie a un clic, messaggi di errore non colpevolizzanti su credenziali e riserva temporanea serena di 15 minuti su WF-09.],
-  [10. Aiuto e documentazione], [Eccellente], [Il pannello “Serve aiuto?” (WF-19) offre codice di salvataggio a 6 cifre, chat scritta e Numero Verde senza lasciare la pratica.],
+  [1. Visibilità dello stato del sistema], [Stepper a 4 passi, breadcrumb e indicatore del profilo attivo. Solo nel banner di disdetta (WF-14) il momento di invio dell'SMS al caregiver beneficia di un chiarimento esplicito (#link(<req:H-02>)[H-02]).],
+  [2. Corrispondenza con il mondo reale], [Compiti in linguaggio naturale, bollettino pagoPA riprodotto fedelmente con richiami numerici ai campi (WF-17) e glossa esplicativa per la Libera Professione.],
+  [3. Controllo e libertà dell'utente], [Ritorno ai passi precedenti senza perdere le scelte, comando evidente “Termina condivisione” nel Co-pilota (WF-07) e ripensamento di 10 minuti sulla disdetta (WF-14).],
+  [4. Coerenza e standard], [Codifica cromatica costante: verde per le azioni primarie, blu per i pagamenti, arancione per il caregiver, rosso solo per la disdetta. Il badge statico in WF-05 richiede solo di non apparire cliccabile (#link(<req:H-01>)[H-01]).],
+  [5. Prevenzione degli errori], [Bersagli ampi, raggruppamento in quartine e convalida sintattica del Codice Avviso pagoPA (WF-17, WF-18), e comandi “Sposta” e “Disdici” nettamente distanziati.],
+  [6. Riconoscimento anziché ricordo], [Ricette pre-caricate dal Fascicolo, strutture ordinate per distanza e fac-simile annotato pagoPA eliminano ogni trascrizione mnemonica di codici. Il pulsante “Disdici” in WF-12 beneficia di un'ancora visiva in testa alla scheda (#link(<req:H-03>)[H-03]).],
+  [7. Flessibilità ed efficienza d'uso], [Prenotazione rapida da cruscotto e delega diretta; con tre o più assistiti le card di WF-15 traggono vantaggio da una vista compatta (#link(<req:H-04>)[H-04]).],
+  [8. Design estetico e minimalista], [Un solo compito decisionale per schermata, alto contrasto, assenza di elementi decorativi superflui e selettore del testo A/A+ sempre presente.],
+  [9. Recupero dagli errori], [WF-08 offre alternative orarie a un clic, messaggi di errore non colpevolizzanti su credenziali e riserva temporanea serena di 15 minuti su WF-09.],
+  [10. Aiuto e documentazione], [Il pannello “Serve aiuto?” (WF-19) offre codice di salvataggio a 6 cifre, chat scritta e Numero Verde senza lasciare la pratica.],
   table.hline(stroke: 0.75pt),
 )],
   kind: table,
-  caption: figure.caption(position: top, [Aderenza alle dieci euristiche]),
+  caption: figure.caption(position: top, [Riscontri sulle dieci euristiche]),
 ) <tab:d-heuristics-overview>
 
 #heading(level: 5, numbering: none, outlined: false)[Finding e punti di attenzione dell'Heuristic Analysis]
@@ -217,7 +217,7 @@ La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) censisce i quattro
 
 #heading(level: 5, numbering: none, outlined: false)[Riesame delle linee guida di Fase A sul redesign]
 
-Applicata al redesign la stessa griglia di Fase A (#link(<doc:a:05a>)[Documento~05a]), risultano superate tutte le 12 non conformità e le 7 conformità parziali rilevate su CUPweb: l'esplorazione non è più bloccata da SPID, la navigazione segue i compiti dell'utente, prenotazione, ricette e pagamento stanno in un unico ambiente, i termini tecnici sono spiegati, la gerarchia visiva usa icone, colore e testo ridimensionabile, e il sistema offre ripresa della sessione, conferma delle azioni irreversibili e assistenza scritta.
+Il riesame della griglia di Fase A (#link(<doc:a:05a>)[Documento~05a]) ha individuato soluzioni progettuali per diverse criticità rilevate su CUPweb: l'esplorazione non è più bloccata da SPID, la navigazione segue i compiti dell'utente, prenotazione, ricette e pagamento stanno in un unico ambiente, i termini tecnici sono spiegati, la gerarchia visiva usa icone, colore e testo ridimensionabile, e il sistema offre ripresa della sessione, conferma delle azioni irreversibili e assistenza scritta.
 
 // --- Card 03 ----------------------------------------------------
 
@@ -229,7 +229,7 @@ Applicata al redesign la stessa griglia di Fase A (#link(<doc:a:05a>)[Documento~
 
 #heading(level: 5, numbering: none, outlined: false)[Versione testata e pilot]
 
-La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]), predisposta come prototipo interattivo e congelata prima della campagna: non è stata modificata durante lo svolgimento dei test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche il pagamento assistito (WF-17, WF-18), così da validare la risoluzione di #link(<req:ID-13>)[ID-13] senza alterare la struttura dei tre compiti di Fase A.
+La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]), predisposta come prototipo interattivo e congelata prima della campagna: non è stata modificata durante lo svolgimento dei test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche il pagamento assistito (WF-17, WF-18), per osservare se la guida aiuta a individuare i dati sul bollettino (#link(<req:ID-13>)[ID-13]).
 
 #heading(level: 5, numbering: none, outlined: false)[Configurazione delle sessioni]
 
@@ -237,7 +237,7 @@ In Fase A Giorgio aveva usato un tablet mentre gli altri partecipanti usavano il
 
 #heading(level: 5, numbering: none, outlined: false)[Compiti e metriche]
 
-I compiti ripropongono quelli di Fase A (#link(<doc:a:06a>)[Documento~06a]), dal tentativo esplorativo al completamento end-to-end:
+La Fase D riprende le tre aree di attività della Fase A (#link(<doc:a:06a>)[Documento~06a]). T1 estende il percorso fino alla conferma e alla consultazione guidata del pagamento. T2 conserva l'obiettivo di disdire un appuntamento. T3 amplia l'esplorazione dell'assistenza con azioni di continuità e supporto familiare.
 
 #list(
   [#strong[T1, accesso e prenotazione guidata (Thinking Aloud):] dalla schermata iniziale, entrare, scegliere la prestazione, confrontare i costi tra servizio pubblico e Libera Professione, scegliere sede e orario al mattino, controllare il riepilogo con il pagamento pagoPA e confermare (da WF-01 a WF-10, WF-17);],
@@ -245,7 +245,7 @@ I compiti ripropongono quelli di Fase A (#link(<doc:a:06a>)[Documento~06a]), dal
   [#strong[T3, supporto, continuità e condivisione (Thinking Aloud):] chiedere aiuto o salvare il punto raggiunto (WF-19), attivare il Co-pilota (WF-07) o passare al profilo del familiare in delega (WF-15), inviare o stampare il promemoria (WF-10).],
 )
 
-Le metriche sono il successo (sì = 100%, parziale = 50%, no = 0%), il tempo per task e per sessione in mm:ss, il numero e il tipo di errori (slip motori o mistake cognitivi), la learnability e la soddisfazione, misurata con i 10 item standard della SUS su scala da 1 a 5 (Tabella~#ref(<tab:d-sus-items>, supplement: none)).
+Le metriche sono il successo (sì = 100%, parziale = 50%, no = 0%), il tempo per compito e la somma dei tempi dei tre compiti per partecipante, espressi in mm:ss, il numero e il tipo di errori (slip motori o mistake cognitivi), la learnability e la soddisfazione, misurata con i 10 item standard della SUS su scala da 1 a 5 (Tabella~#ref(<tab:d-sus-items>, supplement: none)).
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -284,7 +284,7 @@ Le metriche sono il successo (sì = 100%, parziale = 50%, no = 0%), il tempo per
 
 #heading(level: 5, numbering: none, outlined: false)[Reclutamento e intervallo tra le sessioni]
 
-Il campione comprende cinque persone. Carla B., Silvia F. e Giorgio M. hanno partecipato a entrambe le fasi, permettendo un confronto sui singoli partecipanti. Tra le sessioni di Fase A (22-24 settembre 2026) e quelle di Fase D (23-26 ottobre) è trascorso circa un mese. Nel frattempo i tre partecipanti non hanno visto le bozze. I due nuovi partecipanti sono Sergio V. per l'utenza anziana diretta e Laura G. per i caregiver. Laura rientra nella fascia prioritaria di 45-60 anni (#link(<doc:a:04b>)[Documento~04b]).
+Il campione comprende cinque persone. Carla B., Silvia F. e Giorgio M. hanno partecipato a entrambe le fasi, permettendo un confronto sui singoli partecipanti. Tra le sessioni di Fase A (22-24 settembre 2026) e quelle di Fase D (23-26 ottobre) è trascorso circa un mese. Nel frattempo i tre partecipanti non hanno visto le bozze. I due nuovi partecipanti sono Sergio V. per l'utenza anziana diretta e Laura G. per i caregiver. Laura rientra nella fascia target di 45-60 anni definita nella scheda di segmentazione (#link(<doc:a:03>)[Documento~03]).
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -303,7 +303,7 @@ Il campione comprende cinque persone. Carla B., Silvia F. e Giorgio M. hanno par
   ),
   [Carla B.], [79], [A1, utente diretta fragile], [Rete familiare], [Richiamata (SUS 22,5)],
   [Silvia F.], [46], [B1, caregiver lavoratrice a distanza], [Rete amicale], [Richiamata (SUS 55,0)],
-  [Giorgio M.], [69], [A2, nuovo utente digitale autonomo], [Rete amicale], [Richiamato (SUS 40,0)],
+  [Giorgio M.], [69], [A2, nuovo utente digitale], [Rete familiare/amicale], [Richiamato (SUS 40,0)],
   [Sergio V.], [76], [A1, paziente cronico anziano], [Vicinato], [Nuovo],
   [Laura G.], [52], [B2, caregiver convivente e operatrice CAF], [Rete professionale], [Nuova],
   table.hline(stroke: 0.75pt),
@@ -324,8 +324,8 @@ Ogni scheda riporta le osservazioni per task, le citazioni, gli esiti quantitati
 
 #list(
   [#strong[Data e conduttori:] 24/10/2026, ore 10:30; conduttore A. Campedelli, osservatore F. M. Fuligni.],
-  [#strong[Contesto:] a casa della partecipante, su portatile da 17” con mouse esterno. Durata 16 minuti senza pause (in Fase A erano 26, con una pausa per ansia).],
-  [#strong[Baseline di Fase A (#link(<doc:a:06a>)[Documento~06a]):] T1 no (03:00, 2 errori, blocco su SPID), T2 parziale (06:10, 3 errori), T3 no (03:00, 1 errore); tempo totale 12:10, 6 errori, SUS 22,5.],
+  [#strong[Contesto:] a casa della partecipante, su portatile da 17” con mouse esterno. Durata 16 minuti senza pause (in Fase A erano 26, con una pausa di 3 minuti richiesta dalla partecipante).],
+  [#strong[Baseline di Fase A (#link(<doc:a:06a>)[Documento~06a]):] T1 no (03:00, 2 errori, blocco su SPID e intervento del conduttore), T2 parziale (06:10, 3 errori), T3 no (03:00, 1 errore); tempo totale 12:10, 6 errori, SUS 22,5.],
 )
 
 #heading(level: 5, numbering: none, outlined: false)[Osservazioni (Carla B.)]
@@ -400,7 +400,7 @@ Il SUS passa da 22,5 a 77,5 (+55,0 punti), oltre la soglia di 68. Il voto 3 sull
 #list(
   [#strong[Data e conduttori:] 24/10/2026, ore 18:30; conduttore M. Boscherini, osservatore F. M. Fuligni.],
   [#strong[Contesto:] in videochiamata dopo l'orario d'ufficio, con schermo condiviso dal PC della partecipante.],
-  [#strong[Baseline di Fase A (#link(<doc:a:06a>)[Documento~06a]):] T1 sì (01:35, 0 errori, ma disorientamento sul cambio di dominio), T2 sì (02:05, 1 errore, conferma muta), T3 parziale (02:50, 1 errore, nessun canale scritto); tempo totale 06:30, 2 errori, SUS 55,0.],
+  [#strong[Baseline di Fase A (#link(<doc:a:06a>)[Documento~06a]):] T1 sì (01:35, 0 errori, con segnalazione del cambio di dominio), T2 sì (02:05, 1 errore, conferma generica), T3 parziale (02:50, 1 errore, nessun canale scritto); tempo totale 06:30, 2 errori, SUS 55,0.],
 )
 
 #heading(level: 5, numbering: none, outlined: false)[Osservazioni (Silvia F.)]
@@ -466,7 +466,7 @@ Il SUS passa da 22,5 a 77,5 (+55,0 punti), oltre la soglia di 68. Il voto 3 sull
 
 #heading(level: 5, numbering: none, outlined: false)[Riflessioni (Silvia F.)]
 
-Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta il SUS da 55,0 a 90,0 (+35,0 punti), oltre l'80,0 che aveva assegnato in Fase A al benchmark MioDottore, privo degli strumenti di delega e condivisione familiare.
+Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta il SUS da 55,0 a 90,0 (+35,0 punti), a fronte dell'80,0 assegnato a MioDottore in Fase A (#link(<doc:a:06b>)[Documento~06b]). In quel test Silvia aveva osservato che le risposte del professionista erano visibili solo a lei.
 
 // --- TEST 3: GIORGIO M. ------------------------------------------
 
@@ -482,7 +482,7 @@ Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta 
 
 #list(
   [#strong[T1:] si sofferma su WF-04 e dichiara che il confronto affiancato dei costi risolve il motivo per cui in Fase A si era rifiutato di proseguire. In WF-17 e WF-18 verifica che il dominio non cambia e che i richiami numerati indicano dove leggere il Codice Avviso. Dice: #quote[Ecco, questo è parlare chiaro: vedo subito quanto costa col pubblico e quanto col privato prima di scegliere la data, e per pagare mi fa vedere il disegno del bollettino senza mandarmi su un altro sito.]],
-  [#strong[T2:] distingue subito “Sposta data” da “Disdici appuntamento”, legge l'assenza di penali e conclude in 01:15 senza errori, mentre in Fase A aveva fallito dopo 5 minuti per paura di cancellare per errore.],
+  [#strong[T2:] distingue subito “Sposta data” da “Disdici appuntamento”, legge l'assenza di penali e conclude in 01:15 senza errori, mentre in Fase A aveva fallito dopo 5 minuti per timore di modificare per errore l'appuntamento.],
   [#strong[T3:] apre “Serve aiuto?” in 55 secondi, apprezza che si apra in sovrimpressione senza perdere la pagina e valuta utile il codice “Salva il tuo punto” per una verifica telefonica con il figlio.],
 )
 
@@ -541,7 +541,7 @@ Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta 
 
 #heading(level: 5, numbering: none, outlined: false)[Riflessioni (Giorgio M.)]
 
-Il SUS passa da 40,0 a 85,0 (+45,0 punti), superando anche il 72,5 attribuito a MioDottore. Il test indica che l'interfaccia è rassicurante per l'anziano fragile senza risultare paternalistica per quello competente, come richiesto dalla persona di controllo Renato (#link(<doc:b:02c>)[Documento~02c]).
+Il SUS passa da 40,0 a 85,0 (+45,0 punti), a fronte del 72,5 attribuito a MioDottore in Fase A (#link(<doc:a:06b>)[Documento~06b]). Il test indica che l'interfaccia è rassicurante per l'anziano fragile senza risultare paternalistica per quello competente, come richiesto dalla persona di controllo Renato (#link(<doc:b:02c>)[Documento~02c]).
 
 // --- TEST 4: SERGIO V. -------------------------------------------
 
@@ -549,7 +549,7 @@ Il SUS passa da 40,0 a 85,0 (+45,0 punti), superando anche il 72,5 attribuito a 
 
 #list(
   [#strong[Data e conduttori:] 25/10/2026, ore 11:00; conduttore A. Campedelli, osservatore F. M. Fuligni.],
-  [#strong[Contesto e profilo:] in presenza a Ravenna, su portatile da 17” con mouse esterno. Sergio ha 76 anni, è un ex caposquadra in pensione con una cardiopatia cronica e usa il PC solo saltuariamente; per le prenotazioni va di solito allo sportello CUP o in farmacia. Non ha partecipato alla Fase A.],
+  [#strong[Contesto e profilo:] in presenza, su portatile da 17” con mouse esterno. Sergio ha 76 anni, è un ex caposquadra in pensione con una cardiopatia cronica e usa il PC solo saltuariamente; per le prenotazioni va di solito allo sportello CUP o in farmacia. Non ha partecipato alla Fase A.],
 )
 
 #heading(level: 5, numbering: none, outlined: false)[Osservazioni (Sergio V.)]
@@ -630,7 +630,7 @@ Al primo utilizzo del prototipo, Sergio completa tutti i compiti e ottiene un pu
 #list(
   [#strong[T1:] attiva il profilo dell'assistito da “Chi assisto” (WF-15) e prenota in 01:20 senza errori. Apprezza le glosse di WF-04 e l'abbinamento tra bollettino annotato (WF-17) e scarico della ricevuta con codice fiscale pre-compilato (WF-18). Dice: #quote[Allo sportello le persone anziane ci portano il bollettino pagoPA e la ricetta senza sapere quale codice copiare. Mettere il disegno del bollettino coi numeri 1 e 2 e lo scarico immediato della ricevuta fa risparmiare mezz'ora di spiegazioni.]],
   [#strong[T2:] completa la disdetta in 00:55 senza errori. Si chiede se l'SMS al familiare parta subito o dopo i 10 minuti di ripensamento e suggerisce di specificarlo nel banner (RES-02).],
-  [#strong[T3:] in 01:05 genera il codice “Salva il tuo punto”, che risolve il problema del timeout dopo una telefonata incontrato da Fatima in Fase A, e usa “Invia su WhatsApp al familiare” per un riepilogo senza dettagli clinici, evitando gli screenshot manuali.],
+  [#strong[T3:] in 01:05 genera il codice “Salva il tuo punto”, previsto per interruzioni come quella osservata nel T2 di Fatima su CUPweb (#link(<req:ID-11>)[ID-11]), e usa “Invia su WhatsApp al familiare” per un riepilogo senza dettagli clinici, evitando gli screenshot manuali.],
 )
 
 #block(width: 100%, breakable: false)[
@@ -687,13 +687,13 @@ Al primo utilizzo del prototipo, Sergio completa tutti i compiti e ottiene un pu
 
 #heading(level: 5, numbering: none, outlined: false)[Riflessioni (Laura G.)]
 
-Laura chiude la sessione in 03:20 senza errori con SUS 87,5, contro il 37,5 di Fatima in Fase A (+50,0 punti): il test valida su una caregiver della fascia target il codice di salvataggio, il linguaggio chiaro e il modulo pagoPA con recupero della ricevuta.
+Laura completa i tre compiti in 03:20 complessivi, senza errori, e assegna al prototipo un SUS di 87,5. Nella scheda sono documentati la generazione del codice di salvataggio e il riscontro positivo sulla guida al bollettino e sulla funzione di recupero della ricevuta.
 
 #heading(level: 5, numbering: none, outlined: false)[Risultati aggregati e confronto con la Fase A]
 
 #heading(level: 5, numbering: none, outlined: false)[Punteggi SUS]
 
-La Tabella~#ref(<tab:d-sus-matrix>, supplement: none) affianca i punteggi SUS della baseline (#link(<doc:a:07>)[Documento~07]) a quelli del redesign, con media $macron(x)$, varianza campionaria $s^2$ e deviazione standard $s$.
+La Tabella~#ref(<tab:d-sus-matrix>, supplement: none) affianca i punteggi SUS della baseline (#link(<sec:a:sus>)[matrice SUS di Fase A]) a quelli del redesign. Nei tre partecipanti valutati in entrambe le fasi, la media passa da 39,17 a 84,17 (+45,00 punti). Le medie complessive si riferiscono a quattro partecipanti in Fase A e cinque in Fase D. La tabella riporta media $macron(x)$, varianza campionaria $s^2$ e deviazione standard $s$.
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -710,7 +710,7 @@ La Tabella~#ref(<tab:d-sus-matrix>, supplement: none) affianca i punteggi SUS de
     [], table.cell(colspan: 4, align: center)[#strong[Fase A: CUPweb]], table.cell(colspan: 5, align: center)[#strong[Fase D: Redesign HPHP]],
     table.hline(start: 1, end: 5, stroke: 0.45pt + luma(170)),
     table.hline(start: 5, end: 10, stroke: 0.45pt + luma(170)),
-    [], [#strong[Gio]], [#strong[Car]], [#strong[Sil]], [#strong[Fat]], [#strong[Car\*]], [#strong[Sil\*]], [#strong[Gio\*]], [#strong[Ser†]], [#strong[Lau†]],
+    [], [#strong[Gio]], [#strong[Car]], [#strong[Sil]], [#strong[Fat]], [#strong[Car\*]], [#strong[Sil\*]], [#strong[Gio\*]], [#strong[Ser (N)]], [#strong[Lau (N)]],
     table.hline(stroke: 0.45pt + luma(150)),
   ),
   [Somma dei contributi (max 40)], [16], [9], [22], [15], [31], [36], [34], [30], [35],
@@ -727,11 +727,11 @@ La Tabella~#ref(<tab:d-sus-matrix>, supplement: none) affianca i punteggi SUS de
 ]
 ]
 
-#[#set text(size: 9pt); \* partecipanti richiamati (media da 39,17 a 84,17, +45,00 punti); † partecipanti nuovi (media 81,25).]
+#[#set text(size: 9pt); \* partecipanti richiamati (media da 39,17 a 84,17, +45,00 punti); (N) = nuovo partecipante (media 81,25).]
 
 #heading(level: 5, numbering: none, outlined: false)[Confronto globale]
 
-La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume tutte le metriche per CUPweb e MioDottore (Fase A) e per il redesign (Fase D).
+La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume le metriche delle schede CUPweb (#link(<doc:a:06a>)[Documento~06a]), MioDottore (#link(<doc:a:06b>)[Documento~06b]) e del redesign. La matrice SUS di Fase A è riportata nel #link(<doc:a:07>)[Documento~07]. Le differenze di tempo e di successo sono descrittive: T1 e T3 hanno un perimetro diverso tra le fasi, mentre T2 mantiene l’obiettivo di disdetta tra CUPweb e redesign. Nel T2 di MioDottore si chiedeva di individuare come annullare una visita, mentre il T3 riguardava il contatto con il professionista. I tempi complessivi sono la somma dei tre compiti per partecipante, mediata sul campione indicato. Le variazioni percentuali sono calcolate sui tempi in secondi prima di arrotondarli.
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -752,10 +752,10 @@ La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume tutte le m
   [Successo ponderato (parz. = 50%)], [54,2%], [87,5%], [#strong[100%]], [+45,8 p.p.],
   [Blocchi sull'accesso (T1)], [25,0%], [0,0%], [#strong[0,0%]], [Azzerati],
   [Tempo medio T1], [02:35], [01:54], [#strong[01:49]], [−29,7%],
-  [Tempo medio T2], [04:08], [02:58], [#strong[01:14]], [−70,2%],
-  [Tempo medio T3], [02:29], [01:11], [#strong[01:05]], [−56,4%],
-  [Tempo medio della sessione], [09:11], [06:05], [#strong[04:08]], [−55,0%],
-  [Tempo medio dei richiamati], [09:30], [06:25], [#strong[03:55]], [−58,8%],
+  [Tempo medio T2], [04:08], [03:00], [#strong[01:14]], [−70,1%],
+  [Tempo medio T3], [02:29], [01:11], [#strong[01:05]], [−56,3%],
+  [Somma media dei tempi dei tre compiti], [09:11], [06:05], [#strong[04:08]], [−55,0%],
+  [Somma media dei tempi, solo richiamati], [09:30], [06:25], [#strong[03:55]], [−58,8%],
   [Errori medi per sessione], [3,50], [1,25], [#strong[0,40]], [−88,6%],
   [SUS medio (0-100)], [38,75], [66,25], [#strong[83,00]], [+44,25 pt],
   [SUS minimo], [22,50], [45,00], [#strong[75,00]], [+52,50 pt],
@@ -770,13 +770,13 @@ La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume tutte le m
 
 #heading(level: 5, numbering: none, outlined: false)[Problemi residui e curva d'urgenza]
 
-L'osservazione dei test utente ha rivelato quattro micro-criticità residue (da RES-01 a RES-04), nessuna delle quali ha impedito il completamento con successo dei compiti. Valutate con la matrice di Fase A (#link(<doc:a:07>)[Documento~07]: impatto e persistenza da 1 a 3, soglia di emergenza 5,5), tutte presentano una somma contenuta compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
+L'osservazione dei test utente ha rivelato quattro micro-criticità residue (da RES-01 a RES-04), nessuna delle quali ha impedito il completamento con successo dei compiti. Valutate con la matrice di Fase A (#link(<tab:a-13>)[tabella di impatto, persistenza e urgenza]: impatto e persistenza da 1 a 3, soglia di emergenza 5,5), tutte presentano una somma contenuta compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
 
 La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D nel quadro complessivo dell'evoluzione del servizio rispetto alle 13 criticità censite in Fase A:
 
 #list(
-  [#strong[Criticità prioritarie di Fase A (risolte):] gli otto problemi storici collocati sulla soglia o sopra di essa (#link(<req:ID-01>)[ID-01], #link(<req:ID-02>)[ID-02], #link(<req:ID-05>)[ID-05], #link(<req:ID-08>)[ID-08], #link(<req:ID-09>)[ID-09], #link(<req:ID-10>)[ID-10], #link(<req:ID-12>)[ID-12], #link(<req:ID-13>)[ID-13]), che costituivano i requisiti inderogabili del redesign, sono stati tutti risolti, come dimostrato dall'azzeramento dei blocchi procedurali e dal 100% di successo nei test.],
-  [#strong[Criticità secondarie di Fase A (differite a backlog):] i cinque problemi che in Fase A si attestavano al di sotto della soglia ordinaria di emergenza (#link(<req:ID-03>)[ID-03], #link(<req:ID-04>)[ID-04], #link(<req:ID-06>)[ID-06], #link(<req:ID-07>)[ID-07], #link(<req:ID-11>)[ID-11]) erano stati differiti alla release successiva. Di questi, tre sono stati comunque mitigati dal redesign (l'impaginazione pulita e ariosa attenua ID-03; il confronto a due colonne di WF-04 chiarisce ID-04; il codice di salvataggio sessione di WF-19 risolve ID-11), mentre l'introduzione di una ricerca testuale libera (ID-06) e l'ulteriore scomposizione analitica delle tariffe accessorie (ID-07) restano pianificate per sviluppi futuri.],
+  [#strong[Criticità prioritarie di Fase A affrontate nel redesign:] gli otto problemi collocati sulla soglia o sopra di essa (#link(<req:ID-01>)[ID-01], #link(<req:ID-02>)[ID-02], #link(<req:ID-05>)[ID-05], #link(<req:ID-08>)[ID-08], #link(<req:ID-09>)[ID-09], #link(<req:ID-10>)[ID-10], #link(<req:ID-12>)[ID-12], #link(<req:ID-13>)[ID-13]) hanno orientato le soluzioni del redesign. Nelle sessioni documentate sono stati completati 15 compiti su 15.],
+  [#strong[Criticità secondarie di Fase A (differite a backlog):] i cinque problemi che in Fase A si attestavano al di sotto della soglia ordinaria di emergenza (#link(<req:ID-03>)[ID-03], #link(<req:ID-04>)[ID-04], #link(<req:ID-06>)[ID-06], #link(<req:ID-07>)[ID-07], #link(<req:ID-11>)[ID-11]) erano classificati «Prossima release» nella matrice. Il redesign interviene sull'impaginazione (ID-03), sul lessico e sul confronto tra i regimi (ID-04, WF-04) e sul recupero del punto raggiunto (ID-11, WF-19). Restano da verificare la compatibilità con le tecnologie assistive (ID-06) e l'uso da schermo piccolo della cronologia e della gestione degli appuntamenti (ID-07).],
   [#strong[Problemi residui di Fase D:] i quattro rilievi emersi dai test (da RES-01 a RES-04) si collocano tutti ampiamente nella fascia ordinaria di non emergenza, a distanza di sicurezza dalla soglia critica di 5,5.],
 )
 
@@ -808,9 +808,9 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D 
 ]
 
 #figure(
-  [#image("../assets/phase-d-urgency-comparison.svg", width: 96%, alt: "Impatto e persistenza delle criticità risolte, differite e residue, con soglia a 5,5.")],
+  [#image("../assets/phase-d-urgency-comparison.svg", width: 96%, alt: "Impatto e persistenza delle criticità prioritarie e secondarie di Fase A e dei rilievi di Fase D, con soglia a 5,5.")],
   kind: image,
-  caption: [Curva d'urgenza comparata: le 8 criticità prioritarie di Fase A risultano superate dal redesign; le 5 criticità storiche differite a backlog e i 4 problemi residui del test (da RES-01 a RES-04) si collocano stabilmente sotto la soglia ordinaria.],
+  caption: [Curva d'urgenza comparata. Le otto criticità prioritarie sono rappresentate con i valori assegnati in Fase A. Le cinque criticità secondarie di Fase A e i quattro rilievi di Fase D (da RES-01 a RES-04) si collocano sotto la soglia di 5,5.],
 ) <fig:d-urgenza>
 
 // --- Card 04 ----------------------------------------------------
@@ -821,7 +821,7 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D 
 
 #heading(level: 3, numbering: none, outlined: false)[Obiettivi iniziali e risultati raggiunti]
 
-HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di CUPweb nella prenotazione, nella disdetta e nella preparazione al pagamento da computer, sostenendo l'autonomia protetta dell'anziano cronico (Segmento A) e il coordinamento non sostitutivo del caregiver (Segmento B). La Tabella~#ref(<tab:d-goals-validation>, supplement: none) confronta gli obiettivi di Fase A/B con i risultati misurati in Fase D (#link(<doc:d:03>)[Documento~03]).
+HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di CUPweb nella prenotazione, nella disdetta e nella preparazione al pagamento da computer, sostenendo l'autonomia protetta dell'anziano cronico (Segmento A) e il coordinamento non sostitutivo del caregiver (Segmento B). La Tabella~#ref(<tab:d-goals-validation>, supplement: none) affianca gli indicatori di Fase A e gli obiettivi del redesign ai risultati misurati in Fase D (#link(<doc:d:03>)[Documento~03]).
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -835,16 +835,16 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
-    [#strong[Obiettivo]], [#strong[Target di Fase A]], [#strong[Risultato di Fase D]], [#strong[Esito]],
+    [#strong[Obiettivo]], [#strong[Obiettivo o riferimento]], [#strong[Risultato di Fase D]], [#strong[Esito]],
     table.hline(stroke: 0.45pt + luma(150)),
   ),
-  [Tempo medio di esecuzione], [Riduzione $> 50\%$ sulla baseline (09:11)], [04:08 su tutto il campione (−55,0%) e 03:55 sui richiamati (−58,8%)], [Superato],
-  [Blocchi sull'accesso], [Zero blocchi per gli anziani fragili (25% in Fase A)], [Zero blocchi su 5 utenti grazie al PIN di WF-01; Carla passa dal blocco totale a 18 secondi], [Raggiunto],
-  [Soddisfazione (SUS)], [Media $> 68/100$ su entrambi i segmenti], [Media 83,00 (+44,25 punti); Segmento A 79,17 (minimo 75,0), Segmento B 88,75], [Superato],
-  [Continuità e trasparenza dei costi], [Nessun salto di dominio né dubbio tra pubblico e privato], [T1 completato da tutti senza esitazioni sui costi; Giorgio passa da T1 parziale a 01:50 senza errori], [Raggiunto],
-  [Disdetta senza ansia], [Nessun abbandono per timore di irreversibilità], [Tempo medio di T2 da 04:08 a 01:14 (−70,2%), con modale senza sanzioni e 10 minuti di ripensamento], [Superato],
+  [Tempo medio di esecuzione], [Ridurre il tempo di prenotazione. Riferimento descrittivo per la somma dei tre compiti: 09:11], [04:08 su tutto il campione (−55,0%) e 03:55 sui richiamati (−58,8%)], [Riduzione osservata],
+  [Blocchi sull'accesso], [Ridurre i blocchi di accesso. Baseline CUPweb: 1 blocco su 4 partecipanti], [Zero blocchi nel prototipo su 5 partecipanti. Carla accede in 18 secondi con il PIN già attivo], [Raggiunto],
+  [Soddisfazione (SUS)], [SUS superiore a 68 nel segmento target], [Media 83,00 (+44,25 punti); Segmento A 79,17 (minimo 75,0), Segmento B 88,75], [Superato],
+  [Continuità e trasparenza dei costi], [Migliorare la continuità del percorso e chiarire il confronto tra pubblico e privato], [T1 completato da tutti. Giorgio valuta il confronto dei costi e conclude in 01:50 senza errori. In Fase A aveva interrotto T1 davanti alla scelta del regime], [Raggiunto],
+  [Disdetta senza ansia], [Nessun abbandono per timore di irreversibilità], [5 disdette completate su 5. Il tempo medio passa da 04:08 a 01:14 (−70,1%). Una partecipante chiede quando parte l'SMS], [Completato nel test],
   [Co-pilota e delega], [Profili distinguibili e promemoria condivisibile], [Nessun errore di profilo con il banner arancione; promemoria inviato con un clic], [Raggiunto],
-  [Interruzioni e pagamento], [Ripresa dopo il timeout e guida al bollettino], [Codice di salvataggio e bollettino annotato usati con successo da tutti i partecipanti], [Raggiunto],
+  [Interruzioni e pagamento], [Ripresa dopo il timeout e guida al bollettino], [Le schede riportano la generazione del codice e la consultazione della guida al bollettino. La ripresa dopo un timeout e il pagamento effettivo richiedono una verifica dedicata], [Verifica parziale],
   table.hline(stroke: 0.75pt),
 )],
   kind: table,
@@ -858,9 +858,9 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
 #heading(level: 5, numbering: none, outlined: false)[Lettura dei risultati]
 
 #enum(
-  [#strong[Riduzione del divario tra utenti.] Oltre alla media SUS (da 38,75 a 83,00), la varianza scende da 177,08 a 41,88. In Fase A il divario tra Carla (22,5) e Silvia (55,0) era di 32,5 punti; con il redesign Carla (77,5) e Silvia (90,0) distano 12,5 punti e sono entrambe sopra la soglia.],
-  [#strong[SUS per gruppo di reclutamento.] La media è 84,17 per i tre partecipanti richiamati e 81,25 per i due nuovi.],
-  [#strong[Superamento del benchmark commerciale.] In Fase A MioDottore superava CUPweb (66,25 contro 38,75) ma non sosteneva la coppia caregiver-assistito (#link(<doc:a:06b>)[Documento~06b]); il redesign lo supera di 16,75 punti SUS rendendo nativa e sicura l'assistenza familiare.],
+  [#strong[SUS nei tre partecipanti richiamati.] La media passa da 39,17 a 84,17. I tre incrementi individuali sono di 35, 45 e 55 punti.],
+  [#strong[SUS nei campioni complessivi.] Le medie sono 38,75 in Fase A ($n=4$) e 83,00 in Fase D ($n=5$), con varianze campionarie rispettivamente di 177,08 e 41,88. Nei due nuovi partecipanti la media è 81,25.],
+  [#strong[Confronto descrittivo con MioDottore.] La media SUS del prototipo è di 16,75 punti superiore a quella di MioDottore in Fase A (66,25, #link(<doc:a:06b>)[Documento~06b]). Il confronto riguarda l'usabilità percepita nei rispettivi campioni e condizioni di test.],
 )
 
 #heading(level: 5, numbering: none, outlined: false)[Punti di forza]
@@ -878,6 +878,7 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
   [#strong[Primo innesco del PIN:] richiede una prima autenticazione con SPID/CIE, o un'attivazione assistita, e va rinnovato ogni 30 giorni; per un anziano isolato e senza SPID restano necessari il canale fisico o telefonico.],
   [#strong[Complessità del Co-pilota:] prenotazione, delega e guida pagoPA poggiano su servizi regionali esistenti, mentre il co-browsing con audio e trascrizione richiede un'infrastruttura dedicata e una valutazione privacy GDPR.],
   [#strong[Campione ristretto:] $N=5$, reclutato per prossimità al team, e valutazione condotta senza partecipanti non vedenti, per i quali è previsto l’uso di tecnologie assistive.],
+  [#strong[Confrontabilità tra le fasi:] i tre richiamati potevano ricordare parte delle attività. Un partecipante è passato dal tablet al PC. T1 e T3 hanno un perimetro diverso, quindi le differenze nei tempi e negli esiti vanno lette come descrittive.],
 )
 ]
 
@@ -887,9 +888,9 @@ Il Team Ctrl+Salute ha riconosciuto e corretto quattro errori:
 
 #enum(
   [#strong[Canale di accesso.] Le prime ipotesi tra Fase B e Fase C prevedevano un flusso mobile con codice SMS a ogni accesso. Il riesame delle personas (#link(<doc:b:02a>)[Documento~02a], #link(<doc:b:02c>)[Documento~02c]) ha mostrato che per un anziano al PC leggere un SMS sul telefono riproduce la barriera a due fattori di SPID; il team ha riprogettato la Fase C come suite desktop con PIN valido 30 giorni.],
-  [#strong[Reclutamento in Fase A.] Fatima R. (35 anni) era fuori dalla fascia target 45-60 del Segmento B (#link(<doc:a:04b>)[Documento~04b]). Il limite è stato dichiarato senza alterare il dato e corretto in Fase D reclutando Laura G. (52 anni).],
+  [#strong[Reclutamento in Fase A.] Fatima R. (35 anni) era fuori dalla fascia target 45-60 del Segmento B (#link(<doc:a:04b>)[Documento~04b]). In Fase A il suo contributo è stato trattato come esplorativo per il ruolo di caregiver convivente. In Fase D lo stesso ruolo è rappresentato da Laura G. (52 anni), che rientra nella fascia target.],
   [#strong[Dispositivi diversi in Fase A.] Giorgio aveva usato un tablet e gli altri un PC (#link(<doc:a:06a>)[Documento~06a]), introducendo una variabile confondente; in Fase D tutte le sessioni si sono svolte su PC con mouse.],
-  [#strong[Copertura del pagamento nel protocollo di test.] La formulazione iniziale del compito T1 replicava strettamente il perimetro di Fase A, fermandosi alla conferma della prenotazione ed escludendo la fase di pagamento pagoPA (#link(<req:ID-13>)[ID-13]); durante il pilot interno del 21 ottobre il team ha rilevato la lacuna e ha esteso T1 alla consultazione guidata del bollettino (WF-17, WF-18), consentendo di verificare direttamente con gli utenti la rimozione delle barriere di comprensione economica.],
+  [#strong[Copertura del pagamento nel protocollo di test.] Nella formulazione iniziale di Fase D, T1 si fermava alla conferma della prenotazione. Durante il pilot interno del 21 ottobre il team ha esteso il compito alla consultazione guidata del bollettino (WF-17, WF-18) per osservare come i partecipanti individuavano i dati dell'avviso (#link(<req:ID-13>)[ID-13]).],
 )
 
 #heading(level: 3, numbering: none, outlined: false)[Raccomandazioni per il cliente]

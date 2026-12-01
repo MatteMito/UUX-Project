@@ -486,7 +486,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
   inset: (x: 4pt, y: 3.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
-  [#text(fill: grape-purple)[#strong[Profilo:]]], [47 anni, originaria di Dhaka, a Ravenna dal 2004 con cittadinanza; part-time mensa; vive con marito operaio, figlia studentessa e suocera Nasima (76 anni, artrosi).],
+  [#text(fill: grape-purple)[#strong[Profilo:]]], [47 anni, originaria di Dhaka, a Bologna dal 2004 con cittadinanza; part-time mensa; vive con marito operaio, figlia studentessa e suocera Nasima (76 anni, artrosi).],
   [#text(fill: grape-purple)[#strong[Dispositivi:]]], [PC portatile di casa (condiviso con la figlia); smartphone Android personale (tastiere IT/bengalese, WhatsApp) per coordinamento e notifiche.],
   [#text(fill: grape-purple)[#strong[Vincoli:]]], [Lessico burocratico ostico a monitor, turni mattutini, attenzione frammentata da interruzioni familiari durante l'uso del PC.],
   table.hline(stroke: 0.75pt),
@@ -538,7 +538,7 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 
 #heading(level: 5, numbering: none, outlined: false)[Scenario: la fisioterapia all'alba e l'ostacolo del gergo amministrativo]
 
-#strong[Contesto e innesco:] Ore 5:50 a Ravenna: prima del turno delle 6:30 in mensa scolastica, Amina deve prenotare il primo ciclo di fisioterapia per la suocera convivente Nasima (76 anni, artrosi severa). Si siede al tavolo della cucina e avvia il computer portatile di famiglia, affiancando alla tastiera il promemoria cartaceo NRE, gli orari del bus e il calendario familiare. Accede al portale CUPweb dal browser web per risolvere la pratica prima di uscire di casa.
+#strong[Contesto e innesco:] Ore 5:50 a Bologna: prima del turno delle 6:30 in mensa scolastica, Amina deve prenotare il primo ciclo di fisioterapia per la suocera convivente Nasima (76 anni, artrosi severa). Si siede al tavolo della cucina e avvia il computer portatile di famiglia, affiancando alla tastiera il promemoria cartaceo NRE, gli orari del bus e il calendario familiare. Accede al portale CUPweb dal browser web per risolvere la pratica prima di uscire di casa.
 
 #strong[Svolgimento dell'esperienza e attrito cognitivo:] Aperta la schermata di CUPweb su computer, Amina è disorientata dalla complessità del portale desktop: un layout fuso e denso di opzioni con un lessico burocratico ostico, codici prestazione specialistici, classi di priorità (D, P) e la scelta ambigua tra #quote[primo accesso] e #quote[controllo]. Teme che un'interpretazione errata del testo o un clic sbagliato annulli la ricetta o prenoti una prestazione a pagamento. Mentre cerca di decifrare le diciture a schermo, la figlia le chiede indicazioni per la scuola e Nasima la chiama dalla camera per ricordarle che il cognato ha forse già parlato con il medico: l'attenzione di Amina è frammentata e il computer va in standby per timeout dopo qualche minuto di inattività. Al risveglio, teme di aver perso tutti i dati inseriti nel modulo web o di dover ricominciare daccapo mentre i minuti per recarsi al lavoro scorrono inesorabili.
 
