@@ -229,7 +229,7 @@ Il riesame della griglia di Fase A (#link(<doc:a:05a>)[Documento~05a]) ha indivi
 
 #heading(level: 5, numbering: none, outlined: false)[Versione testata e pilot]
 
-La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]), predisposta come prototipo interattivo e congelata prima della campagna: non è stata modificata durante lo svolgimento dei test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche il pagamento assistito (WF-17, WF-18), per osservare se la guida aiuta a individuare i dati sul bollettino (#link(<req:ID-13>)[ID-13]).
+La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]), predisposta come prototipo interattivo e congelata prima della campagna: non è stata modificata durante lo svolgimento dei test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche la guida all’avviso di pagamento (WF-17), per osservare se la guida aiuta a individuare i dati sul bollettino (#link(<req:ID-13>)[ID-13]).
 
 #heading(level: 5, numbering: none, outlined: false)[Configurazione delle sessioni]
 
@@ -890,7 +890,7 @@ Il Team Ctrl+Salute ha riconosciuto e corretto quattro errori:
   [#strong[Canale di accesso.] Le prime ipotesi tra Fase B e Fase C prevedevano un flusso mobile con codice SMS a ogni accesso. Il riesame delle personas (#link(<doc:b:02a>)[Documento~02a], #link(<doc:b:02c>)[Documento~02c]) ha mostrato che per un anziano al PC leggere un SMS sul telefono riproduce la barriera a due fattori di SPID; il team ha riprogettato la Fase C come suite desktop con PIN valido 30 giorni.],
   [#strong[Reclutamento in Fase A.] Fatima R. (35 anni) era fuori dalla fascia target 45-60 del Segmento B (#link(<doc:a:04b>)[Documento~04b]). In Fase A il suo contributo è stato trattato come esplorativo per il ruolo di caregiver convivente. In Fase D lo stesso ruolo è rappresentato da Laura G. (52 anni), che rientra nella fascia target.],
   [#strong[Dispositivi diversi in Fase A.] Giorgio aveva usato un tablet e gli altri un PC (#link(<doc:a:06a>)[Documento~06a]), introducendo una variabile confondente; in Fase D tutte le sessioni si sono svolte su PC con mouse.],
-  [#strong[Copertura del pagamento nel protocollo di test.] Nella formulazione iniziale di Fase D, T1 si fermava alla conferma della prenotazione. Durante il pilot interno del 21 ottobre il team ha esteso il compito alla consultazione guidata del bollettino (WF-17, WF-18) per osservare come i partecipanti individuavano i dati dell'avviso (#link(<req:ID-13>)[ID-13]).],
+  [#strong[Copertura del pagamento nel protocollo di test.] Nella formulazione iniziale di Fase D, T1 si fermava alla conferma della prenotazione. Durante il pilot interno del 21 ottobre il team ha esteso il compito alla consultazione guidata del bollettino (WF-17) per osservare come i partecipanti individuavano i dati dell'avviso (#link(<req:ID-13>)[ID-13]).],
 )
 
 #heading(level: 3, numbering: none, outlined: false)[Raccomandazioni per il cliente]

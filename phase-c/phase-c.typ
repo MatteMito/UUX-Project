@@ -438,7 +438,7 @@ Le ultime cinque schermate completano le sezioni di gestione familiare, archivio
 
 #heading(level: 3, numbering: none)[Documento 05: Confronto prima/dopo] <doc:c:05>
 
-Di seguito vengono messi a confronto diretto i quattro snodi principali dell'esperienza d'uso tra l'attuale portale CUPweb (Prima, a sinistra) e la proposta di riprogettazione desktop HPHP (Dopo, a destra).
+Le quattro tavole confrontano l’organizzazione delle informazioni e l’accesso alle funzioni in CUPweb e nel redesign desktop HPHP. Le didascalie indicano lo stato mostrato in ciascun pannello.
 
 #heading(level: 4, numbering: none, outlined: false)[Accesso e orientamento iniziale]
 
@@ -447,7 +447,7 @@ L'attuale CUPweb si presenta con una home page testuale frammentata in silos amm
 #figure(
   [#image("../phase-c/before-after/before_after_home.png", width: 90%)],
   kind: image,
-  caption: [Confronto prima/dopo per l'accesso e orientamento iniziale: CUPweb attuale (sinistra) vs Cruscotto HPHP WF-02 (destra).],
+  caption: [Accesso e orientamento. A sinistra, la pagina pubblica di CUPweb. A destra, il cruscotto HPHP dopo l’accesso (WF-02).],
 ) <fig:comp-home>
 
 #heading(level: 4, numbering: none, outlined: false)[Le mie prescrizioni]
@@ -457,7 +457,7 @@ In CUPweb l'elenco delle ricette è subordinato al flusso di prenotazione specia
 #figure(
   [#image("../phase-c/before-after/before_after_ricette.png", width: 90%)],
   kind: image,
-  caption: [Confronto prima/dopo per le prescrizioni: Elenco specialistica CUPweb (sinistra) vs Sezione Ricette HPHP WF-16 (destra).],
+  caption: [Prescrizioni. A sinistra, l’elenco CUPweb senza ricette prenotabili. A destra, la sezione Ricette e prescrizioni di HPHP con ricette disponibili (WF-16).],
 ) <fig:comp-ricette>
 
 #heading(level: 4, numbering: none, outlined: false)[I miei appuntamenti]
@@ -467,7 +467,7 @@ Il sistema originale separa visite attive e storico in voci distinte; la ricerca
 #figure(
   [#image("../phase-c/before-after/before_after_appuntamenti.png", width: 90%)],
   kind: image,
-  caption: [Confronto prima/dopo per la gestione appuntamenti: Storico visite CUPweb (sinistra) vs Archivio appuntamenti HPHP WF-11 (destra).],
+  caption: [Appuntamenti. A sinistra, lo storico delle visite CUPweb. A destra, la scheda Visite in programma dell’archivio HPHP (WF-11).],
 ) <fig:comp-appuntamenti>
 
 #heading(level: 4, numbering: none, outlined: false)[Pagamento]
@@ -477,7 +477,7 @@ Il pagamento online e il recupero delle ricevute in CUPweb rinviano a un portale
 #figure(
   [#image("../phase-c/before-after/before_after_pagamento.png", width: 90%)],
   kind: image,
-  caption: [Confronto prima/dopo per il pagamento: Portale esterno pagoOnline (sinistra) vs Pagamento pagoPA HPHP WF-17 con guida visiva (destra).],
+  caption: [Pagamento. A sinistra, il modulo di pagamento del portale esterno pagoOnline. A destra, il modulo di pagamento HPHP affiancato dalla guida visiva all’avviso (WF-17).],
 ) <fig:comp-pagamento>
 
 #heading(level: 4, numbering: none, outlined: false)[Supporto collaborativo e continuità operativa (novità assenti in CUPweb)]
@@ -490,7 +490,7 @@ La proposta HPHP introduce inoltre funzionalità di cooperazione e assistenza #s
 #heading(level: 3, numbering: none)[Documento 06: Scheda di progettazione] <doc:c:06>
 
 - La prenotazione ricorrente di #link(<doc:b:02a>)[Pina] ha motivato la scorciatoia dalla #link(<fig:wf-02>)[Home] e il percorso guidato. Il #link(<fig:wf-07>)[Co-pilota] le consente di ricevere assistenza da Elena mantenendo il controllo dei comandi.
-- La disdetta urgente nello scenario di #link(<doc:b:02b>)[Elena] ha motivato la #link(<fig:wf-15>)[gestione in delega] e l’indicazione del profilo attivo. La #link(<fig:wf-14>)[finestra di ripensamento] consente di correggere una disdetta eseguita in fretta.
+- La disdetta urgente nello scenario di #link(<doc:b:02b>)[Elena] ha motivato la #link(<fig:wf-15>)[gestione in delega] e l’indicazione del profilo attivo. La #link(<fig:wf-14>)[finestra di ripensamento] consente di correggere una disdetta eseguita in fretta. La #link(<fig:wf-13>)[modale di conferma] mostra una disdetta senza sanzione. Lo stato di disdetta tardiva, pertinente allo scenario di Elena, resta fuori dalle schermate illustrate.
 - Il confronto di #link(<doc:b:02c>)[Renato] ha motivato l’#link(<fig:wf-04>)[affiancamento dei due regimi], con costi ed esenzioni visibili prima di scegliere sede e orario.
 - Le interruzioni nello scenario di #link(<doc:b:02d>)[Amina] hanno motivato il #link(<fig:wf-19>)[salvataggio e la ripresa della pratica]. Il #link(<fig:wf-10>)[promemoria condivisibile] permette ai familiari di coordinarsi dopo la prenotazione.
 
