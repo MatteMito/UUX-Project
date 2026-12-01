@@ -35,7 +35,7 @@ Per la consegna del gruppo, la Team card compare una sola volta nel Documento 01
 - [x] Rendere ogni persona credibile, dettagliata e peculiare.
 - [x] Definire obiettivi, comportamenti, frustrazioni e motivazioni.
 - [x] Distinguere dati di ricerca, inferenze e dettagli narrativi.
-- [x] Evitare personas estreme o artificiali.
+- [x] Evitare personas estreme.
 - [x] Verificare che le personas suggeriscano scelte di design non ovvie.
 - [x] Diversificare il cast per genere, origine, lingua e struttura familiare quando tali differenze producono scenari e requisiti pertinenti.
 - [x] Evitare sia stereotipi sia variazioni puramente decorative: ogni personaggio deve avere storia, abitudini e conflitti specifici.

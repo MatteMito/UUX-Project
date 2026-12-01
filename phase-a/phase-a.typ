@@ -42,9 +42,8 @@ l’Emilia-Romagna attraverso le Aziende Sanitarie locali
 Emilia, AUSL Ferrara e le Aziende Ospedaliero-Universitarie). Il cliente
 ha già una presenza digitale matura e consolidata: gestisce la piattaforma
 web di prenotazione CUPweb, numeri verdi dedicati delle singole AUSL e una rete di sportelli fisici e farmacie
-convenzionate (FarmaCUP). Nel caso progettuale, il team assume il ruolo di
-una società di consulenza UX che presenta a un system integrator una
-proposta per conto di Lepida. Questa cornice definisce il destinatario e
+convenzionate (FarmaCUP). Nel caso progettuale si ipotizza che una società di consulenza UX presenti
+a un system integrator una proposta per conto di Lepida. Questa cornice definisce il destinatario e
 le ragioni dell'investimento; non descrive un incarico professionale
 ricevuto dalla Regione.
 
@@ -317,7 +316,7 @@ senza che questi debbano sostituirsi a lei togliendole la parola.
 
  (69 anni, ex perito industriale, coniugato), corrisponde al profilo
 "nuovo utente digitale" (65-74, competenze digitali di base ma
-bloccato su procedure burocratiche opache).
+bloccato su procedure burocratiche poco chiare).
 
 Giorgio usa regolarmente il tablet per leggere quotidiani, gestire l'home
 banking e consultare la posta elettronica. Possiede SPID e lo ha già
@@ -357,7 +356,7 @@ dell'azione. Le implicazioni sono sviluppate nel campo “Impatto sulla progetta
 
 #emph[Sequenza dei passi che un paziente anziano segue oggi per
 prenotare una visita specialistica, dentro e fuori dallo strumento,
-ricostruita a partire dalla conoscenza di dominio del team.]
+ricostruita a partire dalle conoscenze di dominio disponibili.]
 
 #enum(
   [#emph[\[Esterno\]] Il medico di base segnala la necessità di un
@@ -395,7 +394,7 @@ ricostruita a partire dalla conoscenza di dominio del team.]
 #heading(level: 5, numbering: none, outlined: false)[Limiti della ricerca]
 
 Le statistiche ISTAT descrivono il contesto nazionale. L'analisi di CUPweb
-si basa su due interviste raccolte nella rete del team. Una verifica sul
+si basa su due interviste raccolte tramite contatti personali o professionali degli autori. Una verifica sul
 campo dovrebbe coinvolgere persone reclutate anche al di fuori di questa
 rete e distinguere gli episodi ricordati dalle osservazioni dirette.
 
@@ -625,7 +624,7 @@ fascicolo-sanitario.it, support.fascicolo-sanitario.it).
   fisicamente a uno sportello.],
   [Integrazione con gli standard nazionali di identità digitale
   (SPID/CIE/CNS), coerente con l’infrastruttura pubblica.],
-  [Copertura territoriale capillare su tutta la Regione Emilia-Romagna,
+  [Copertura territoriale estesa a tutta la Regione Emilia-Romagna,
   con canali alternativi complementari (farmacie FarmaCUP, centri telefonici,
   sportelli fisici) per chi non può/vuole usare il digitale.],
   [È il servizio scelto per il caso progettuale: l'analisi dei percorsi
@@ -817,7 +816,7 @@ specialistica vicino a casa, come utente al primo accesso".]
   [La grande quantità di filtri e opzioni (assicurazione, videoconsulto,
   tipo di visita) può risultare eccessiva per un utente che cerca
   semplicemente "la prossima visita disponibile", un rischio di
-  sovraccarico da tenere presente anche nel nostro redesign.],
+  sovraccarico da tenere presente anche nel redesign di CUPweb.],
 )
 
 // --- Card 06 ----------------------------------------------------
@@ -839,15 +838,15 @@ Il conteggio dei partecipanti riguarda le sessioni con gli utenti.
 
 #strong[Data:] 21/09/2026
 
-#strong[Partecipante:] membro del team, scelto per
+#strong[Partecipante:] una persona coinvolta nel progetto è stata scelta per
 rappresentare un utente con competenze digitali di base e una
 familiarità limitata con il flusso di prenotazione sanitaria online.
 
-#strong[Conduttore:] membro del team responsabile della conduzione
-delle successive sessioni di User Testing.
+#strong[Conduttore:] la conduzione del pilot è stata affidata alla stessa persona
+incaricata di condurre le successive sessioni di User Testing.
 
-#strong[Osservatore:] secondo membro del team, incaricato di annotare
-tempi, punti di ambiguità e possibili interferenze del conduttore.
+#strong[Osservatore:] l’annotazione di tempi, punti di ambiguità e possibili
+interferenze del conduttore è stata affidata a un’altra persona coinvolta nel progetto.
 
 #strong[Modalità:] sessione pilota individuale, utilizzando il medesimo
 ambiente e la medesima configurazione prevista per le sessioni successive.
@@ -946,7 +945,7 @@ test non è documentato un intervento analogo.
 #heading(level: 5, numbering: none, outlined: false)[Configurazione della sessione di test]
 
 Sessioni in presenza o da remoto, su dispositivo abituale quando possibile
-oppure su un dispositivo del team. Conduttore, osservatore, luogo,
+oppure su un dispositivo messo a disposizione per il test. Conduttore, osservatore, luogo,
 dispositivo e account sono specificati nelle schede individuali; le
 sessioni non comportano prenotazioni o disdette reali.
 
@@ -987,8 +986,8 @@ eventuali aiuti vanno registrati separatamente dall'esecuzione autonoma.
 
 #heading(level: 5, numbering: none, outlined: false)[Modalità di reclutamento dei partecipanti]
 
-Il reclutamento descritto nella documentazione si basa sulla rete familiare,
-amicale e professionale del team.
+Il reclutamento descritto nella documentazione si basa su contatti familiari,
+amicali e professionali degli autori.
 
 #heading(level: 5, numbering: none, outlined: false)[Motivazione della scelta dei partecipanti]
 
@@ -1085,7 +1084,7 @@ verificare una scelta senza perdere il lavoro già svolto.
 #strong[Osservatore:] Francesco Maria Fuligni
 
 #strong[Contesto:] Test individuale condotto in presenza, presso il
-domicilio della soggetta, su un PC del team
+domicilio della soggetta, su un PC messo a disposizione per il test,
 aprendo CUPweb dal browser con un account demo.
 La partecipante appartiene al Segmento A, profilo "utente con bassa autonomia
 digitale". Il conduttore è il nipote della soggetta. Durata 26 minuti,
@@ -1348,7 +1347,7 @@ pertinente a questo tool).
 #heading(level: 5, numbering: none, outlined: false)[Configurazione della sessione di test]
 
 Si applicano i criteri del #link(<doc:a:06a>)[Documento~06a]: sessioni in presenza o da remoto,
-su dispositivo abituale o del team. Le schede precisano account, modalità
+su dispositivo abituale o messo a disposizione per il test. Le schede precisano account, modalità
 e ordine dei test per ciascuno dei quattro partecipanti comuni ai due tool.
 
 #heading(level: 5, numbering: none, outlined: false)[Metodo di test]
@@ -1480,8 +1479,7 @@ percepite come poco affidabili e annullamento legato all’account.
 #strong[Osservatore:] Francesco Maria Fuligni
 
 #strong[Contesto:] Test individuale condotto in presenza, presso il
-domicilio della soggetta, sullo stesso PC del team del test su
-CUPweb, con MioDottore aperto nel browser e senza account. Sessione
+domicilio della soggetta, sullo stesso PC utilizzato per il test su CUPweb, con MioDottore aperto nel browser e senza account. Sessione
 svolta il giorno successivo (rispetto al test #link(<doc:a:06a>)[Documento~06a]) per ridurre
 l’affaticamento. Le affermazioni SUS sono state lette
 dal conduttore. Nessuna prenotazione reale.
@@ -1582,7 +1580,7 @@ precede quello su CUPweb (#link(<doc:a:06a>)[Documento~06a]). Nessuna prenotazio
   direttamente all’area personale e individua
   l’annullamento nell’elenco delle
   visite future; il successo è favorito dall’esperienza
-  pregressa sulla piattaforma. Citazione: "In realtà l’ho
+  già acquisita sulla piattaforma. Citazione: "In realtà l’ho
   già fatto una volta per mia mamma."],
   [#strong[T3: Individuare come contattare il professionista.]
   La partecipante individua
@@ -1937,7 +1935,7 @@ alla prossima iterazione di design.
   [#link(<req:ID-08>)[ID-08]], [3], [3], [6], [Immediata],
   [#link(<req:ID-09>)[ID-09]], [2,5], [3], [5,5], [Immediata],
   [#link(<req:ID-10>)[ID-10]], [3], [3], [6], [Immediata],
-  [#link(<req:ID-11>)[ID-11]], [3], [2 (da confermare)], [5], [Prossima release],
+  [#link(<req:ID-11>)[ID-11]], [3], [2], [5], [Prossima release],
   [#link(<req:ID-12>)[ID-12]], [2,5], [3], [5,5], [Immediata],
   [#link(<req:ID-13>)[ID-13]], [3], [3], [6], [Immediata],
   table.hline(stroke: 0.75pt),

@@ -11,7 +11,7 @@
 
 #heading(level: 3, numbering: none)[Documento 01: 4.0 Adozione di un modello di progettazione] <doc:c:01>
 
-Il team parte dagli obiettivi degli utenti emersi nelle Fasi A e B~#cite(<cooperAboutFace2007>) e sviluppa la proposta con un processo iterativo~#cite(<iso9241210_2019>). Le scelte progettuali sono organizzate in cinque piani~#cite(<garrettElements2011>).
+A partire dagli obiettivi degli utenti emersi nelle Fasi A e B~#cite(<cooperAboutFace2007>), la proposta è stata sviluppata con un processo iterativo~#cite(<iso9241210_2019>). Le scelte progettuali sono organizzate in cinque piani~#cite(<garrettElements2011>).
 
 #enum(
   [#strong[Strategy Plane:] allinea gli obiettivi del servizio sanitario regionale (riduzione dell'abbandono digitale e inclusione delle fasce fragili) ai bisogni emersi dalle quattro personas: autonomia protetta sul PC di casa per Pina, rapidità di gestione per Elena, trasparenza dei costi per Renato e continuità operativa per Amina.],
@@ -75,7 +75,7 @@ L'interfaccia segue tre linee guida comunicative costanti:
   [#strong[Rispetto dell'autonomia:] tono istituzionale ma accogliente, che guida l'utente senza colpevolizzarlo in caso di imprevisti e mantiene in capo all'anziano il controllo finale delle scelte.],
 )
 
-Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale web per personal computer (Desktop PC)], demandando la fruizione nativa su smartphone all'applicazione regionale #emph[ER Salute] (richiamata nella schermata iniziale del portale) e mantenendo una struttura modulare adattabile in modalità responsive secondaria. Lo schermo desktop consente agli utenti anziani di leggere caratteri ampi, usare il mouse su bersagli stabili, tenere i documenti cartacei affiancati sulla scrivania e visualizzare in un'unica schermata confronti tariffari, mappe e pannello co-pilota.
+Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale web per personal computer (Desktop PC)], affidando l’uso nativo su smartphone all’applicazione regionale #emph[ER Salute] (richiamata nella schermata iniziale del portale) e mantenendo una struttura modulare adattabile in modalità responsive secondaria. Lo schermo desktop consente agli utenti anziani di leggere caratteri ampi, usare il mouse su bersagli stabili, tenere i documenti cartacei affiancati sulla scrivania e visualizzare in un'unica schermata confronti tariffari, mappe e pannello co-pilota.
 
 // --- Card 02 ----------------------------------------------------
 
@@ -89,7 +89,7 @@ Per superare questa impostazione, la nuova architettura dell'informazione adotta
 
 #heading(level: 4, numbering: none, outlined: false)[Organizzazione e sistema di etichettatura]
 
-La barra di navigazione globale del portale è organizzata in #strong[cinque sezioni principali] allineate a sinistra e #strong[due presidi di supporto] allineati a destra:
+La barra di navigazione globale del portale è organizzata in #strong[cinque sezioni principali] allineate a sinistra e #strong[due strumenti di supporto] allineati a destra:
 
 #enum(
   [#strong[Home:] cruscotto personale che mostra a sinistra il prossimo appuntamento in programma (con accesso diretto ai dettagli e alla preparazione) e a destra tre scorciatoie operative: l'avvio di una nuova prenotazione, la #emph[prenotazione rapida] dell'ultima ricetta emessa dal medico e il pagamento online di un ticket cartaceo.],
@@ -113,7 +113,7 @@ Le componenti dell'architettura dell'informazione sono organizzate in quattro gr
 #heading(level: 4, numbering: none, outlined: false)[Browsing Aids (Supporti alla navigazione e all'orientamento)]
 
 #list(
-  [#strong[Barra di navigazione globale e testata istituzionale:] menu orizzontale persistente a 5 sezioni corredato da contatori numerici per gli appuntamenti in programma e le ricette da prenotare, affiancato in testata dal selettore di dimensione del testo a due livelli (#emph[normale] e #emph[ingrandito]), dall'indicatore del profilo attivo e dal comando di uscita;],
+  [#strong[Barra di navigazione globale e testata istituzionale:] menu orizzontale persistente a 5 sezioni con contatori numerici per gli appuntamenti in programma e le ricette da prenotare, affiancato in testata dal selettore di dimensione del testo a due livelli (#emph[normale] e #emph[ingrandito]), dall'indicatore del profilo attivo e dal comando di uscita;],
   [#strong[Widget “Il tuo prossimo appuntamento” e scorciatoia “Prenotazione rapida”:] posizionati nel cruscotto della Home page, mettono in primo piano la visita imminente (con accesso diretto alle indicazioni di preparazione e al padiglione) e permettono ai pazienti cronici di avviare con un solo clic la prenotazione dell'ultima ricetta emessa dal medico;],
   [#strong[Filo d'Arianna (#emph[breadcrumb]) e Stepper orizzontale a 4 passi:] il breadcrumb sopra il titolo di pagina mantiene sempre esplicita la posizione corrente nella gerarchia, mentre nel flusso di prenotazione uno stepper numerato scandisce visivamente i passaggi completati (spunta verde), lo step attivo e quelli successivi, offrendo sempre un collegamento esplicito per tornare al passo precedente senza perdere le selezioni effettuate;],
   [#strong[Navigazione secondaria a schede (#emph[tab]) e piè di pagina:] le viste di elenco e di servizio utilizzano tab ad alto contrasto per separare gli stati operativi (#emph[Visite in programma] / #emph[Visite passate]\; #emph[Da prenotare] / #emph[Ricette passate]\; #emph[Chi assisto] / #emph[Le mie deleghe]\; #emph[Paga un nuovo avviso] / #emph[Scarica ricevuta di pagamento]), mentre il footer mantiene accessibili in ogni pagina i collegamenti a #emph[Cerca Medico / Pediatra (SSR)], #emph[Tempi di attesa regionali] e #emph[Privacy].],
@@ -125,7 +125,7 @@ Le componenti dell'architettura dell'informazione sono organizzate in quattro gr
   [#strong[Selettore pre-compilato delle prescrizioni FSE:] nello Step 1 della prenotazione, un menu a tendina propone automaticamente le ricette elettroniche attive dell'utente con il nome della visita in linguaggio chiaro, eliminando la necessità di cercare o trascrivere manualmente i 15 caratteri del codice NRE;],
   [#strong[Ricerca testuale e ordinamento geografico delle strutture:] nello Step 3a, la barra di ricerca per nome o comune è affiancata da una lista che ordina automaticamente gli ospedali e i poliambulatori per distanza chilometrica dal domicilio dell'utente, evidenziando con un badge la struttura più vicina e i collegamenti con parcheggi e mezzi pubblici;],
   [#strong[Calendario mensile ad alto contrasto e fasce orarie guidate:] nello Step 3b, il selettore su calendario mensile mette in risalto in verde i soli giorni con posti disponibili e raggruppa gli orari in pulsanti ampi divisi tra #emph[Mattina] (con indicazione della compatibilità con gli orari degli autobus) e #emph[Pomeriggio]\;],
-  [#strong[Ricerca semplificata delle ricevute pagoPA:] nella scheda #emph[Scarica ricevuta di pagamento (RT)], il recupero di una quietanza pregressa richiede unicamente il codice fiscale (già pre-compilato) e il Codice Avviso di 18 cifre.],
+  [#strong[Ricerca semplificata delle ricevute pagoPA:] nella scheda #emph[Scarica ricevuta di pagamento (RT)], il recupero di una ricevuta precedente richiede unicamente il codice fiscale (già pre-compilato) e il Codice Avviso di 18 cifre.],
 )
 
 #heading(level: 4, numbering: none, outlined: false)[Contents and Tasks (Contenuti e gerarchia dei compiti)]
@@ -301,7 +301,7 @@ Il percorso di prenotazione è scandito da uno stepper orizzontale a quattro pas
 #list(
   [#strong[Passo 1. Scelta della prestazione (WF-03, Figura~#ref(<fig:wf-03>, supplement: none)):] propone un bivio semplice tra la prenotazione con ricetta medica (selezionabile direttamente da un menu a tendina che mostra le ricette già presenti nel Fascicolo Sanitario, senza dover digitare il codice NRE) e la prenotazione di prestazioni senza ricetta.],
   [#strong[Passo 2. Canale e costi (WF-04, Figura~#ref(<fig:wf-04>, supplement: none)):] affianca in modo trasparente le due opzioni disponibili per la visita selezionata, permettendo di confrontare a colpo d'occhio il Servizio Sanitario Pubblico (con eventuale esenzione già applicata, prima data disponibile e attesa media) e la Libera Professione in ospedale (con importo totale e prima data utile ravvicinata).],
-  [#strong[Passo 3a. Scelta della struttura (WF-05, Figura~#ref(<fig:wf-05>, supplement: none)):] presenta a sinistra l'elenco degli ospedali e poliambulatori ordinati per vicinanza da casa (corredati da distanza in chilometri, prima data utile e icone per parcheggio e mezzi pubblici) e a destra la mappa interattiva del territorio.],
+  [#strong[Passo 3a. Scelta della struttura (WF-05, Figura~#ref(<fig:wf-05>, supplement: none)):] presenta a sinistra l'elenco degli ospedali e poliambulatori ordinati per vicinanza da casa (con distanza in chilometri, prima data utile e icone per parcheggio e mezzi pubblici) e a destra la mappa interattiva del territorio.],
   [#strong[Passo 3b. Scelta di giorno e orario (WF-06, Figura~#ref(<fig:wf-06>, supplement: none)):] affianca il calendario mensile, dove i giorni disponibili sono evidenziati in verde, e l'elenco degli orari suddivisi tra mattina (con indicazione di compatibilità con le linee autobus) e pomeriggio.],
   [#strong[Modalità Co-pilota attiva (WF-07, Figura~#ref(<fig:wf-07>, supplement: none)):] mostra l'interfaccia quando l'anziano attiva il supporto del caregiver cliccando su #emph[Chiedi ad Elena]. Un banner arancione in alto segnala la condivisione attiva; lo schermo mantiene a sinistra la pagina di prenotazione su cui compare il cursore arancione remoto della figlia, e apre a destra il pannello vocale con la trascrizione in tempo reale dei suggerimenti del caregiver.],
   [#strong[Recupero per orario appena occupato (WF-08, Figura~#ref(<fig:wf-08>, supplement: none)):] se l'orario selezionato viene confermato da un altro utente, il sistema evita messaggi d'errore bloccanti e propone subito due alternative vicine nella stessa struttura (un altro orario nello stesso giorno o lo stesso orario nel giorno successivo), confermabili con un solo clic.],

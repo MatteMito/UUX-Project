@@ -14,7 +14,7 @@
 
 #heading(level: 2, numbering: none)[5\. Valutazione del progetto]
 
-La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). In primo luogo, un'ispezione interna condotta dal team di valutazione mediante Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) verifica la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità della suite di 19 wireframe (da WF-01 a WF-19). Successivamente, una valutazione di usabilità con cinque partecipanti (#link(<doc:d:03>)[Documento~03]) riprende metodi e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), e adatta i compiti alle funzionalità del prototipo. Il #link(<doc:d:04>)[Documento~04] sintetizza gli obiettivi raggiunti, analizza criticamente i problemi residui e formula le raccomandazioni conclusive.
+La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). In primo luogo, un'ispezione interna basata su Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) verifica la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità della suite di 19 wireframe (da WF-01 a WF-19). Successivamente, una valutazione di usabilità con cinque partecipanti (#link(<doc:d:03>)[Documento~03]) riprende metodi e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), e adatta i compiti alle funzionalità del prototipo. Il #link(<doc:d:04>)[Documento~04] sintetizza gli obiettivi raggiunti, analizza criticamente i problemi residui e formula le raccomandazioni conclusive.
 
 // --- Card 02a ----------------------------------------------------
 
@@ -40,7 +40,7 @@ Sessione in presenza del 18 ottobre 2026 (14:30-17:30) in laboratorio, su monito
 
 #heading(level: 5, numbering: none, outlined: false)[Metodi e compiti]
 
-Nel Cognitive Walkthrough il team ricostruisce le azioni che Pina potrebbe compiere al primo utilizzo, tenendo conto delle sue competenze, delle indicazioni a schermo e del feedback. L'Action Analysis informale confronta clic, digitazioni e passaggi tra domini nei due sistemi.
+Nel Cognitive Walkthrough si ricostruiscono le azioni che Pina potrebbe compiere al primo utilizzo, tenendo conto delle sue competenze, delle indicazioni a schermo e del feedback. L'Action Analysis informale confronta clic, digitazioni e passaggi tra domini nei due sistemi.
 
 I compiti sono due, entrambi sul profilo di Pina:
 
@@ -51,7 +51,7 @@ I compiti sono due, entrambi sul profilo di Pina:
 
 #heading(level: 5, numbering: none, outlined: false)[Analisi passo-passo del Cognitive Walkthrough]
 
-La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun passo del percorso. La scheda del team registra quattro aspetti: obiettivo (1), visibilità dell'azione (2), corrispondenza tra azione ed esito (3) e feedback (4). S indica un esito positivo, P un esito parziale.
+La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun passo del percorso. La scheda di ispezione registra quattro aspetti: obiettivo (1), visibilità dell'azione (2), corrispondenza tra azione ed esito (3) e feedback (4). S indica un esito positivo, P un esito parziale.
 
 #figure(
   [#set text(size: 10pt)
@@ -64,7 +64,7 @@ La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun pass
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
-    [#strong[Passo (schermata)]], [#strong[1]], [#strong[2]], [#strong[3]], [#strong[4]], [#strong[Osservazioni del team]],
+    [#strong[Passo (schermata)]], [#strong[1]], [#strong[2]], [#strong[3]], [#strong[4]], [#strong[Osservazioni]],
     table.hline(stroke: 0.45pt + luma(170)),
     table.hline(stroke: 0.45pt + luma(150)),
   ),
@@ -82,7 +82,7 @@ La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun pass
   caption: figure.caption(position: top, [Cognitive Walkthrough dei percorsi di prenotazione guidata e disdetta protetta (persona Pina)]),
 ) <tab:d-cw>
 
-La scheda riporta 31 esiti positivi e uno parziale su 32 verifiche. Il team ha segnalato la somiglianza visiva tra gli indicatori di mobilità e i pulsanti di scelta della sede.
+La scheda riporta 31 esiti positivi e uno parziale su 32 verifiche. È stata segnalata la somiglianza visiva tra gli indicatori di mobilità e i pulsanti di scelta della sede.
 
 #heading(level: 5, numbering: none, outlined: false)[Action Analysis: CUPweb originale vs redesign]
 
@@ -147,13 +147,13 @@ L'ispezione ha riguardato l'intera suite progettuale (19 schermate e 6 blueprint
 )],
 )
 
-I tre valutatori (Boscherini, Campedelli e Fuligni) hanno svolto la valutazione individuale in parallelo il 19 ottobre 2026 (90 minuti ciascuno) e hanno successivamente riconciliato i finding in una sessione plenaria collegiale il 20 ottobre.
+I tre valutatori (Boscherini, Campedelli e Fuligni) hanno svolto la valutazione individuale in parallelo il 19 ottobre 2026 (90 minuti ciascuno) e hanno successivamente riconciliato i finding in una sessione congiunta il 20 ottobre.
 
 Nella scheda di ispezione il codice 1 indica un problema cosmetico e il codice 2 un problema minore.
 
 #heading(level: 5, numbering: none, outlined: false)[Valutazione euristica]
 
-La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscontri qualitativi del team per le dieci euristiche.
+La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscontri qualitativi dell’ispezione per le dieci euristiche.
 
 #figure(
   [#set text(size: 10pt)
@@ -188,7 +188,7 @@ La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscont
 
 #heading(level: 5, numbering: none, outlined: false)[Finding e punti di attenzione dell'Heuristic Analysis]
 
-La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) censisce i quattro punti di attenzione specifici individuati dall'ispezione esperta sulle schermate del redesign, classificati per euristica e gravità. Il team ha assegnato a tutti i rilievi un codice 1 o 2.
+La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) censisce i quattro punti di attenzione specifici individuati dall'ispezione esperta sulle schermate del redesign, classificati per euristica e gravità. A tutti i rilievi è stato assegnato un codice 1 o 2.
 
 #figure(
   [#set text(size: 10pt)
@@ -875,33 +875,33 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
 
 #notice(title: [Limiti da considerare])[
 #list(
-  [#strong[Primo innesco del PIN:] richiede una prima autenticazione con SPID/CIE, o un'attivazione assistita, e va rinnovato ogni 30 giorni; per un anziano isolato e senza SPID restano necessari il canale fisico o telefonico.],
+  [#strong[Prima attivazione del PIN:] richiede una prima autenticazione con SPID/CIE, o un'attivazione assistita, e va rinnovato ogni 30 giorni; per un anziano isolato e senza SPID restano necessari il canale fisico o telefonico.],
   [#strong[Complessità del Co-pilota:] prenotazione, delega e guida pagoPA poggiano su servizi regionali esistenti, mentre il co-browsing con audio e trascrizione richiede un'infrastruttura dedicata e una valutazione privacy GDPR.],
-  [#strong[Campione ristretto:] $N=5$, reclutato per prossimità al team, e valutazione condotta senza partecipanti non vedenti, per i quali è previsto l’uso di tecnologie assistive.],
+  [#strong[Campione ristretto:] $N=5$, con reclutamento di convenienza tramite la rete di contatti degli autori. La valutazione non ha coinvolto persone non vedenti, per le quali è previsto l’uso di tecnologie assistive.],
   [#strong[Confrontabilità tra le fasi:] i tre richiamati potevano ricordare parte delle attività. Un partecipante è passato dal tablet al PC. T1 e T3 hanno un perimetro diverso, quindi le differenze nei tempi e negli esiti vanno lette come descrittive.],
 )
 ]
 
-#heading(level: 3, numbering: none, outlined: false)[Errori del team e correzioni]
+#heading(level: 3, numbering: none, outlined: false)[Errori e correzioni]
 
-Il Team Ctrl+Salute ha riconosciuto e corretto quattro errori:
+Sono stati individuati e corretti quattro errori:
 
 #enum(
-  [#strong[Canale di accesso.] Le prime ipotesi tra Fase B e Fase C prevedevano un flusso mobile con codice SMS a ogni accesso. Il riesame delle personas (#link(<doc:b:02a>)[Documento~02a], #link(<doc:b:02c>)[Documento~02c]) ha mostrato che per un anziano al PC leggere un SMS sul telefono riproduce la barriera a due fattori di SPID; il team ha riprogettato la Fase C come suite desktop con PIN valido 30 giorni.],
+  [#strong[Canale di accesso.] Le prime ipotesi tra Fase B e Fase C prevedevano un flusso mobile con codice SMS a ogni accesso. Il riesame delle personas (#link(<doc:b:02a>)[Documento~02a], #link(<doc:b:02c>)[Documento~02c]) ha mostrato che per un anziano al PC leggere un SMS sul telefono riproduce la barriera a due fattori di SPID; in Fase C si è quindi passati a una suite desktop con PIN valido 30 giorni.],
   [#strong[Reclutamento in Fase A.] Fatima R. (35 anni) era fuori dalla fascia target 45-60 del Segmento B (#link(<doc:a:04b>)[Documento~04b]). In Fase A il suo contributo è stato trattato come esplorativo per il ruolo di caregiver convivente. In Fase D lo stesso ruolo è rappresentato da Laura G. (52 anni), che rientra nella fascia target.],
   [#strong[Dispositivi diversi in Fase A.] Giorgio aveva usato un tablet e gli altri un PC (#link(<doc:a:06a>)[Documento~06a]), introducendo una variabile confondente; in Fase D tutte le sessioni si sono svolte su PC con mouse.],
-  [#strong[Copertura del pagamento nel protocollo di test.] Nella formulazione iniziale di Fase D, T1 si fermava alla conferma della prenotazione. Durante il pilot interno del 21 ottobre il team ha esteso il compito alla consultazione guidata del bollettino (WF-17) per osservare come i partecipanti individuavano i dati dell'avviso (#link(<req:ID-13>)[ID-13]).],
+  [#strong[Copertura del pagamento nel protocollo di test.] Nella formulazione iniziale di Fase D, T1 si fermava alla conferma della prenotazione. Durante il pilot interno del 21 ottobre il compito è stato esteso alla consultazione guidata del bollettino (WF-17) per osservare come i partecipanti individuavano i dati dell'avviso (#link(<req:ID-13>)[ID-13]).],
 )
 
 #heading(level: 3, numbering: none, outlined: false)[Raccomandazioni per il cliente]
 
-Per portare il prototipo in produzione, Regione Emilia-Romagna e Lepida S.c.p.A. dovrebbero seguire tre direttrici.
+Per portare il prototipo in produzione, Regione Emilia-Romagna e Lepida S.c.p.A. dovrebbero intervenire in tre aree.
 
 #enum(
   [#strong[Affidabilità statistica e accessibilità.]
 
 #list(
-  [Condurre test sommativi su 30-50 cittadini reclutati fuori dalla rete del team, presso Case della Comunità, sportelli CUP e farmacie.],
+  [Condurre test sommativi su 30-50 cittadini reclutati al di fuori della rete di contatti degli autori, presso Case della Comunità, sportelli CUP e farmacie.],
   [Verificare l'accessibilità con 4-6 utenti ipovedenti o non vedenti e screen reader (NVDA, JAWS, VoiceOver).],
   [Monitorare per 60 giorni il rinnovo del PIN a 30 giorni e l'uso effettivo del codice di salvataggio.],
 )],
