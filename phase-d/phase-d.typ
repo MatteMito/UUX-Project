@@ -233,7 +233,7 @@ La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<
 
 #heading(level: 5, numbering: none, outlined: false)[Configurazione delle sessioni]
 
-In Fase A Giorgio aveva usato un tablet mentre gli altri partecipanti usavano il PC (#link(<doc:a:06a>)[Documento~06a]). In Fase D tutte le sessioni si sono svolte su computer con schermo ampio e mouse, in presenza (Carla, Sergio, Laura) o in videochiamata con schermo condiviso (Silvia, Giorgio), con dati di test, senza utilizzare dati sanitari o bancari dei partecipanti.
+In Fase A Giorgio aveva usato un tablet mentre gli altri partecipanti usavano il PC (Documento~06a). In Fase D tutte le sessioni si sono svolte su computer con schermo ampio e mouse, in presenza (Carla, Sergio, Laura) o in videochiamata con schermo condiviso (Silvia, Giorgio), con dati di test, senza utilizzare dati sanitari o bancari dei partecipanti.
 
 #heading(level: 5, numbering: none, outlined: false)[Compiti e metriche]
 
@@ -770,13 +770,13 @@ La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume le metrich
 
 #heading(level: 5, numbering: none, outlined: false)[Problemi residui e curva d'urgenza]
 
-L'osservazione dei test utente ha rivelato quattro micro-criticità residue (da RES-01 a RES-04), nessuna delle quali ha impedito il completamento con successo dei compiti. Valutate con la matrice di Fase A (#link(<tab:a-13>)[tabella di impatto, persistenza e urgenza]: impatto e persistenza da 1 a 3, soglia di emergenza 5,5), tutte presentano una somma contenuta compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
+L'osservazione dei test utente ha rivelato quattro micro-criticità residue (da RES-01 a RES-04), nessuna delle quali ha impedito il completamento con successo dei compiti. Valutate con la matrice di Fase A (Tabella~#ref(<tab:a-13>, supplement: none): impatto e persistenza da 1 a 3, soglia di emergenza 5,5), tutte presentano una somma contenuta compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
 
 La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D nel quadro complessivo dell'evoluzione del servizio rispetto alle 13 criticità censite in Fase A:
 
 #list(
-  [#strong[Criticità prioritarie di Fase A affrontate nel redesign:] gli otto problemi collocati sulla soglia o sopra di essa (#link(<req:ID-01>)[ID-01], #link(<req:ID-02>)[ID-02], #link(<req:ID-05>)[ID-05], #link(<req:ID-08>)[ID-08], #link(<req:ID-09>)[ID-09], #link(<req:ID-10>)[ID-10], #link(<req:ID-12>)[ID-12], #link(<req:ID-13>)[ID-13]) hanno orientato le soluzioni del redesign. Nelle sessioni documentate sono stati completati 15 compiti su 15.],
-  [#strong[Criticità secondarie di Fase A (differite a backlog):] i cinque problemi che in Fase A si attestavano al di sotto della soglia ordinaria di emergenza (#link(<req:ID-03>)[ID-03], #link(<req:ID-04>)[ID-04], #link(<req:ID-06>)[ID-06], #link(<req:ID-07>)[ID-07], #link(<req:ID-11>)[ID-11]) erano classificati «Prossima release» nella matrice. Il redesign interviene sull'impaginazione (ID-03), sul lessico e sul confronto tra i regimi (ID-04, WF-04) e sul recupero del punto raggiunto (ID-11, WF-19). Restano da verificare la compatibilità con le tecnologie assistive (ID-06) e l'uso da schermo piccolo della cronologia e della gestione degli appuntamenti (ID-07).],
+  [#strong[Criticità prioritarie di Fase A affrontate nel redesign:] gli otto problemi collocati sulla soglia o sopra di essa (ID-01, ID-02, ID-05, ID-08, ID-09, ID-10, ID-12, ID-13) hanno orientato le soluzioni del redesign. Nelle sessioni documentate sono stati completati 15 compiti su 15.],
+  [#strong[Criticità secondarie di Fase A (differite a backlog):] i cinque problemi che in Fase A si attestavano al di sotto della soglia ordinaria di emergenza (ID-03, ID-04, ID-06, ID-07, ID-11) erano classificati «Prossima release» nella matrice. Il redesign interviene sull'impaginazione (ID-03), sul lessico e sul confronto tra i regimi (ID-04, WF-04) e sul recupero del punto raggiunto (ID-11, WF-19). Restano da verificare la compatibilità con le tecnologie assistive (ID-06) e l'uso da schermo piccolo della cronologia e della gestione degli appuntamenti (ID-07).],
   [#strong[Problemi residui di Fase D:] i quattro rilievi emersi dai test (da RES-01 a RES-04) si collocano tutti ampiamente nella fascia ordinaria di non emergenza, a distanza di sicurezza dalla soglia critica di 5,5.],
 )
 

@@ -62,7 +62,7 @@ La gerarchia è intenzionale: #strong[Pina] è la protagonista e il riferimento 
 
 #heading(level: 3, numbering: none)[3.2 Scenari]
 
-Gli scenari riguardano la prenotazione ricorrente di #link(<doc:b:02a>)[Pina], la disdetta in delega di #link(<doc:b:02b>)[Elena], il confronto dei costi di #link(<doc:b:02c>)[Renato] e la prenotazione da computer in un contesto di interruzioni di #link(<doc:b:02d>)[Amina]. I dettagli sono nelle rispettive schede.
+Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega di Elena, il confronto dei costi di Renato e la prenotazione da computer in un contesto di interruzioni di Amina. I dettagli sono nelle rispettive schede.
 
 #heading(level: 3, numbering: none)[3.3 Personas]
 

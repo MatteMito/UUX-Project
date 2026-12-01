@@ -25,6 +25,7 @@
   address: none,
   header-left: [HPHP · CUPweb],
   header-right: align(right)[Team Ctrl+Salute],
+  format-links: false,
   show-todolist: false,
   show-declaration-of-independent-work: false,
   text-font: "Libertinus Serif",

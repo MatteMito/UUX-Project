@@ -25,7 +25,7 @@ L'architettura combina un approccio #strong[top-down], che deriva le macro-aree 
 
 #heading(level: 4, numbering: none, outlined: false)[Sintesi dei requisiti guida]
 
-La proposta recepisce i requisiti definiti nelle conclusioni di Fase A (da #link(<req:REQ-01>)[REQ-01] a #link(<req:REQ-10>)[REQ-10]) e nelle schede di Fase B. La tabella seguente riassume le principali scelte progettuali adottate.
+La proposta recepisce i requisiti definiti nelle conclusioni di Fase A (da REQ-01 a REQ-10) e nelle schede di Fase B. La tabella seguente riassume le principali scelte progettuali adottate.
 
 #[#[
 #set text(size: 10pt)
@@ -152,7 +152,7 @@ Le componenti dell'architettura dell'informazione sono organizzate in quattro gr
 
 La prenotazione guidata rende visibili il passo corrente e le scelte già effettuate. L’utente può tornare al passo precedente e scegliere un orario alternativo se lo slot viene occupato. Dopo la disdetta, una finestra di ripensamento consente di recuperare l’appuntamento.
 
-In modalità co-pilota, l’utente assistito mantiene il controllo del puntatore. In modalità delega, il caregiver opera per conto del familiare e l’interfaccia rende riconoscibile il profilo attivo. I passaggi sono documentati nei #link(<doc:c:03>)[blueprint] e nei #link(<doc:c:04>)[wireframe].
+In modalità co-pilota, l’utente assistito mantiene il controllo del puntatore. In modalità delega, il caregiver opera per conto del familiare e l’interfaccia rende riconoscibile il profilo attivo. I passaggi sono documentati nei blueprint (#link(<doc:c:03>)[Documento~03]) e nei wireframe (#link(<doc:c:04>)[Documento~04]).
 
 #heading(level: 3, numbering: none)[Documento 03: 4.4 Blueprint di struttura] <doc:c:03>
 
@@ -489,9 +489,9 @@ La proposta HPHP introduce inoltre funzionalità di cooperazione e assistenza #s
 
 #heading(level: 3, numbering: none)[Documento 06: Scheda di progettazione] <doc:c:06>
 
-- La prenotazione ricorrente di #link(<doc:b:02a>)[Pina] ha motivato la scorciatoia dalla #link(<fig:wf-02>)[Home] e il percorso guidato. Il #link(<fig:wf-07>)[Co-pilota] le consente di ricevere assistenza da Elena mantenendo il controllo dei comandi.
-- La disdetta urgente nello scenario di #link(<doc:b:02b>)[Elena] ha motivato la #link(<fig:wf-15>)[gestione in delega] e l’indicazione del profilo attivo. La #link(<fig:wf-14>)[finestra di ripensamento] consente di correggere una disdetta eseguita in fretta. La #link(<fig:wf-13>)[modale di conferma] mostra una disdetta senza sanzione. Lo stato di disdetta tardiva, pertinente allo scenario di Elena, resta fuori dalle schermate illustrate.
-- Il confronto di #link(<doc:b:02c>)[Renato] ha motivato l’#link(<fig:wf-04>)[affiancamento dei due regimi], con costi ed esenzioni visibili prima di scegliere sede e orario.
-- Le interruzioni nello scenario di #link(<doc:b:02d>)[Amina] hanno motivato il #link(<fig:wf-19>)[salvataggio e la ripresa della pratica]. Il #link(<fig:wf-10>)[promemoria condivisibile] permette ai familiari di coordinarsi dopo la prenotazione.
+- La prenotazione ricorrente di Pina ha motivato la scorciatoia dalla Home e il percorso guidato. Il Co-pilota le consente di ricevere assistenza da Elena mantenendo il controllo dei comandi (#link(<fig:wf-07>)[WF-07]).
+- La disdetta urgente nello scenario di Elena ha motivato la gestione in delega e l’indicazione del profilo attivo (#link(<fig:wf-15>)[WF-15]). La finestra di ripensamento consente di correggere una disdetta eseguita in fretta. La modale di conferma mostra una disdetta senza sanzione. Lo stato di disdetta tardiva, pertinente allo scenario di Elena, resta fuori dalle schermate illustrate.
+- Il confronto di Renato ha motivato l’affiancamento dei due regimi, con costi ed esenzioni visibili prima di scegliere sede e orario (#link(<fig:wf-04>)[WF-04]).
+- Le interruzioni nello scenario di Amina hanno motivato il salvataggio e la ripresa della pratica (#link(<fig:wf-19>)[WF-19]). Il promemoria condivisibile permette ai familiari di coordinarsi dopo la prenotazione.
 
-Il #link(<fig:wf-01>)[PIN sul computer abituale] sostituisce l’ipotesi di un SMS a ogni accesso, che riproponeva il passaggio al telefono richiesto da SPID. Il #link(<doc:d:03>)[protocollo] documenta l’aggiunta del pagamento assistito dopo il pilota. Le #link(<doc:d:04>)[conclusioni] riportano le correzioni proposte.
+Il PIN sul computer abituale sostituisce l’ipotesi di un SMS a ogni accesso, che riproponeva il passaggio al telefono richiesto da SPID. Il protocollo (#link(<doc:d:03>)[Documento~03]) documenta l’aggiunta del pagamento assistito dopo il pilota. Le conclusioni (#link(<doc:d:04>)[Documento~04]) riportano le correzioni proposte.

@@ -825,7 +825,7 @@ specialistica vicino a casa, come utente al primo accesso".]
 
 #heading(level: 4, numbering: none)[2.2.1 Definizione del protocollo di test]
 
-Il pilota e le schede dei test documentano il protocollo per il #link(<doc:a:06a>)[servizio del cliente] e per il #link(<doc:a:06b>)[concorrente].
+Il pilota e le schede dei test documentano il protocollo per il servizio del cliente (#link(<doc:a:06a>)[Documento~06a]) e per il concorrente (#link(<doc:a:06b>)[Documento~06b]).
 
 ==== Documento 06: Test pilota del protocollo di usabilità <doc:a:06>
 
@@ -1336,17 +1336,17 @@ e conciliarli con gli impegni lavorativi.
 osservo come le fai..."). Stesse premesse su irreversibilità delle
 azioni e ruolo non direttivo dell’osservatore.
 
-#strong[Scheda dati]: stessa struttura del #link(<doc:a:06a>)[Documento~06a] (successo,
+#strong[Scheda dati]: stessa struttura del Documento~06a (successo,
 tempo, errori, aiuti, citazioni per task); si veda la card "Test \#N"
 più sotto.
 
 #strong[Questionario di gradimento finale]: stesse domande del
-#link(<doc:a:06a>)[Documento~06a] (senza la domanda specifica per il Segmento B, non
+Documento~06a (senza la domanda specifica per il Segmento B, non
 pertinente a questo tool).
 
 #heading(level: 5, numbering: none, outlined: false)[Configurazione della sessione di test]
 
-Si applicano i criteri del #link(<doc:a:06a>)[Documento~06a]: sessioni in presenza o da remoto,
+Si applicano i criteri del Documento~06a: sessioni in presenza o da remoto,
 su dispositivo abituale o messo a disposizione per il test. Le schede precisano account, modalità
 e ordine dei test per ciascuno dei quattro partecipanti comuni ai due tool.
 
@@ -1367,26 +1367,26 @@ con CUPweb.
 
 #heading(level: 5, numbering: none, outlined: false)[Modalità di conduzione del test]
 
-Come nel #link(<doc:a:06a>)[Documento~06a]: Thinking Aloud per T1 e T3, Bottom Line Data per T2.
+Come nel Documento~06a: Thinking Aloud per T1 e T3, Bottom Line Data per T2.
 Su MioDottore il compito consisteva nell'individuare il percorso di
 annullamento. Nell'account demo CUPweb il compito richiedeva di completare
 la disdetta.
 
 #heading(level: 5, numbering: none, outlined: false)[Metriche del test]
 
-Si applicano le metriche definite nel #link(<doc:a:06a>)[Documento~06a]: Success, Efficiency,
+Si applicano le metriche definite nel Documento~06a: Success, Efficiency,
 Efficacy, Errors, Learnability (se applicabile) e Satisfaction tramite SUS.
 
 #heading(level: 5, numbering: none, outlined: false)[Modalità di reclutamento dei partecipanti]
 
-Il reclutamento segue le modalità descritte nel #link(<doc:a:06a>)[Documento~06a].
+Il reclutamento segue le modalità descritte nel Documento~06a.
 
 #heading(level: 5, numbering: none, outlined: false)[Motivazione della scelta dei partecipanti]
 
 Il confronto entro la stessa persona tiene conto del profilo individuale,
 ma non isola l'effetto del design: task, familiarità con il servizio e
 ordine delle sessioni possono influire sugli esiti. La selezione resta di
-convenienza, come nel #link(<doc:a:06a>)[Documento~06a].
+convenienza, come nel Documento~06a.
 
 #heading(level: 5, numbering: none, outlined: false)[Test \#1: Soggetto Giorgio]
 
@@ -1721,9 +1721,9 @@ La #link(<sec:a:urgency>)[curva di urgenza] integra i problemi emersi dall’isp
 
 #heading(level: 3, numbering: none, outlined: false)[Elenco delle criticità per importanza]
 
-L'elenco distingue le criticità dell'assessment (da #link(<req:ID-01>)[ID-01] a #link(<req:ID-07>)[ID-07]), quelle
-riportate nelle schede dei test (da #link(<req:ID-08>)[ID-08] a #link(<req:ID-12>)[ID-12]) e l'ipotesi aggiuntiva sul
-pagamento (#link(<req:ID-13>)[ID-13]).
+L'elenco distingue le criticità dell'assessment (da ID-01 a ID-07), quelle
+riportate nelle schede dei test (da ID-08 a ID-12) e l'ipotesi aggiuntiva sul
+pagamento (ID-13).
 
 #list(
   [#strong[ID-01]<req:ID-01>: #strong[Posizione:] flusso di autenticazione, primo passo
@@ -1775,7 +1775,7 @@ pagamento (#link(<req:ID-13>)[ID-13]).
   l’appuntamento; impatto: alto; persistenza: alta;
   frequenza: 2/4 soggetti testati sul task T2 (Giorgio e Carla;
   Silvia e Fatima completano l’azione senza questa
-  esitazione; #link(<doc:a:06a>)[Documento~06a]); metodo di scoperta: test utente (#link(<doc:a:06a>)[Documento~06a]),
+  esitazione; #link(<doc:a:06a>)[Documento~06a]); metodo di scoperta: test utente (Documento~06a),
   non emerso dall’expert review.],
   [#strong[ID-09]<req:ID-09>: #strong[Posizione:] messaggio di conferma dopo la
   disdetta o la prenotazione di un appuntamento (task T2/T3). La
@@ -1785,7 +1785,7 @@ pagamento (#link(<req:ID-13>)[ID-13]).
   manuale); impatto: medio-alto (soprattutto per il Segmento B);
   persistenza: alta; frequenza: 2/2 soggetti del Segmento B che hanno
   affrontato il tema (Silvia, #link(<doc:a:06a>)[Documento~06a]\; Fatima, #link(<doc:a:06b>)[Documento~06b]);
-  metodo di scoperta: test utente (#link(<doc:a:06a>)[Documento~06a] e #link(<doc:a:06b>)[Documento~06b]).],
+  metodo di scoperta: test utente (Documento~06a e Documento~06b).],
   [#strong[ID-10]<req:ID-10>: #strong[Posizione:] flusso di prenotazione per conto di
   un familiare associato (task T1). La selezione del familiare per cui
   si sta prenotando non è visibile o chiara nel punto del flusso in
@@ -1806,8 +1806,8 @@ pagamento (#link(<req:ID-13>)[ID-13]).
   solo il numero verde telefonico, inadeguato per chi ha vincoli di
   orario lavorativo o necessità di chiarire i termini della procedura;
   impatto: medio-alto; persistenza: alta; frequenza: 2/2 soggetti che
-  hanno cercato un canale scritto sul task T3 (Silvia, #link(<doc:a:06a>)[Documento~06a]\;
-  Fatima, #link(<doc:a:06a>)[Documento~06a]); metodo di scoperta: test utente (#link(<doc:a:06a>)[Documento~06a]).],
+  hanno cercato un canale scritto sul task T3 (Silvia, Documento~06a\;
+  Fatima, Documento~06a); metodo di scoperta: test utente (#link(<doc:a:06a>)[Documento~06a]).],
   [#strong[ID-13]<req:ID-13>: #strong[Posizione:] preparazione dei dati e compilazione
   del modulo di pagamento. Difficoltà nel riconoscere quali informazioni
   inserire e su quale documento reperirle; origine: racconto di Giorgio
@@ -1823,8 +1823,8 @@ pagamento (#link(<req:ID-13>)[ID-13]).
 
 Le frequenze mantengono i denominatori delle schede di test: quattro
 profili su due tool, con sottoinsiemi diversi secondo task e problema.
-Per le criticità da #link(<req:ID-01>)[ID-01] a #link(<req:ID-07>)[ID-07] sono disponibili giudizi qualitativi dell'assessment,
-non frequenze d'uso. Per #link(<req:ID-13>)[ID-13], impatto e persistenza sono
+Per le criticità da ID-01 a ID-07 sono disponibili giudizi qualitativi dell'assessment,
+non frequenze d'uso. Per ID-13, impatto e persistenza sono
 valutati sul caso narrativo; non è disponibile una frequenza nei test.
 
 // Titolo breve: Risultati SUS
@@ -1895,8 +1895,8 @@ insieme agli esiti e ai comportamenti descritti nelle schede.
 
 #heading(level: 3, numbering: none, outlined: false)[Curva di urgenza] <sec:a:urgency>
 
-La curva comprende le criticità da #link(<req:ID-01>)[ID-01] a #link(<req:ID-13>)[ID-13]. Per
-#link(<req:ID-13>)[ID-13], i giudizi progettuali di impatto alto (3) e persistenza
+La curva comprende le criticità da ID-01 a ID-13. Per
+ID-13, i giudizi progettuali di impatto alto (3) e persistenza
 alta (3) derivano dal caso di Giorgio: la difficoltà interrompe la
 compilazione autonoma e può ripresentarsi con avvisi e prestazioni diversi
 se il modulo non chiarisce la corrispondenza fra documenti e campi.
@@ -1952,8 +1952,8 @@ alla prossima iterazione di design.
   caption: [Distribuzione delle criticità per impatto e persistenza. Gli ID con punteggi uguali condividono il punto; i richiami neri collegano le etichette ai gruppi coincidenti.],
 ) <fig:urgenza>
 
-Gli otto elementi sulla soglia o al di sopra di essa (#link(<req:ID-01>)[ID-01], #link(<req:ID-02>)[ID-02], #link(<req:ID-05>)[ID-05], #link(<req:ID-08>)[ID-08], #link(<req:ID-09>)[ID-09],
-#link(<req:ID-10>)[ID-10], #link(<req:ID-12>)[ID-12], #link(<req:ID-13>)[ID-13]) coincidono in larga parte con le criticità legate
+Gli otto elementi sulla soglia o al di sopra di essa (ID-01, ID-02, ID-05, ID-08, ID-09,
+ID-10, ID-12, ID-13) coincidono in larga parte con le criticità legate
 all’autenticazione, alla frammentazione dei domini,
 alla difficoltà di orientamento nel percorso e alla mancanza di
 conferme condivisibili e alla preparazione dei dati di pagamento.
@@ -1963,8 +1963,8 @@ conferme condivisibili e alla preparazione dei dati di pagamento.
 #heading(level: 3, numbering: none, outlined: false)[Raccomandazioni progettuali preliminari]
 
 Le raccomandazioni traducono l'analisi in direzioni di intervento:
-le raccomandazioni da #link(<req:R-01>)[R-01] a #link(<req:R-06>)[R-06] riprendono i bisogni iniziali e l'assessment; quelle da #link(<req:R-07>)[R-07] a #link(<req:R-09>)[R-09]
-rispondono alle criticità delle schede di test; #link(<req:R-10>)[R-10] affronta l'ipotesi
+le raccomandazioni da R-01 a R-06 riprendono i bisogni iniziali e l'assessment; quelle da R-07 a R-09
+rispondono alle criticità delle schede di test; R-10 affronta l'ipotesi
 aggiuntiva sulla preparazione al pagamento.
 
 Nel redesign si distinguono due forme di collaborazione:
