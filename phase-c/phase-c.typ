@@ -34,7 +34,7 @@ La proposta riprende i requisiti delle conclusioni di Fase A (da REQ-01 a REQ-10
 #table(
   columns: (14fr, 16fr, 64fr,),
   align: (left, left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(

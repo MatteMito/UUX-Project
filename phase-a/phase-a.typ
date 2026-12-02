@@ -245,7 +245,7 @@ attività online della PA non ne identifica, da solo, le cause.
 #table(
   columns: (48fr, 32fr, 14fr,),
   align: (left, left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -452,7 +452,7 @@ popolazione.
 #table(
   columns: (44fr, 32fr, 18fr,),
   align: (left, left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1034,7 +1034,7 @@ reali.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1121,7 +1121,7 @@ prenotazione o disdetta reale.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1199,7 +1199,7 @@ prenotazione o disdetta reale.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1280,7 +1280,7 @@ fermato). Nessuna prenotazione o disdetta reale.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1432,7 +1432,7 @@ CUPweb (#link(<doc:a:06a>)[Documento~06a]), senza eseguire prenotazioni reali.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1512,7 +1512,7 @@ dal conduttore. Nessuna prenotazione reale.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1593,7 +1593,7 @@ precede quello su CUPweb (#link(<doc:a:06a>)[Documento~06a]). Nessuna prenotazio
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1669,7 +1669,7 @@ prenotazione reale.
 #table(
   columns: (auto, auto, auto, auto,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1842,7 +1842,7 @@ ottenere il punteggio su scala 0-100.
 #table(
   columns: (42%, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -1913,7 +1913,7 @@ alla prossima iterazione di design.
 #table(
   columns: (auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(

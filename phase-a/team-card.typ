@@ -8,7 +8,7 @@
 #table(
   columns: (28fr, 72fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [Nome], [Matteo Boscherini],
@@ -25,7 +25,7 @@
 #table(
   columns: (28fr, 72fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [Nome], [Alessandro Campedelli],
@@ -42,7 +42,7 @@
 #table(
   columns: (28fr, 72fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [Nome], [Francesco Maria Fuligni],
