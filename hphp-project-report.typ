@@ -76,7 +76,7 @@ gli scenari, l'architettura dell'informazione e i 19 wireframe. La valutazione
 ha combinato un'ispezione interna e un test del prototipo con cinque
 partecipanti, che hanno completato 15 compiti su 15. Nei tre partecipanti
 valutati in entrambe le fasi, il SUS medio è passato da 39,17 a 84,17.
-Il report presenta la ricerca e la valutazione del servizio, lo studio di
+L'elaborato presenta la ricerca e la valutazione del servizio, lo studio di
 fattibilità, la proposta progettuale e la valutazione del redesign.
 
 // Integrazione dei rami: A/B provengono da phase-b (main 9dd9364);

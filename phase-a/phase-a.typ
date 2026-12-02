@@ -93,9 +93,9 @@ linea con i target nazionali di digitalizzazione della sanità pubblica
 #heading(level: 5, numbering: none, outlined: false)[Identità del servizio]
 
 Rafforzare la percezione della sanità pubblica regionale come servizio
-efficiente e accessibile. Per aiutare i cittadini più fragili a usarli, il
-portale deve offrire percorsi chiari, possibilità di recuperare dagli errori
-e assistenza facile da trovare.
+efficiente e accessibile. Per aiutare i cittadini più fragili a usare i servizi,
+il portale deve offrire percorsi chiari, possibilità di rimediare agli errori
+e assistenza facilmente individuabile.
 
 #heading(level: 5, numbering: none, outlined: false)[Indicatori di successo]
 
@@ -493,7 +493,7 @@ Per fidarsi di nuovo e lasciare alla madre parte del compito, Silvia vorrebbe pa
 
 #heading(level: 4, numbering: none, outlined: false)[Soggetto: Fatima R.]
 
-Fatima è impiegata e vive con la famiglia allargata. Ogni giorno assiste la suocera, anziana e ipovedente. La descrizione dell'intervista le attribuisce 35 anni, fuori dalla fascia target di 45-60 anni. L'intervista è quindi un caso esplorativo sul ruolo di caregiver convivente.
+Fatima è impiegata e vive con la famiglia allargata. Ogni giorno assiste la suocera, anziana e ipovedente. La descrizione dell'intervista le attribuisce 35 anni, fuori dalla fascia target di 45-60 anni. L'intervista è quindi un caso esplorativo sul ruolo di caregiver convivente e non rappresenta la fascia d'età del segmento.
 
 Fatima gestisce le pratiche sanitarie della famiglia tra gli impegni
 lavorativi e domestici, coordinandosi con il cognato per i trasporti e
