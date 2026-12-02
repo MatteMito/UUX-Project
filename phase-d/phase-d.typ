@@ -60,7 +60,7 @@ La Tabella~#ref(<tab:d-cw>, supplement: none) riporta gli esiti per ciascun pass
 #table(
   columns: (19fr, 6fr, 6fr, 6fr, 6fr, 57fr,),
   align: (left, center, center, center, center, left,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -96,7 +96,7 @@ La Tabella~#ref(<tab:d-action-analysis>, supplement: none) confronta il carico p
 #table(
   columns: (1fr, 17%, 19%, 17%,),
   align: (left, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -162,7 +162,7 @@ La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscont
 #table(
   columns: (27%, 1fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -197,7 +197,7 @@ La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) censisce i quattro
 #table(
   columns: (7fr, 15fr, 21fr, 11fr, 46fr,),
   align: (left, left, left, center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -255,7 +255,7 @@ Le metriche sono il successo (sì = 100%, parziale = 50%, no = 0%), il tempo per
 #table(
   columns: (auto, 1fr,),
   align: (center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -294,7 +294,7 @@ Il campione comprende cinque persone. Carla B., Silvia F. e Giorgio M. hanno par
 #table(
   columns: (14%, auto, 1fr, 21%, 20%,),
   align: (left, center, left, left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -344,7 +344,7 @@ Ogni scheda riporta le osservazioni per task, le citazioni, gli esiti quantitati
 #table(
   columns: (1fr, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -372,7 +372,7 @@ Ogni scheda riporta le osservazioni per task, le citazioni, gli esiti quantitati
 #table(
   columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -419,7 +419,7 @@ Il SUS passa da 22,5 a 77,5 (+55,0 punti), oltre la soglia di 68. Il voto 3 sull
 #table(
   columns: (1fr, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -447,7 +447,7 @@ Il SUS passa da 22,5 a 77,5 (+55,0 punti), oltre la soglia di 68. Il voto 3 sull
 #table(
   columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -494,7 +494,7 @@ Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta 
 #table(
   columns: (1fr, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -522,7 +522,7 @@ Silvia dimezza il tempo (da 06:30 a 02:50, −56,4%), azzera gli errori e porta 
 #table(
   columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -568,7 +568,7 @@ Il SUS passa da 40,0 a 85,0 (+45,0 punti), a fronte del 72,5 attribuito a MioDot
 #table(
   columns: (1fr, auto, auto, auto, 27%,),
   align: (left, center, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -596,7 +596,7 @@ Il SUS passa da 40,0 a 85,0 (+45,0 punti), a fronte del 72,5 attribuito a MioDot
 #table(
   columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -641,7 +641,7 @@ Al primo utilizzo del prototipo, Sergio completa tutti i compiti e ottiene un pu
 #table(
   columns: (1fr, auto, auto, auto, 27%,),
   align: (left, center, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -669,7 +669,7 @@ Al primo utilizzo del prototipo, Sergio completa tutti i compiti e ottiene un pu
 #table(
   columns: (auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -703,7 +703,7 @@ La Tabella~#ref(<tab:d-sus-matrix>, supplement: none) affianca i punteggi SUS de
 #table(
   columns: (1fr, auto, auto, auto, auto, auto, auto, auto, auto, auto,),
   align: (left, center, center, center, center, center, center, center, center, center,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -741,7 +741,7 @@ La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume le metrich
 #table(
   columns: (1fr, 15%, 15%, 15%, 17%,),
   align: (left, center, center, center, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -788,7 +788,7 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D 
 #table(
   columns: (8%, 14%, 1fr, auto, auto, auto, 19%,),
   align: (left, left, left, center, center, center, left,),
-  inset: (x: 3pt, y: 3.5pt),
+  inset: (x: 3pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -831,7 +831,7 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
 #table(
   columns: (20%, 22%, 1fr, 10%,),
   align: (left, left, left, center,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(

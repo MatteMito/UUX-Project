@@ -35,7 +35,7 @@ Gli scenari applicano le modalità co-pilota e delega completa alla prenotazione
 #table(
   columns: (20fr, 80fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -98,7 +98,7 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
 #table(
   columns: (22fr, 78fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [#text(fill: grape-purple)[#strong[Profilo:]]], [78 anni, vedova, ex operaia tessile a Ravenna (San Biagio); diabete di tipo 2 e ipertensione; forte attaccamento alla propria autonomia.],
@@ -128,7 +128,7 @@ Pina conserva ricette dematerializzate (NRE), ricevute e promemoria nella “bus
 #table(
   columns: (26fr, 11fr, 63fr,),
   align: (left, center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -226,7 +226,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 #table(
   columns: (22fr, 78fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [#text(fill: grape-purple)[#strong[Profilo:]]], [52 anni, resp.~amministrativa e paghe in una coop a Bologna; vive con compagno e figlio universitario; assiste a distanza Pina a Ravenna.],
@@ -256,7 +256,7 @@ Elena contrassegna gli appuntamenti della madre con un'etichetta rossa nel propr
 #table(
   columns: (26fr, 11fr, 63fr,),
   align: (left, center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -353,7 +353,7 @@ La disdetta eseguita da Elena per conto di Pina concretizza la modalità delega 
 #table(
   columns: (22fr, 78fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [#text(fill: grape-purple)[#strong[Profilo:]]], [70 anni, ex bibliotecario comunale in pensione a Forlì; cataloga fondi fotografici per l'archivio storico; coniugato con Paola; figlio adulto vicino.],
@@ -383,7 +383,7 @@ Renato usa il PC desktop nello studio domestico o il tablet in soggiorno, tenend
 #table(
   columns: (26fr, 11fr, 63fr,),
   align: (left, center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -483,7 +483,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 #table(
   columns: (22fr, 78fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   [#text(fill: grape-purple)[#strong[Profilo:]]], [47 anni, originaria di Dhaka, a Bologna dal 2004 con cittadinanza; part-time mensa; vive con marito operaio, figlia studentessa e suocera Nasima (76 anni, artrosi).],
@@ -513,7 +513,7 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 #table(
   columns: (26fr, 11fr, 63fr,),
   align: (left, center, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -619,7 +619,7 @@ Pina copre l'utente diretto con bassa autonomia su PC. Elena e Amina appartengon
 #table(
   columns: (12fr, 88fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3.5pt),
+  inset: (x: 4pt, y: 5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(

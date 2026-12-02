@@ -19,7 +19,7 @@ caso di Giorgio; il pagamento non rientra nei test preliminari.
 #table(
   columns: (20fr, 80fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3pt),
+  inset: (x: 4pt, y: 4.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -50,7 +50,7 @@ caso di Giorgio; il pagamento non rientra nei test preliminari.
 #table(
   columns: (20fr, 80fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3pt),
+  inset: (x: 4pt, y: 4.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -81,7 +81,7 @@ caso di Giorgio; il pagamento non rientra nei test preliminari.
 #table(
   columns: (20fr, 80fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3pt),
+  inset: (x: 4pt, y: 4.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
@@ -121,7 +121,7 @@ caso di Giorgio; il pagamento non rientra nei test preliminari.
 #table(
   columns: (20fr, 80fr,),
   align: (left, left,),
-  inset: (x: 4pt, y: 3pt),
+  inset: (x: 4pt, y: 4.5pt),
   stroke: none,
   table.hline(stroke: 0.75pt),
   table.header(
