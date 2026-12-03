@@ -20,7 +20,7 @@ La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso924
 
 #heading(level: 3, numbering: none)[5.1 Ispezione]
 
-==== Documento 02a: Scheda di ispezione: Cognitive Walkthrough e Action Analysis <doc:d:02a>
+==== Documento 02a: Inspection Card (Cognitive Walkthrough e Action Analysis) <doc:d:02a>
 
 #heading(level: 5, numbering: none, outlined: false)[Impostazione dell'ispezione]
 
@@ -122,7 +122,7 @@ Nel percorso analizzato, i caratteri da digitare passano da almeno 31 a 4 e i cl
 
 // --- Card 02b ----------------------------------------------------
 
-==== Documento 02b: Scheda di ispezione: Heuristic Analysis e conformità del redesign <doc:d:02b>
+==== Documento 02b: Inspection Card (Heuristic Analysis e conformità del redesign) <doc:d:02b>
 
 #heading(level: 5, numbering: none, outlined: false)[Impostazione dell'ispezione euristica]
 
@@ -223,7 +223,7 @@ Il riesame della griglia di Fase A (#link(<doc:a:05a>)[Documento~05a]) ha indivi
 
 #heading(level: 3, numbering: none)[5.2 Test con utenti]
 
-#heading(level: 4, numbering: none)[Documento 03: Scheda dei test con utenti sul redesign] <doc:d:03>
+#heading(level: 4, numbering: none)[Documento 03: Redesign User Testing Card] <doc:d:03>
 
 #heading(level: 5, numbering: none, outlined: false)[Protocollo di valutazione]
 
@@ -817,7 +817,7 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) mette a confronto i rilievi di
 
 #heading(level: 2, numbering: none)[6\. Conclusioni e raccomandazioni]
 
-#heading(level: 3, numbering: none)[Documento 04: Scheda conclusiva del progetto] <doc:d:04>
+#heading(level: 3, numbering: none)[Documento 04: Project Conclusion Card] <doc:d:04>
 
 #heading(level: 3, numbering: none, outlined: false)[Obiettivi iniziali e risultati raggiunti]
 

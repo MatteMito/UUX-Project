@@ -14,7 +14,7 @@
 
 // --- Card 01 ----------------------------------------------------
 
-== Documento 01: Scheda del gruppo <doc:a:01>
+== Documento 01: Team Card <doc:a:01>
 
 #include "team-card.typ"
 
@@ -24,7 +24,7 @@
 
 #heading(level: 3, numbering: none)[1.1 Finalità del committente]
 
-==== Documento 02: Scheda del cliente <doc:a:02>
+==== Documento 02: Client Card <doc:a:02>
 
 #heading(level: 5, numbering: none, outlined: false)[Cliente e servizio]
 
@@ -117,7 +117,7 @@ Tempi e SUS si rilevano con test che usano compiti e condizioni comparabili.
 
 #heading(level: 3, numbering: none)[1.2 Segmentazione del pubblico di riferimento]
 
-==== Documento 03: Scheda di segmentazione degli utenti <doc:a:03>
+==== Documento 03: User Segmentation Card <doc:a:03>
 
 #heading(level: 5, numbering: none, outlined: false)[Criteri di segmentazione]
 
@@ -208,7 +208,7 @@ raccomandazioni e requisiti.
 
 #heading(level: 3, numbering: none)[1.3 Ricerca sugli utenti]
 
-==== Documento 04a: Scheda di ricerca di mercato (segmento A) <doc:a:04a>
+==== Documento 04a: Market Research Card (segmento A) <doc:a:04a>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo del segmento]
 
@@ -414,7 +414,7 @@ sono formalizzate nelle raccomandazioni del #link(<doc:a:07>)[Documento~07].
 
 // --- Card 04b ----------------------------------------------------
 
-==== Documento 04b: Scheda di ricerca di mercato (segmento B) <doc:a:04b>
+==== Documento 04b: Market Research Card (segmento B) <doc:a:04b>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo del segmento]
 
@@ -583,7 +583,7 @@ Il #link(<doc:a:07>)[Documento~07] integra queste indicazioni con assessment e t
 
 Le analisi di CUPweb e MioDottore adottano la griglia di usabilità web~#cite(<userfocusGuidelines>).
 
-==== Documento 05a: Scheda di valutazione del servizio esistente (cliente) <doc:a:05a>
+==== Documento 05a: Assessment Card (cliente) <doc:a:05a>
 
 ===== 2.1.2 Prima ispezione del sistema
 
@@ -711,7 +711,7 @@ anziano).]
 
 // --- Card 05b ----------------------------------------------------
 
-==== Documento 05b: Scheda di valutazione del servizio esistente (concorrente) <doc:a:05b>
+==== Documento 05b: Assessment Card (concorrente) <doc:a:05b>
 
 ===== 2.1.2 Prima ispezione del sistema
 
@@ -822,7 +822,7 @@ specialistica vicino a casa, come utente al primo accesso".]
 
 Il pilota e le schede dei test documentano il protocollo per il servizio del cliente (#link(<doc:a:06a>)[Documento~06a]) e per il concorrente (#link(<doc:a:06b>)[Documento~06b]).
 
-==== Documento 06: Test pilota del protocollo di usabilità <doc:a:06>
+==== Documento 06: Pilot Test del protocollo di usabilità <doc:a:06>
 
 #heading(level: 5, numbering: none, outlined: false)[Obiettivo del pilot]
 
@@ -895,7 +895,7 @@ l'intervento; il caso riportato è Carla, T1 (#link(<doc:a:06a>)[Documento~06a])
 
 // --- Card 06a ----------------------------------------------------
 
-==== Documento 06a: Scheda dei test preliminari di usabilità (cliente) <doc:a:06a>
+==== Documento 06a: Preliminary User Testing Card (cliente) <doc:a:06a>
 
 Le schede preliminari confrontano CUPweb e MioDottore su tablet per
 Giorgio e su PC per Carla, Silvia e Fatima. Il confronto riguarda i compiti
@@ -1318,7 +1318,7 @@ e conciliarli con gli impegni lavorativi.
 
 // --- Card 06b ----------------------------------------------------
 
-==== Documento 06b: Scheda dei test preliminari di usabilità (concorrente) <doc:a:06b>
+==== Documento 06b: Preliminary User Testing Card (concorrente) <doc:a:06b>
 
 #heading(level: 5, numbering: none, outlined: false)[Protocollo e organizzazione]
 
@@ -1710,7 +1710,7 @@ La scheda conclusiva riporta l’elenco delle criticità e la #link(<sec:a:sus>)
 
 La #link(<sec:a:urgency>)[curva di urgenza] integra i problemi emersi dall’ispezione e dai test.
 
-== Documento 07: Scheda conclusiva e raccomandazioni finali della Fase A <doc:a:07>
+== Documento 07: Conclusion & Design Recommendation Card (Fase A) <doc:a:07>
 
 // Titolo breve: Criticità e priorità
 

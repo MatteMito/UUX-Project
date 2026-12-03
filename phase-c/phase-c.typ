@@ -9,7 +9,7 @@
 
 #heading(level: 2, numbering: none)[4\. Proposta progettuale]
 
-#heading(level: 3, numbering: none)[Documento 01: 4.0 Adozione di un modello di progettazione] <doc:c:01>
+#heading(level: 3, numbering: none)[Documento 01: 4.0 Adoption of a Design Model] <doc:c:01>
 
 La progettazione è partita dagli obiettivi degli utenti emersi nelle Fasi A e B~#cite(<cooperAboutFace2007>). La proposta è stata sviluppata per iterazioni~#cite(<iso9241210_2019>). Le scelte progettuali sono organizzate in cinque piani~#cite(<garrettElements2011>).
 
@@ -79,7 +79,7 @@ Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale we
 
 // --- Card 02 ----------------------------------------------------
 
-#heading(level: 3, numbering: none)[Documento 02: 4.1 Architettura dell’informazione] <doc:c:02>
+#heading(level: 3, numbering: none)[Documento 02: 4.1 Information Architecture Card] <doc:c:02>
 
 #heading(level: 4, numbering: none, outlined: false)[Razionale e approccio architetturale]
 
@@ -148,13 +148,13 @@ Le componenti dell'architettura dell'informazione sono organizzate in quattro gr
 
 // --- Card 03 ----------------------------------------------------
 
-#heading(level: 3, numbering: none)[4.3 Progettazione dell’interazione]
+#heading(level: 3, numbering: none)[4.3 Interaction Design]
 
 La prenotazione guidata rende visibili il passo corrente e le scelte già effettuate. L’utente può tornare al passo precedente e scegliere un orario alternativo se lo slot viene occupato. Dopo la disdetta, una finestra di ripensamento consente di recuperare l’appuntamento.
 
 In modalità co-pilota, l’utente assistito mantiene il controllo del puntatore. In modalità delega, il caregiver opera per conto del familiare e l’interfaccia rende riconoscibile il profilo attivo. I passaggi sono documentati nei blueprint (#link(<doc:c:03>)[Documento~03]) e nei wireframe (#link(<doc:c:04>)[Documento~04]).
 
-#heading(level: 3, numbering: none)[Documento 03: 4.4 Blueprint di struttura] <doc:c:03>
+#heading(level: 3, numbering: none)[Documento 03: 4.4 Structure Blueprint] <doc:c:03>
 
 #heading(level: 4, numbering: none, outlined: false)[Inquadramento metodologico]
 
@@ -267,7 +267,7 @@ Il sesto diagramma (Figura~#ref(<fig:bp-06>, supplement: none)) illustra il modu
 
 // --- Card 04 ----------------------------------------------------
 
-#heading(level: 3, numbering: none)[Documento 04: 4.5 Wireframe] <doc:c:04>
+#heading(level: 3, numbering: none)[Documento 04: 4.5 Wireframes] <doc:c:04>
 
 #heading(level: 4, numbering: none, outlined: false)[Impostazione generale della suite di Wireframe]
 
@@ -436,7 +436,7 @@ Le ultime cinque schermate completano le sezioni di gestione familiare, archivio
 
 // --- Card 05 ----------------------------------------------------
 
-#heading(level: 3, numbering: none)[Documento 05: Confronto prima/dopo] <doc:c:05>
+#heading(level: 3, numbering: none)[Documento 05: Before/After Comparison] <doc:c:05>
 
 Le quattro tavole confrontano l’organizzazione delle informazioni e l’accesso alle funzioni in CUPweb e nel redesign desktop HPHP. Le didascalie indicano lo stato mostrato in ciascun pannello.
 
@@ -487,7 +487,7 @@ HPHP aggiunge tre funzioni di collaborazione e assistenza assenti in CUPweb. In 
 ]
 
 
-#heading(level: 3, numbering: none)[Documento 06: Scheda di progettazione] <doc:c:06>
+#heading(level: 3, numbering: none)[Documento 06: Design Card] <doc:c:06>
 
 - La prenotazione ricorrente di Pina ha motivato la scorciatoia dalla Home e il percorso guidato. Il Co-pilota le consente di ricevere assistenza da Elena mantenendo il controllo dei comandi (#link(<fig:wf-07>)[WF-07]).
 - La disdetta urgente nello scenario di Elena ha motivato la gestione in delega e l’indicazione del profilo attivo (#link(<fig:wf-15>)[WF-15]). La finestra di ripensamento consente di correggere una disdetta eseguita in fretta. La modale di conferma mostra una disdetta senza sanzione. Lo stato di disdetta tardiva, pertinente allo scenario di Elena, resta fuori dalle schermate illustrate.

@@ -66,7 +66,7 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
 
 #heading(level: 3, numbering: none)[3.3 Personas]
 
-==== Documento 02a: Persona e Use Case card (protagonista) <doc:b:02a>
+==== Documento 02a: Persona & Use Case Card (protagonista) <doc:b:02a>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -194,7 +194,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 
 // Titolo breve: Elena Ferretti (secondaria)
 
-==== Documento 02b: Persona e Use Case card (personaggio secondario) <doc:b:02b>
+==== Documento 02b: Persona & Use Case Card (personaggio secondario) <doc:b:02b>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -321,7 +321,7 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
 
 // Titolo breve: Renato Bellini (aggiuntivo)
 
-==== Documento 02c: Persona e Use Case card (personaggio aggiuntivo) <doc:b:02c>
+==== Documento 02c: Persona & Use Case Card (personaggio aggiuntivo) <doc:b:02c>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -451,7 +451,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 
 // Titolo breve: Amina Rahman (secondaria)
 
-==== Documento 02d: Persona e Use Case card (personaggio secondario) <doc:b:02d>
+==== Documento 02d: Persona & Use Case Card (personaggio secondario) <doc:b:02d>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -577,7 +577,7 @@ Sul computer condiviso di casa, chi agisce in delega deve poter riprendere la se
 
 // --- Card 03 ----------------------------------------------------
 
-=== Documento 03: Scheda del cast <doc:b:03>
+=== Documento 03: Cast Card <doc:b:03>
 
 #heading(level: 4, numbering: none, outlined: false)[Gerarchia, relazioni e funzioni nel cast]
 
