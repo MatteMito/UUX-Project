@@ -683,7 +683,7 @@ completamento del compito (qui: prenotazione), fiducia e credibilità.]
 
 ===== 2.1.4 Analisi inversa
 
-#emph[Analisi condotta simulando il compito "disdire un appuntamento già
+#emph[Analisi condotta ripercorrendo il compito "disdire un appuntamento già
 fissato, partendo da un link ricevuto per SMS, senza credenziali SPID
 già pronte", scenario realistico per il segmento A (paziente
 anziano).]
@@ -799,7 +799,7 @@ impaginazione, completamento del compito, fiducia e credibilità.]
 
 ===== 2.1.4 Analisi inversa
 
-#emph[Analisi condotta simulando il compito "trovare e prenotare una visita
+#emph[Analisi condotta ripercorrendo il compito "trovare e prenotare una visita
 specialistica vicino a casa, come utente al primo accesso".]
 
 #heading(level: 5, numbering: none, outlined: false)[Elenco delle criticità principali]
