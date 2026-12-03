@@ -5,10 +5,10 @@
 Le tabelle raccolgono le relazioni di derivazione fra criticità (ID),
 raccomandazioni (R), requisiti di servizio (REQ), implicazioni delle
 personas e dei casi d'uso (P/U) e requisiti cumulativi del cast (C).
-Ogni identificativo rimanda alla sua definizione. Una relazione esprime
-una motivazione progettuale e non dimostra, da sola, l'efficacia della
-soluzione. Per ID-13, impatto e persistenza sono giudizi progettuali sul
-caso di Giorgio; il pagamento non rientra nei test preliminari.
+Ogni identificativo rimanda alla sua definizione. I collegamenti spiegano
+come sono state prese le decisioni progettuali. Da soli non dimostrano
+l'efficacia delle soluzioni. Per ID-13, i giudizi su impatto e persistenza
+si basano sul caso di Giorgio. I test preliminari non includono il pagamento.
 
 == Dalle criticità alle raccomandazioni
 

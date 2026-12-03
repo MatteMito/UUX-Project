@@ -19,7 +19,7 @@
 
 #set heading(numbering: none)
 
-La Fase B (#emph[Feasibility Study]) traduce le evidenze qualitative ed empiriche raccolte nella Fase A in modelli d'uso operativi per la progettazione. L'obiettivo è definire i profili e le competenze del cast di personas, formalizzarne i comportamenti in scenari d'uso realistici e ricavare implicazioni progettuali e requisiti cumulativi per le fasi successive.
+La Fase B (#emph[Feasibility Study]) usa le evidenze qualitative ed empiriche della Fase A per definire profili e competenze del cast di personas. Gli scenari descrivono come queste personas agirebbero in situazioni d'uso realistiche. Da profili e scenari si ricavano implicazioni progettuali e requisiti cumulativi per le fasi successive.
 
 #heading(level: 2, numbering: none)[3\. Studio di fattibilità]
 
@@ -27,7 +27,7 @@ La Fase B (#emph[Feasibility Study]) traduce le evidenze qualitative ed empirich
 
 Il cast comprende quattro personas (#strong[Pina], #strong[Elena], #strong[Renato], #strong[Amina]) che rappresentano i due segmenti prioritari~#cite(<cooperAboutFace2007>). I profili integrano dati ISTAT e CNEL, criticità riportate nei test preliminari su CUPweb e MioDottore e bisogni illustrati nei racconti qualitativi della Fase A. Biografie, frasi rappresentative e scenari sono costruzioni progettuali; le durate indicate negli scenari sono stime.
 
-Gli scenari applicano le modalità co-pilota e delega completa alla prenotazione e alla disdetta; Renato esplora anche il pagamento accessorio. Il contesto assume la postazione da computer (PC desktop o portatile) come canale primario per il redesign della web application, relegando lo smartphone al ruolo di supporto accessorio (ricezione OTP via SMS, notifiche bidirezionali) e garantendo una copertura responsive secondaria per la continuità d'uso essenziale, escludendo l'app nativa ER Salute.
+Gli scenari applicano le modalità co-pilota e delega completa alla prenotazione e alla disdetta; Renato esplora anche il pagamento accessorio. Il redesign del portale parte dall'uso su PC desktop o portatile. Lo smartphone serve soprattutto a ricevere l'OTP via SMS e a gestire le notifiche bidirezionali. L'adattamento responsive permette di continuare a svolgere le operazioni essenziali. L'app nativa ER Salute è fuori dal perimetro.
 
 #[
 #set text(size: 9.5pt)
@@ -52,7 +52,7 @@ Gli scenari applicano le modalità co-pilota e delega completa alla prenotazione
 )
 ]
 
-La gerarchia è intenzionale: #strong[Pina] è la protagonista e il riferimento per i requisiti inclusivi di accessibilità su PC (contrasto visivo, bersagli di puntamento ampi, assenza di vicoli ciechi); #strong[Elena] e #strong[Amina] sono due personaggi secondari complementari, rispettivamente caregiver a distanza su PC d'ufficio e caregiver convivente su computer portatile condiviso; #strong[Renato] è il personaggio aggiuntivo di livello inferiore che controlla che la semplificazione desktop non diventi lenta, paternalistica o limitante per un anziano più competente con postazione fissa a grande schermo. Amina amplia il cast senza essere una variante cosmetica: introduce una storia migratoria, una competenza linguistica asimmetrica e un'organizzazione familiare con uso discontinuo del PC, tutte pertinenti al compito.
+#strong[Pina] è la protagonista. Il suo profilo guida i requisiti di accessibilità su PC, tra cui il contrasto visivo, i bersagli di puntamento ampi e percorsi senza vicoli ciechi. Le due figure secondarie assistono in condizioni diverse. #strong[Elena] usa il PC d'ufficio e aiuta a distanza. #strong[Amina] convive con l'assistita e usa un portatile condiviso. La sua storia migratoria, le diverse competenze linguistiche in famiglia e l'uso discontinuo del PC incidono sul compito. Il personaggio aggiuntivo, #strong[Renato], ha priorità inferiore e serve a verificare se la semplificazione rischia di rallentare o limitare un anziano più competente, o di apparirgli paternalistica. Usa una postazione fissa a grande schermo.
 
 #pagebreak(weak: true)
 
@@ -66,7 +66,7 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
 
 #heading(level: 3, numbering: none)[3.3 Personas]
 
-==== Documento 02a: Persona e Use Case card (protagonista) <doc:b:02a>
+==== Documento 02a: Persona & Use Case Card (protagonista) <doc:b:02a>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -194,7 +194,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 
 // Titolo breve: Elena Ferretti (secondaria)
 
-==== Documento 02b: Persona e Use Case card (personaggio secondario) <doc:b:02b>
+==== Documento 02b: Persona & Use Case Card (personaggio secondario) <doc:b:02b>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -299,7 +299,7 @@ Elena contrassegna gli appuntamenti della madre con un'etichetta rossa nel propr
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto della persona sul design]
 
-Il sovraccarico cognitivo da frammentazione e la responsabilità dell'intermediazione impongono trasparenza assoluta su ruoli e identità:
+Elena deve orientarsi tra informazioni frammentate mentre agisce per conto di un'altra persona. Per questo ruoli e identità devono restare sempre visibili.
 
 #list(
   [#strong[P-04]<req:P-04>: In entrambe le modalità (co-pilota e delega completa), la visibilità del caregiver sulle prenotazioni deve essere proporzionata al ruolo; devono restare sempre riconoscibili l'identità di chi opera e quella del familiare interessato, con un indicatore visivo persistente dell'identità attiva.],
@@ -308,7 +308,7 @@ Il sovraccarico cognitivo da frammentazione e la responsabilità dell'intermedia
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto del caso d'uso sul design]
 
-La disdetta eseguita da Elena per conto di Pina concretizza la modalità delega completa in condizioni di forte pressione temporale. Le medesime distinzioni di identità e autorizzazione devono restare comprensibili ed esplicite in un eventuale pagamento assistito o delegato, senza presumere che la delega si estenda automaticamente o indiscriminatamente a ogni operazione finanziaria o sanitaria.
+Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco tempo. Le medesime distinzioni di identità e autorizzazione devono restare comprensibili ed esplicite in un eventuale pagamento assistito o delegato, senza presumere che la delega si estenda automaticamente o indiscriminatamente a ogni operazione finanziaria o sanitaria.
 
 #list(
   [#strong[U2-01]<req:U2-01>: In modalità delega completa, la procedura di disdetta deve richiedere pochissimi passaggi guidati, distinguere chiaramente visite multiple o appuntamenti ravvicinati ed esplicitare l'assenza di penali prima della conferma definitiva.],
@@ -321,7 +321,7 @@ La disdetta eseguita da Elena per conto di Pina concretizza la modalità delega 
 
 // Titolo breve: Renato Bellini (aggiuntivo)
 
-==== Documento 02c: Persona e Use Case card (personaggio aggiuntivo) <doc:b:02c>
+==== Documento 02c: Persona & Use Case Card (personaggio aggiuntivo) <doc:b:02c>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -428,7 +428,7 @@ Renato usa il PC desktop nello studio domestico o il tablet in soggiorno, tenend
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto della persona sul design]
 
-Il profilo di un anziano autonomo ma diffidente esige efficienza, controllo informativo e rispetto della dignità d'uso:
+Renato usa il portale in autonomia e vuole controllare le informazioni prima di decidere. Il percorso deve consentirgli di agire rapidamente e rivolgersi a lui con rispetto.
 
 #list(
   [#strong[P-06]<req:P-06>: Le note esplicative devono essere progressive e consultabili su richiesta nei punti di dubbio, evitando schermate dense che rallentino chi padroneggia già il flusso. Nei moduli di pagamento devono indicare documento e posizione del dato, con un esempio illustrativo contestuale (#link(<req:REQ-10>)[REQ-10]).],
@@ -451,7 +451,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 
 // Titolo breve: Amina Rahman (secondaria)
 
-==== Documento 02d: Persona e Use Case card (personaggio secondario) <doc:b:02d>
+==== Documento 02d: Persona & Use Case Card (personaggio secondario) <doc:b:02d>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
 
@@ -556,7 +556,7 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto della persona sul design]
 
-La mediazione linguistica asimmetrica e l'attenzione frammentata richiedono chiarezza semantica immediata e tolleranza all'interruzione nell'ambiente desktop:
+Amina deve capire subito i termini che spiega ai familiari e poter riprendere il lavoro al computer dopo un'interruzione.
 
 #list(
   [#strong[P-09]<req:P-09>: La terminologia clinica e burocratica essenziale su interfaccia desktop deve essere affiancata da definizioni in linguaggio semplice (Plain Language), con glosse, tooltip ed esempi applicativi concreti.],
@@ -566,7 +566,7 @@ La mediazione linguistica asimmetrica e l'attenzione frammentata richiedono chia
 
 #heading(level: 5, numbering: none, outlined: false)[Impatto del caso d'uso sul design]
 
-La gestione delegata su computer domestico condiviso esige resilienza di sessione e strumenti di coordinamento per il nucleo familiare:
+Sul computer condiviso di casa, chi agisce in delega deve poter riprendere la sessione e coordinarsi con gli altri familiari.
 
 #list(
   [#strong[U4-01]<req:U4-01>: Le interruzioni temporanee o la consultazione di aiuti testuali su schermo non devono provocare la perdita dei dati inseriti; al rientro deve essere segnalato con esattezza il passo raggiunto nel percorso di prenotazione desktop.],
@@ -577,7 +577,7 @@ La gestione delegata su computer domestico condiviso esige resilienza di session
 
 // --- Card 03 ----------------------------------------------------
 
-=== Documento 03: Scheda del cast <doc:b:03>
+=== Documento 03: Cast Card <doc:b:03>
 
 #heading(level: 4, numbering: none, outlined: false)[Gerarchia, relazioni e funzioni nel cast]
 

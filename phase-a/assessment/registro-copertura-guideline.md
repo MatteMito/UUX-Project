@@ -1,8 +1,8 @@
 # Registro di copertura delle linee guida
 
-Verifica documentale del 9 ottobre 2026. Fonte: `phase-a/assessment/phase-a-guideline-checklist.xlsx`, foglio `Guideline Checklist`. Tutte le 88 righe sono state lette per entrambi i tool. Questo censimento non è una nuova ispezione del prodotto; i giudizi e le note originali non sono stati modificati.
+La verifica documentale del 9 ottobre 2026 ha esaminato tutte le 88 righe per entrambi i servizi nel foglio `Guideline Checklist` di `phase-a/assessment/phase-a-guideline-checklist.xlsx`. Il registro si basa sull'ispezione già svolta e riporta i giudizi e le note originali.
 
-La griglia registra 64 criteri fuori copertura per CUPweb e 69 per MioDottore. Le note comuni riportano i prerequisiti di accesso. Quando la nota si ripete, la griglia non documenta il motivo per la singola schermata. I test preliminari hanno coperto solo i criteri pertinenti ai tre compiti.
+La griglia registra 64 criteri fuori copertura per CUPweb e 69 per MioDottore. Le note comuni riportano i prerequisiti di accesso. Le note ripetute non indicano il motivo dell'esclusione per ciascuna schermata. I test preliminari hanno coperto solo i criteri pertinenti ai tre compiti.
 
 | Tool | Celle sorgenti | Categoria / ID | Guideline | Motivo riportato nella griglia | Dettaglio documentale |
 |---|---|---|---|---|---|

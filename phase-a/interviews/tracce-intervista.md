@@ -2,7 +2,7 @@
 
 Tracce d’intervista per le Market Research card (Documenti 04a e 04b) del report.
 
-Per ciascuna intervista annotare: codice partecipante, data, durata, chi conduce, chi prende appunti, e recuperare almeno una citazione testuale per domanda quando possibile (per la sezione "citazioni" richiesta dalla checklist).
+Per ogni intervista annotare codice del partecipante, data, durata e nomi di chi conduce e di chi prende appunti. Quando possibile, raccogliere almeno una citazione testuale per domanda per la sezione "citazioni" richiesta dalla checklist.
 
 ---
 
@@ -30,7 +30,7 @@ Per ciascuna intervista annotare: codice partecipante, data, durata, chi conduce
 
 ## Traccia --- Segmento B (caregiver familiare, intermediario)
 
-**Obiettivo di ricerca:** capire il carico reale di mediazione digitale e cosa servirebbe per delegare gradualmente compiti al familiare assistito.
+**Obiettivo di ricerca:** Capire quanto impegno richiede aiutare il familiare a usare i servizi digitali e che cosa gli permetterebbe di assumersi alcuni compiti gradualmente.
 
 **Criteri di reclutamento:** 45-60 anni, gestisce/ha gestito prenotazioni sanitarie per un genitore o familiare anziano; anche colleghi, conoscenti o parenti disponibili, dichiarandolo onestamente nella card come da istruzioni del corso.
 
@@ -53,5 +53,5 @@ Per ciascuna intervista annotare: codice partecipante, data, durata, chi conduce
 ## Dopo l'intervista (per entrambi i segmenti)
 
 - Trascrivere entro 24h le citazioni più significative, segnalando quelle da poter riportare nel report (in forma anonima).
-- Annotare limiti/bias osservati (es. soggetto reclutato per vicinanza/disponibilità e non rappresentatività, presenza di un familiare durante l'intervista che potrebbe aver influenzato le risposte, ecc.) per la sezione "limiti e bias" della checklist.
+- Per la sezione "limiti e bias" della checklist, registrare i limiti osservati. Per esempio, indicare se il partecipante è stato scelto per vicinanza o disponibilità, oppure se la presenza di un familiare può aver influenzato le risposte.
 - Aggiornare il [tracker di reclutamento](../testing/tracker-reclutamento.md).

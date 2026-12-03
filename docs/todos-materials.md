@@ -20,7 +20,7 @@ Materiali di supporto disponibili: [fonti](../references/downloaded/), [tracce d
 - [x] Cast card con segmenti, contesto d’uso, scelte sul cast e alternative accantonate.
 - [x] Quattro Persona card con scenari, competenze e implicazioni per il design.
 
-Materiali di supporto disponibili: [workbook del cast](../phase-b/phase-b-personas-and-cast-v2.xlsx), [ritratti](../phase-b/portraits/), [grafici C&A](../phase-b/charts/) e [matrice di tracciabilità](requirements-traceability.html). La Team card resta nel Documento 01 della Fase A, secondo la scelta del gruppo.
+Materiali di supporto disponibili: [workbook del cast, revisione stilistica](../phase-b/phase-b-personas-and-cast-v2-revisione-stilistica.xlsx) ([versione v2 originale](../phase-b/phase-b-personas-and-cast-v2.xlsx)), [ritratti](../phase-b/portraits/), [grafici C&A](../phase-b/charts/) e [matrice di tracciabilità](requirements-traceability.html). La Team card resta nel Documento 01 della Fase A, secondo la scelta del gruppo.
 
 ## Fase C · Proposta progettuale (pp. 84–90 e 101)
 

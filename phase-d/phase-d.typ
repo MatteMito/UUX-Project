@@ -14,13 +14,13 @@
 
 #heading(level: 2, numbering: none)[5\. Valutazione del progetto]
 
-La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). In primo luogo, un'ispezione interna basata su Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) verifica la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità della suite di 19 wireframe (da WF-01 a WF-19). Successivamente, una valutazione di usabilità con cinque partecipanti (#link(<doc:d:03>)[Documento~03]) riprende metodi e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), e adatta i compiti alle funzionalità del prototipo. Il #link(<doc:d:04>)[Documento~04] sintetizza gli obiettivi raggiunti, analizza criticamente i problemi residui e formula le raccomandazioni conclusive.
+La Fase D valuta il redesign con un'ispezione e un test con utenti~#cite(<iso9241210_2019>). L'ispezione interna usa Cognitive Walkthrough con Action Analysis (#link(<doc:d:02a>)[Documento~02a]) e Heuristic Analysis (#link(<doc:d:02b>)[Documento~02b]) per verificare la coerenza logica, la navigabilità e l'aderenza ai principi di usabilità dei 19 wireframe (da WF-01 a WF-19). Segue il test di usabilità con cinque partecipanti (#link(<doc:d:03>)[Documento~03]). Il test riprende metodi e metriche della Fase A, compresa la scala SUS~#cite(<sauroSUS2011>), e adatta i compiti alle funzionalità del prototipo. Il #link(<doc:d:04>)[Documento~04] indica quali obiettivi sono stati raggiunti, discute i problemi residui e presenta le raccomandazioni.
 
 // --- Card 02a ----------------------------------------------------
 
 #heading(level: 3, numbering: none)[5.1 Ispezione]
 
-==== Documento 02a: Scheda di ispezione: Cognitive Walkthrough e Action Analysis <doc:d:02a>
+==== Documento 02a: Inspection Card (Cognitive Walkthrough e Action Analysis) <doc:d:02a>
 
 #heading(level: 5, numbering: none, outlined: false)[Impostazione dell'ispezione]
 
@@ -122,7 +122,7 @@ Nel percorso analizzato, i caratteri da digitare passano da almeno 31 a 4 e i cl
 
 // --- Card 02b ----------------------------------------------------
 
-==== Documento 02b: Scheda di ispezione: Heuristic Analysis e conformità del redesign <doc:d:02b>
+==== Documento 02b: Inspection Card (Heuristic Analysis e conformità del redesign) <doc:d:02b>
 
 #heading(level: 5, numbering: none, outlined: false)[Impostazione dell'ispezione euristica]
 
@@ -147,7 +147,7 @@ L'ispezione ha riguardato l'intera suite progettuale (19 schermate e 6 blueprint
 )],
 )
 
-I tre valutatori (Boscherini, Campedelli e Fuligni) hanno svolto la valutazione individuale in parallelo il 19 ottobre 2026 (90 minuti ciascuno) e hanno successivamente riconciliato i finding in una sessione congiunta il 20 ottobre.
+I tre valutatori (Boscherini, Campedelli e Fuligni) hanno svolto in parallelo le ispezioni individuali il 19 ottobre 2026 (90 minuti ciascuno). Il 20 ottobre hanno confrontato e consolidato i rilievi in una sessione congiunta.
 
 Nella scheda di ispezione il codice 1 indica un problema cosmetico e il codice 2 un problema minore.
 
@@ -188,7 +188,7 @@ La Tabella~#ref(<tab:d-heuristics-overview>, supplement: none) riporta i riscont
 
 #heading(level: 5, numbering: none, outlined: false)[Finding e punti di attenzione dell'Heuristic Analysis]
 
-La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) censisce i quattro punti di attenzione specifici individuati dall'ispezione esperta sulle schermate del redesign, classificati per euristica e gravità. A tutti i rilievi è stato assegnato un codice 1 o 2.
+La Tabella~#ref(<tab:d-heuristic-findings>, supplement: none) elenca i quattro problemi rilevati dai valutatori nelle schermate del redesign e li classifica per euristica e gravità. A tutti i rilievi è stato assegnato un codice 1 o 2.
 
 #figure(
   [#set text(size: 10pt)
@@ -223,13 +223,13 @@ Il riesame della griglia di Fase A (#link(<doc:a:05a>)[Documento~05a]) ha indivi
 
 #heading(level: 3, numbering: none)[5.2 Test con utenti]
 
-#heading(level: 4, numbering: none)[Documento 03: Scheda dei test con utenti sul redesign] <doc:d:03>
+#heading(level: 4, numbering: none)[Documento 03: Redesign User Testing Card] <doc:d:03>
 
 #heading(level: 5, numbering: none, outlined: false)[Protocollo di valutazione]
 
 #heading(level: 5, numbering: none, outlined: false)[Versione testata e pilot]
 
-La suite testata coincide con le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]), predisposta come prototipo interattivo e congelata prima della campagna: non è stata modificata durante lo svolgimento dei test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche la guida all’avviso di pagamento (WF-17), per osservare se la guida aiuta a individuare i dati sul bollettino (#link(<req:ID-13>)[ID-13]).
+Il prototipo interattivo usato nei test comprendeva le 19 schermate desktop (da WF-01 a WF-19, #link(<doc:c:04>)[Documento~04]). La versione è stata fissata prima delle sessioni e mantenuta per tutti i test. Il 21 ottobre un pilot interno di 22 minuti ha verificato transizioni e consegne e ha suggerito di far controllare ai partecipanti, dentro T1, anche la guida all’avviso di pagamento (WF-17), per osservare se la guida aiuta a individuare i dati sul bollettino (#link(<req:ID-13>)[ID-13]).
 
 #heading(level: 5, numbering: none, outlined: false)[Configurazione delle sessioni]
 
@@ -770,14 +770,14 @@ La Tabella~#ref(<tab:d-global-comparison>, supplement: none) riassume le metrich
 
 #heading(level: 5, numbering: none, outlined: false)[Problemi residui e curva d'urgenza]
 
-L'osservazione dei test utente ha rivelato quattro micro-criticità residue (da RES-01 a RES-04), nessuna delle quali ha impedito il completamento con successo dei compiti. Valutate con la matrice di Fase A (Tabella~#ref(<tab:a-13>, supplement: none): impatto e persistenza da 1 a 3, soglia di emergenza 5,5), tutte presentano una somma contenuta compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
+Nei test sono emersi quattro problemi residui (da RES-01 a RES-04). Nessuno ha impedito ai partecipanti di completare i compiti. La matrice di Fase A assegna da 1 a 3 punti per impatto e persistenza e fissa la soglia di emergenza a 5,5 (Tabella~#ref(<tab:a-13>, supplement: none)). Nei quattro casi, la somma è compresa tra 3,0 e 4,0 (Tabella~#ref(<tab:d-residual-urgency>, supplement: none)).
 
-La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D nel quadro complessivo dell'evoluzione del servizio rispetto alle 13 criticità censite in Fase A:
+La Figura~#ref(<fig:d-urgenza>, supplement: none) mette a confronto i rilievi di Fase D con le 13 criticità rilevate in Fase A.
 
 #list(
   [#strong[Criticità prioritarie di Fase A affrontate nel redesign:] gli otto problemi collocati sulla soglia o sopra di essa (ID-01, ID-02, ID-05, ID-08, ID-09, ID-10, ID-12, ID-13) hanno orientato le soluzioni del redesign. Nelle sessioni documentate sono stati completati 15 compiti su 15.],
   [#strong[Criticità secondarie di Fase A (differite a backlog):] i cinque problemi che in Fase A si attestavano al di sotto della soglia ordinaria di emergenza (ID-03, ID-04, ID-06, ID-07, ID-11) erano classificati «Prossima release» nella matrice. Il redesign interviene sull'impaginazione (ID-03), sul lessico e sul confronto tra i regimi (ID-04, WF-04) e sul recupero del punto raggiunto (ID-11, WF-19). Restano da verificare la compatibilità con le tecnologie assistive (ID-06) e l'uso da schermo piccolo della cronologia e della gestione degli appuntamenti (ID-07).],
-  [#strong[Problemi residui di Fase D:] i quattro rilievi emersi dai test (da RES-01 a RES-04) si collocano tutti ampiamente nella fascia ordinaria di non emergenza, a distanza di sicurezza dalla soglia critica di 5,5.],
+  [#strong[Problemi residui di Fase D:] i quattro rilievi emersi dai test (da RES-01 a RES-04) rientrano tutti nella fascia ordinaria, sotto la soglia di emergenza di 5,5.],
 )
 
 #block(width: 100%, breakable: false)[
@@ -817,11 +817,11 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) inserisce i rilievi di Fase D 
 
 #heading(level: 2, numbering: none)[6\. Conclusioni e raccomandazioni]
 
-#heading(level: 3, numbering: none)[Documento 04: Scheda conclusiva del progetto] <doc:d:04>
+#heading(level: 3, numbering: none)[Documento 04: Project Conclusion Card] <doc:d:04>
 
 #heading(level: 3, numbering: none, outlined: false)[Obiettivi iniziali e risultati raggiunti]
 
-HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di CUPweb nella prenotazione, nella disdetta e nella preparazione al pagamento da computer, sostenendo l'autonomia protetta dell'anziano cronico (Segmento A) e il coordinamento non sostitutivo del caregiver (Segmento B). La Tabella~#ref(<tab:d-goals-validation>, supplement: none) affianca gli indicatori di Fase A e gli obiettivi del redesign ai risultati misurati in Fase D (#link(<doc:d:03>)[Documento~03]).
+HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le difficoltà nell'uso di CUPweb da computer per prenotare, disdire e preparare il pagamento. L'obiettivo era aiutare gli anziani con patologie croniche (Segmento A) a mantenere la propria autonomia e permettere ai caregiver (Segmento B) di coordinare l'assistenza senza sostituirsi a loro. La Tabella~#ref(<tab:d-goals-validation>, supplement: none) affianca gli indicatori di Fase A e gli obiettivi del redesign ai risultati misurati in Fase D (#link(<doc:d:03>)[Documento~03]).
 
 #block(width: 100%, breakable: false)[
 #align(center)[
@@ -868,7 +868,7 @@ HPHP (#link(<doc:a:02>)[Documento~02]) mirava a ridurre le barriere digitali di 
 #list(
   [#strong[Meno attrito cognitivo e motorio:] PIN a 4 cifre valido 30 giorni, ricette pre-compilate dal Fascicolo (niente digitazione dell'NRE) e bersagli ampi per chi usa il mouse con tremore.],
   [#strong[Rassicurazione e reversibilità:] confronto dei costi prima della scelta, posto riservato per 15 minuti, modale senza sanzioni e 10 minuti di ripensamento dopo la disdetta.],
-  [#strong[Paradigma duale Co-pilota e delega:] lo schermo condiviso con cursore remoto del familiare (WF-07) sostiene l'autonomia assistita senza togliere il mouse all'anziano, e la delega formale (WF-15) copre i casi di esecuzione per conto di altri.],
+  [#strong[Co-pilota e delega:] lo schermo condiviso con cursore remoto del familiare (WF-07) sostiene l'autonomia assistita senza togliere il mouse all'anziano, e la delega formale (WF-15) copre i casi di esecuzione per conto di altri.],
 )
 
 #heading(level: 5, numbering: none, outlined: false)[Punti di debolezza e limiti]

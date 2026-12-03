@@ -1,6 +1,6 @@
 # HPHP — Help People Help People
 
-HPHP (Help People Help People) project for the Usability and User Experience Design course: UX research and redesign of CUPweb to support independent healthcare appointment booking and caregiver assistance.
+This Usability and User Experience Design course project studies how people use CUPweb. The redesign aims to help patients book healthcare appointments independently and caregivers assist them.
 
 ## Report and materials
 
@@ -15,6 +15,6 @@ HPHP (Help People Help People) project for the Usability and User Experience Des
 
 ## Build
 
-Run `make report` or `make pdf` with Typst 0.15 or later. On the first build Typst downloads `grape-suite:4.0.0` and its dependencies that are missing from its package cache. The build writes `hphp-project-report.pdf` to the repository root.
+Run `make report` or `make pdf` with Typst 0.15 or later. On the first build, Typst downloads `grape-suite:4.0.0` and any dependencies missing from its package cache. The build writes `hphp-project-report.pdf` to the repository root.
 
 Set `TYPST` to use a different compiler executable.
