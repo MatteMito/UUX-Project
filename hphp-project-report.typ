@@ -61,24 +61,6 @@
 #show table.cell: set par(first-line-indent: 0pt, leading: 0.65em)
 #set figure(gap: 0.65em)
 
-#heading(outlined: false, numbering: none)[Abstract]
-
-Il progetto #emph[Help People Help People] riprogetta la prenotazione e la
-disdetta online di prestazioni sanitarie su CUPweb, il portale della Regione
-Emilia-Romagna. Il pagamento è un percorso accessorio. Il redesign privilegia
-l'uso da computer e prevede un adattamento responsive secondario per smartphone.
-L'obiettivo è ridurre le barriere di accesso e permettere ai caregiver
-familiari di aiutare gli utenti anziani a mantenere la propria autonomia.
-
-Le interviste qualitative, l'ispezione con linee guida e i test preliminari
-di usabilità su CUPweb e MioDottore hanno orientato i requisiti, le personas,
-gli scenari, l'architettura dell'informazione e i 19 wireframe. La valutazione
-ha combinato un'ispezione interna e un test del prototipo con cinque
-partecipanti, che hanno completato 15 compiti su 15. Nei tre partecipanti
-valutati in entrambe le fasi, il SUS medio è passato da 39,17 a 84,17.
-L'elaborato presenta la ricerca e la valutazione del servizio, lo studio di
-fattibilità, la proposta progettuale e la valutazione del redesign.
-
 // Integrazione dei rami: A/B provengono da phase-b (main 9dd9364);
 // C/D dalla linea phase-c-start (prima del merge: b10d2d6).
 #pagebreak(weak: true)
