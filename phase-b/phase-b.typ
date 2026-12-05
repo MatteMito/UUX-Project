@@ -212,7 +212,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("../assets/portraits/persona-elena.jpeg", 400, 500, 390, 10, 0) #linebreak()
+#persona-portrait("../assets/portraits/persona-elena.jpeg", 1357, 1499, 1190, 84, 100) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  CAREGIVER A DISTANZA] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento B $dot$ Intermediaria]
 ]],
@@ -469,7 +469,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("../assets/portraits/persona-amina.jpeg", 1300, 1168, 630, 345, 18) #linebreak()
+#persona-portrait("../assets/portraits/persona-amina.jpeg", 819, 1024, 790, 15, 0) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  CAREGIVER CONVIVENTE] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento B $dot$ Intermediaria]
 ]],
