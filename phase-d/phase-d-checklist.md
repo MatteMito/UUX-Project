@@ -31,7 +31,7 @@ Per la consegna del gruppo, la Team card compare una sola volta nel Documento 01
 - [ ] Documentare il passaggio tra versione iniziale e versione post-ispezione.
 - [ ] Collegare ogni modifica della versione post-ispezione alla raccomandazione di Cognitive Walkthrough o Heuristic Analysis che l'ha originata.
 
-**Deliverable:** Inspection card nei Documenti 02a e 02b. I rilievi e le correzioni proposte sono nel report e negli [appunti di Fase C](../phase-c/wireframes/appunti-progettazione.md).
+**Deliverable:** Inspection card nei Documenti 02a e 02b. I rilievi e le correzioni proposte sono nel report e negli [appunti di Fase C](../artefatti/fase-c/scelte-design.md).
 
 ## 4. User testing del redesign
 

@@ -5,13 +5,12 @@ This Usability and User Experience Design course project studies how people use 
 ## Report and materials
 
 - `hphp-project-report.typ`: report entry point and configuration for the Grape Suite seminar paper template.
-- `phase-a/` through `phase-d/`: chapters, checklists and editable artifacts.
-- `appendices/phase-ab-evidence.typ`: supplementary traceability tables kept outside the main report.
-- `phase-a/`: assessment, interviews, preliminary user testing, evidence register and screenshots in dedicated folders.
-- `phase-b/portraits/` and `phase-b/charts/`: persona portraits and competency charts.
-- `assets/` and `references/`: report figures, bibliography and source copies.
-- `docs/`: project specifications, roadmap and task lists.
-- `hphp-project-report.pdf` and `requirements-traceability.html`: readable deliverables.
+- `phase-a/` through `phase-d/`: Typst chapters and phase checklists.
+- `artefatti/`: supplementary materials selected for submission.
+- `assets/`: report figures, including persona portraits and competency charts.
+- `references/`: bibliography and citation style. Downloaded source copies are kept locally.
+- `docs/`: course brief, project specifications and requirements traceability.
+- `hphp-project-report.pdf`: compiled report.
 
 ## Build
 

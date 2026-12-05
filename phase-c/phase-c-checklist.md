@@ -1,6 +1,6 @@
 # Phase C Checklist
 
-> Le spunte si basano sui [documenti 01–06 della Fase C](phase-c.typ), sui [blueprint](blueprints/), sui [wireframe](wireframes/), sulle [tavole Before/After](before-after/), sugli [appunti di progettazione](wireframes/appunti-progettazione.md) e sulla descrizione della suite testata in [Fase D](../phase-d/phase-d.typ).
+> Le spunte si basano sui [documenti 01–06 della Fase C](phase-c.typ), sui [blueprint](../artefatti/fase-c/blueprints/), sui [wireframe](../artefatti/fase-c/wireframes/), sulle [tavole Prima/Dopo](../artefatti/fase-c/prima-dopo/), sugli [appunti di progettazione](../artefatti/fase-c/scelte-design.md) e sulla descrizione della suite testata in [Fase D](../phase-d/phase-d.typ).
 
 Riferimento: [specifiche complete](../docs/specs.md).
 
@@ -87,7 +87,7 @@ Riferimento: [specifiche complete](../docs/specs.md).
 
 - [x] Spiegare come le personas hanno influenzato il design.
 - [x] Collegare le decisioni alle evidenze e ai requisiti.
-- [x] Documentare le alternative accantonate e le correzioni proposte negli [appunti di progettazione](wireframes/appunti-progettazione.md). La consegna del gruppo usa gli elaborati definitivi e la nota discorsiva.
+- [x] Documentare le alternative accantonate e le correzioni proposte negli [appunti di progettazione](../artefatti/fase-c/scelte-design.md). La consegna del gruppo usa gli elaborati definitivi e la nota discorsiva.
 - [x] Completare e rivedere la Design summary card per la consegna.
 - [x] Dichiarare il perimetro desktop, la copertura responsive secondaria e le scelte rinviate. Le verifiche di accessibilità e degli stati restano aperte nelle sezioni sopra.
 

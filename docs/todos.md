@@ -7,7 +7,7 @@ Le spunte attestano la presenza delle sezioni nel [report unico](../hphp-project
 - [x] **1.1 Business Purpose** — Team card e Client card con servizio, obiettivi e indicatori.
 - [x] **1.2 Segmentazione del target** — User Segmentation card con criteri e motivazione dei segmenti prioritari.
 - [x] **1.3 User Research** — Market Research card per i due segmenti, con fonti, interviste, analisi dei task e limiti del campione.
-- [x] **2.1 Expert Usability Review** — Assessment card 05a e 05b, con copertura dell’ispezione documentata nel [registro dei criteri](../phase-a/assessment/registro-copertura-guideline.md).
+- [x] **2.1 Expert Usability Review** — Assessment card 05a e 05b, con copertura dell’ispezione documentata nel registro dei criteri.
 - [x] **2.2 User Testing preliminare** — Card 06a e 06b, protocollo, schede individuali e risultati SUS.
 - [x] **Conclusioni e raccomandazioni** — Documento 07 con curva d’urgenza, evidenze, priorità e requisiti.
 - [ ] **Gradimento** — Il questionario è pronto. Non è stato somministrato durante i test preliminari.
@@ -33,7 +33,7 @@ La Team card compare una sola volta nel Documento 01 della Fase A, secondo la sc
 - [x] **4.4 Structure Blueprint** — Sei diagrammi di struttura e legenda.
 - [x] **4.5 Wireframes** — Diciannove schermate desktop.
 - [x] **Before/After** — Quattro confronti con il servizio esistente.
-- [x] **Design Card** — Documento 06 aggiornato, con collegamenti dalle personas alle schermate. Gli [appunti](../phase-c/wireframes/appunti-progettazione.md) riportano anche le alternative accantonate e le correzioni proposte.
+- [x] **Design Card** — Documento 06 aggiornato, con collegamenti dalle personas alle schermate. Gli [appunti](../artefatti/fase-c/scelte-design.md) riportano anche le alternative accantonate e le correzioni proposte.
 
 [Checklist Fase C](../phase-c/phase-c-checklist.md)
 

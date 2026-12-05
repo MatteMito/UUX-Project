@@ -39,7 +39,7 @@ Per la consegna del gruppo, la Team card compare una sola volta nel Documento 01
 - [x] Verificare che le personas suggeriscano scelte di design non ovvie.
 - [x] Diversificare il cast per genere, origine, lingua e struttura familiare quando tali differenze producono scenari e requisiti pertinenti.
 - [x] Evitare sia stereotipi sia variazioni puramente decorative: ogni personaggio deve avere storia, abitudini e conflitti specifici.
-- [x] Inserire i [ritratti delle personas](portraits/).
+- [x] Inserire i [ritratti delle personas](../assets/portraits/).
 
 ## 5. Competenze e abilità
 
@@ -83,7 +83,7 @@ Per ogni persona:
 
 - [x] Aggiornare e uniformare le quattro Persona card nel report e nel workbook.
 - [x] Rendere coerenti ruoli, segmenti, scenari, C\&A, requisiti e stato dell'evidenza.
-- [x] Conservare i [grafici C&A](charts/): quattro radar individuali, confronto delle competenze e radar sovrapposto del cast.
+- [x] Conservare i [grafici C&A](../assets/charts/): quattro radar individuali, confronto delle competenze e radar sovrapposto del cast.
 - [x] Usare la scala diretta nei radar: 1 vicino al centro e 5 verso il bordo esterno.
 - [x] Verificare formule e riferimenti del workbook.
 - [x] Compilare il PDF e controllare la leggibilità delle pagine della Fase B.
@@ -103,4 +103,4 @@ Per ogni persona:
 
 - [x] Specificare tre casi principali da computer e il caso responsive secondario di Amina.
 - [x] Esplicitare laptop familiare e supporto di Elena nello scenario co-pilota di Pina, mantenendo i punteggi C&A.
-- [x] Allineare testo e [workbook del cast](phase-b-personas-and-cast-v2.xlsx), preservando i diagrammi.
+- [x] Allineare testo e [workbook del cast](../artefatti/fase-b/personas-e-cast.xlsx), preservando i diagrammi.
