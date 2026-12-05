@@ -260,7 +260,7 @@ Il sesto diagramma (Figura~#ref(<fig:bp-06>, supplement: none)) illustra il modu
 )
 
 #figure(
-  [#image("../phase-c/blueprints/6-ServeAiuto?.png", width: 92%)],
+  [#image("../phase-c/blueprints/6-ServeAiuto.png", width: 92%)],
   kind: image,
   caption: [Blueprint 6: Struttura del modulo “Serve aiuto?” con recupero e generazione del codice Salva-Sessione, assistente testuale e Numero Verde.],
 ) <fig:bp-06>

@@ -81,5 +81,5 @@
 #bibliography(
   ("references/references.bib", "references/web-references.bib"),
   title: none,
-  style: "references/fonti.csl",
+  style: "references/references.csl",
 )

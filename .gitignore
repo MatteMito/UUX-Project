@@ -12,3 +12,6 @@
 
 # Generated PDF report
 /hphp-project-report.pdf
+
+# Local copies of reference sources
+/references/downloaded/
