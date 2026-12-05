@@ -1,6 +1,6 @@
 # HPHP · Checklist del report
 
-Le spunte attestano la presenza delle sezioni nel [report unico](../hphp-project-report.pdf). Gli allegati sono elencati nella [checklist dei materiali](todos-materials.md). Le verifiche ancora aperte sono distinte dalla stesura delle card.
+Le spunte attestano la presenza delle sezioni nel [report unico](../hphp-report.pdf). Gli allegati sono elencati nella [checklist dei materiali](todos-materials.md). Le verifiche ancora aperte sono distinte dalla stesura delle card.
 
 ## Fase A · Analisi etnografica e assessment
 

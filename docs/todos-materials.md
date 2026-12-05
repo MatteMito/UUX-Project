@@ -41,6 +41,6 @@ Gli originali delle sessioni e una copia navigabile del prototipo non risultano 
 
 ## Consegna (p. 100)
 
-- [x] [PDF unico](../hphp-project-report.pdf) con card A–D, tabelle quantitative e Before/After.
+- [x] [PDF unico](../hphp-report.pdf) con card A–D, tabelle quantitative e Before/After.
 - [ ] Assemblare la cartella di materiali supplementari con gli allegati selezionati per fase.
 - [ ] Preparare lo ZIP unico per Virtuale.

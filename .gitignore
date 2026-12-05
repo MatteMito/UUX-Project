@@ -10,8 +10,9 @@
 # Local editor configuration
 /.vscode/
 
-# Generated PDF report
-/hphp-project-report.pdf
+# Generated PDFs
+/hphp-report.pdf
+/team-card.pdf
 
 # Local copies of reference sources
 /references/downloaded/
