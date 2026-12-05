@@ -56,7 +56,7 @@ Le spunte sui test indicano quanto documentato nel report e nei materiali della 
 
 - [x] Selezionare il tool del cliente.
 - [x] Selezionare almeno un competitor o prodotto ispiratore.
-- [x] Conservare gli [screenshot dei sistemi](screenshots/). Le date di acquisizione delle schermate non sono documentate per tutte le immagini.
+- [x] Conservare gli [screenshot dei sistemi](../artefatti/fase-a/screenshots/). Le date di acquisizione delle schermate non sono documentate per tutte le immagini.
 - [x] Raccogliere e giustificare le guideline.
 - [x] Numerare le guideline.
 - [x] Esplorare i sistemi prima insieme e poi individualmente.
@@ -69,7 +69,7 @@ Le spunte sui test indicano quanto documentato nel report e nei materiali della 
 - [x] Per ogni problema indicare persistenza, impatto e frequenza quando supportati dai dati.
 - [x] Collegare ogni giudizio non conforme o parziale a un'evidenza.
 - [x] Includere i risultati quantitativi nella documentazione.
-- [x] Conservare il [workbook UserFocus](assessment/phase-a-guideline-checklist.xlsx) e gli screenshot. Il report include le schermate di riferimento.
+- [x] Conservare il [workbook UserFocus](../artefatti/fase-a/guidelines.xlsx) e gli screenshot. Il report include le schermate di riferimento.
 - [x] Distinguere i criteri fuori copertura dalle non conformità osservate.
 - [x] Verificare con soggetti reali gli elementi che richiedono autenticazione oppure documentarne esplicitamente il rinvio.
 
@@ -81,7 +81,7 @@ Le spunte sui test indicano quanto documentato nel report e nei materiali della 
 - [x] Scegliere discount o full usability testing.
 - [x] Definire Thinking Aloud, Bottom Line Data o una combinazione motivata.
 - [x] Definire metriche di successo, efficienza, efficacia, errori, learnability e soddisfazione.
-- [x] Preparare introduzione, [protocollo](testing/protocollo-test-utente.md), scheda dati e [questionario di gradimento](testing/questionario-gradimento.md).
+- [x] Preparare introduzione, [protocollo](../artefatti/fase-a/protocollo-test.md), scheda dati e modulo del questionario di gradimento.
 - [x] Reclutare 2-6 partecipanti reali pertinenti.
 - [x] Informare almeno due partecipanti che saranno ricontattati nella Fase D.
 - [x] Eseguire un test pilota.
@@ -95,7 +95,7 @@ Le spunte sui test indicano quanto documentato nel report e nei materiali della 
 - [x] Integrare i problemi con quelli dell'expert review.
 - [x] Costruire una curva d'urgenza con soglia motivata.
 - [x] Verificare separatamente la completezza della card del tool cliente e di quella del competitor.
-- [x] Riportare le dieci risposte SUS di ciascuna delle otto sessioni nel Documento 07 e nel [registro Excel](testing/risposte-sus.xlsx).
+- [x] Riportare le dieci risposte SUS di ciascuna delle otto sessioni nel Documento 07 e nel [registro Excel](../artefatti/fase-a/risposte-sus-test.xlsx).
 
 **Deliverable:** Preliminary User Testing card, card individuali, dati, SUS e curva d'urgenza.
 
@@ -130,7 +130,7 @@ Le spunte sui test indicano quanto documentato nel report e nei materiali della 
 Le spunte precedenti descrivono i contenuti predisposti; non sostituiscono la verifica delle fonti primarie.
 
 - [x] Allineare il tracker all'età riportata nell'intervista di Fatima (35 anni), esplicitando che il caso è fuori dalla fascia target 45–60.
-- [x] Documentare nel [registro di copertura](assessment/registro-copertura-guideline.md) i 64 criteri CUPweb e i 69 MioDottore fuori copertura, con i prerequisiti disponibili.
+- [x] Documentare nel registro di copertura della Fase A i 64 criteri CUPweb e i 69 MioDottore fuori copertura, con i prerequisiti disponibili.
 - [ ] Recuperare o localizzare le attestazioni individuali del consenso e i verbali originali; non risultano rintracciabili nel repository esaminato.
 - [ ] Recuperare o localizzare l'esportazione originale dei questionari SUS e riconciliarla con le risposte conservate.
 

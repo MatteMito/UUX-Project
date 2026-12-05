@@ -174,7 +174,7 @@ In modalità co-pilota, l’utente assistito mantiene il controllo del puntatore
 La legenda (Figura~#ref(<fig:bp-key>, supplement: none)) riassume la notazione grafica adottata nei diagrammi: il rettangolo rosso indica la pagina di atterraggio iniziale (#emph[Landing page]), quello azzurro il menù principale della Homepage, i rettangoli grigi le singole pagine (o un insieme di pagine se sovrapposti) e quelli bianchi con bordo nero i componenti o le azioni interne alla pagina. I riquadri tratteggiati identificano le funzioni globali di testata e la navigazione del piè di pagina, mentre il bordo arancione segnala gli elementi attivi durante l'operatività in delega; infine, la freccia indica il punto di accesso e le linee continue i legami di contenimento e navigazione.
 
 #figure(
-  [#image("../phase-c/blueprints/0-key.png", width: 50%)],
+  [#image("../artefatti/fase-c/blueprints/0-legenda.png", width: 50%)],
   kind: image,
   caption: [Legenda dei simboli adottati negli Structure Blueprints.],
 ) <fig:bp-key>
@@ -184,7 +184,7 @@ La legenda (Figura~#ref(<fig:bp-key>, supplement: none)) riassume la notazione g
 Il primo diagramma (Figura~#ref(<fig:bp-01>, supplement: none)) rappresenta la struttura generale del portale. All'ingresso l'utente incontra il bivio tra l'accesso rapido con PIN (per i dispositivi già registrati nei 30 giorni precedenti) e l'accesso con SPID o CIE. Entrambi i percorsi conducono al menù della Homepage, affiancato dalle funzioni globali (#emph[Chiedi a X] e regolazione della dimensione del testo), dal quale si diramano le sezioni principali (#emph[Prenota] con la scorciatoia di #emph[Prenotazione rapida], #emph[I miei appuntamenti] con l'accesso diretto ai #emph[Dettagli appuntamento], #emph[Ricette e prescrizioni], #emph[Deleghe]), le voci trasversali (#emph[Pagamento], #emph[Serve aiuto?] e #emph[Logout]) e la navigazione secondaria del piè di pagina (#emph[Cerca medico], #emph[Tempi di attesa], #emph[Privacy]).
 
 #figure(
-  [#image("../phase-c/blueprints/1-LoginHomePage.png", width: 95%)],
+  [#image("../artefatti/fase-c/blueprints/1-login-home-page.png", width: 95%)],
   kind: image,
   caption: [Blueprint 1: Accesso al portale (PIN vs SPID/CIE), struttura della Homepage e navigazione globale e di piè di pagina.],
 ) <fig:bp-01>
@@ -201,7 +201,7 @@ Il secondo diagramma (Figura~#ref(<fig:bp-02>, supplement: none)) modella il per
 I due rami convergono nella sequenza lineare composta da scelta della sede, scelta di data e ora, riepilogo e conferma finale della prenotazione. Dalla schermata di conferma si diramano cinque azioni: stampa del promemoria, invio via SMS, invio dei dettagli al caregiver, aggiunta al calendario e gestione del pagamento (paga ora online con stampa della ricevuta oppure scarica il bollettino).
 
 #figure(
-  [#image("../phase-c/blueprints/2-Prenotazione.png", width: 95%)],
+  [#image("../artefatti/fase-c/blueprints/2-prenotazione.png", width: 95%)],
   kind: image,
   caption: [Blueprint 2: Flusso di prenotazione guidata con o senza ricetta, scorciatoia di Prenotazione Rapida e azioni post-conferma.],
 ) <fig:bp-02>
@@ -218,7 +218,7 @@ Il terzo diagramma (Figura~#ref(<fig:bp-03>, supplement: none)) illustra la gest
 )
 
 #figure(
-  [#image("../phase-c/blueprints/3-Appuntamenti.png", width: 96%)],
+  [#image("../artefatti/fase-c/blueprints/3-appuntamenti.png", width: 96%)],
   kind: image,
   caption: [Blueprint 3: Flusso “I miei appuntamenti” con recupero disdetta, spostamento data e gestione del pagamento.],
 ) <fig:bp-03>
@@ -228,7 +228,7 @@ Il terzo diagramma (Figura~#ref(<fig:bp-03>, supplement: none)) illustra la gest
 Il quarto diagramma (Figura~#ref(<fig:bp-04>, supplement: none)) descrive la sezione dedicata alle prescrizioni mediche. L'elenco principale è suddiviso nelle due viste #emph[Ricette da prenotare] e #emph[Ricette passate]. Selezionando l'azione di prenotazione da una ricetta attiva, il sistema pre-carica i dati dell'impegnativa e immette l'utente direttamente nel passaggio di scelta del regime, proseguendo poi lungo il normale flusso di scelta della sede, data e ora, riepilogo, conferma e azioni successive.
 
 #figure(
-  [#image("../phase-c/blueprints/4-RicettePrescrizioni.png", width: 92%)],
+  [#image("../artefatti/fase-c/blueprints/4-ricette-prescrizioni.png", width: 92%)],
   kind: image,
   caption: [Blueprint 4: Sezione “Ricette e prescrizioni” con innesto diretto dalla prescrizione alla scelta del regime.],
 ) <fig:bp-04>
@@ -243,7 +243,7 @@ Il quinto diagramma (Figura~#ref(<fig:bp-05>, supplement: none)) rappresenta il 
 )
 
 #figure(
-  [#image("../phase-c/blueprints/5-Delega.png", width: 90%)],
+  [#image("../artefatti/fase-c/blueprints/5-delega.png", width: 90%)],
   kind: image,
   caption: [Blueprint 5: Sezione “Deleghe” articolata tra “Assistiti” (ingresso nel menù dell'assistito) e “Le mie deleghe”.],
 ) <fig:bp-05>
@@ -260,7 +260,7 @@ Il sesto diagramma (Figura~#ref(<fig:bp-06>, supplement: none)) illustra il modu
 )
 
 #figure(
-  [#image("../phase-c/blueprints/6-ServeAiuto?.png", width: 92%)],
+  [#image("../artefatti/fase-c/blueprints/6-serve-aiuto.png", width: 92%)],
   kind: image,
   caption: [Blueprint 6: Struttura del modulo “Serve aiuto?” con recupero e generazione del codice Salva-Sessione, assistente testuale e Numero Verde.],
 ) <fig:bp-06>
@@ -283,13 +283,13 @@ Le prime due schermate gestiscono l'ingresso nel portale e l'orientamento inizia
 )
 
 #figure(
-  [#image("../phase-c/wireframes/wf-01.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-01.png", width: 90%)],
   kind: image,
   caption: [WF-01: Gate di accesso al portale con ingresso rapido tramite PIN di 4 cifre affiancato all'accesso SPID/CIE.],
 ) <fig:wf-01>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-02.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-02.png", width: 90%)],
   kind: image,
   caption: [WF-02: Cruscotto iniziale con il prossimo appuntamento in evidenza, la prenotazione rapida e l'accesso al pagamento pagoPA.],
 ) <fig:wf-02>
@@ -310,49 +310,49 @@ Il percorso di prenotazione è scandito da uno stepper orizzontale a quattro pas
 )
 
 #figure(
-  [#image("../phase-c/wireframes/wf-03.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-03.png", width: 90%)],
   kind: image,
   caption: [WF-03: Passo 1 del wizard (#emph[Scelta prestazione]) con selezione delle ricette dal Fascicolo Sanitario o accesso senza ricetta.],
 ) <fig:wf-03>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-04.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-04.png", width: 90%)],
   kind: image,
   caption: [WF-04: Passo 2 del wizard (#emph[Canale e costi]) con confronto affiancato tra Servizio Sanitario Pubblico e Libera Professione.],
 ) <fig:wf-04>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-05.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-05.png", width: 90%)],
   kind: image,
   caption: [WF-05: Passo 3a del wizard (#emph[Sede e data]) con strutture ordinate per vicinanza, indicatori dei trasporti e mappa.],
 ) <fig:wf-05>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-06.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-06.png", width: 90%)],
   kind: image,
   caption: [WF-06: Passo 3b del wizard (#emph[Sede e data]) con calendario mensile e fasce orarie.],
 ) <fig:wf-06>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-07.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-07.png", width: 90%)],
   kind: image,
   caption: [WF-07: Modalità Co-pilota attiva con divisione dello schermo, cursore remoto del caregiver e pannello vocale con trascrizione.],
 ) <fig:wf-07>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-08.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-08.png", width: 90%)],
   kind: image,
   caption: [WF-08: Stato di recupero automatico nel caso in cui l'orario selezionato risulti appena occupato.],
 ) <fig:wf-08>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-09.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-09.png", width: 90%)],
   kind: image,
   caption: [WF-09: Passo 4 del wizard (#emph[Riepilogo]) con timer di riserva dell'orario per 15 minuti e scelta della modalità di pagamento.],
 ) <fig:wf-09>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-10.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-10.png", width: 90%)],
   kind: image,
   caption: [WF-10: Conferma della prenotazione con distribuzione multicanale del promemoria e opzioni di pagamento pagoPA.],
 ) <fig:wf-10>
@@ -369,25 +369,25 @@ Questo gruppo di schermate copre la consultazione delle visite prenotate, la pre
 )
 
 #figure(
-  [#image("../phase-c/wireframes/wf-11.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-11.png", width: 90%)],
   kind: image,
   caption: [WF-11: Sezione “I miei appuntamenti” con elenco delle visite in programma e stato del pagamento.],
 ) <fig:wf-11>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-12.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-12.png", width: 90%)],
   kind: image,
   caption: [WF-12: Dettaglio dell'appuntamento con preparazione, checklist dei documenti e separazione del comando di disdetta.],
 ) <fig:wf-12>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-13.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-13.png", width: 90%)],
   kind: image,
   caption: [WF-13: Finestra modale di conferma della cancellazione con indicazione di assenza di sanzioni per la disdetta con un anticipo di almeno due giorni lavorativi.],
 ) <fig:wf-13>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-14.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-14.png", width: 90%)],
   kind: image,
   caption: [WF-14: Stato post-disdetta con banner temporizzato di 10 minuti per annullare la cancellazione e recuperare l'appuntamento.],
 ) <fig:wf-14>
@@ -405,31 +405,31 @@ Le ultime cinque schermate completano le sezioni di gestione familiare, archivio
 )
 
 #figure(
-  [#image("../phase-c/wireframes/wf-15.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-15.png", width: 90%)],
   kind: image,
   caption: [WF-15: Sezione “Deleghe” vista dal profilo del caregiver con accesso alla gestione per conto dei familiari assistiti.],
 ) <fig:wf-15>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-16.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-16.png", width: 90%)],
   kind: image,
   caption: [WF-16: Sezione “Ricette e prescrizioni” con le impegnative elettroniche pronte da prenotare.],
 ) <fig:wf-16>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-17.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-17.png", width: 90%)],
   kind: image,
   caption: [WF-17: Pagamento pagoPA affiancato dalla guida visiva per individuare il codice avviso di 18 cifre e l'importo sul bollettino cartaceo.],
 ) <fig:wf-17>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-18.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-18.png", width: 90%)],
   kind: image,
   caption: [WF-18: Scheda “Scarica ricevuta di pagamento (RT)” per recuperare e stampare le ricevute pagoPA già saldate.],
 ) <fig:wf-18>
 
 #figure(
-  [#image("../phase-c/wireframes/wf-19.png", width: 90%)],
+  [#image("../artefatti/fase-c/wireframes/wf-19.png", width: 90%)],
   kind: image,
   caption: [WF-19: Pannello “Serve aiuto?” con generazione/ripresa del codice Salva-Sessione, Numero Verde e assistente testuale.],
 ) <fig:wf-19>
@@ -445,7 +445,7 @@ Le quattro tavole confrontano l’organizzazione delle informazioni e l’access
 L'attuale CUPweb si presenta con una home page testuale frammentata in silos amministrativi (#emph[Disdici], #emph[Prenota], #emph[Paga]) e richiede l'autenticazione SPID/CIE con OTP a ogni accesso. Il redesign HPHP introduce l'accesso rapido con PIN di 4 cifre (valido 30 giorni) e accoglie l'utente con un cruscotto orientato ai compiti: prossimo appuntamento in evidenza, pulsante primario di prenotazione, scorciatoia per l'ultima ricetta del medico e accesso diretto a pagoPA (Figura~#ref(<fig:comp-home>, supplement: none)).
 
 #figure(
-  [#image("../phase-c/before-after/before_after_home.png", width: 90%)],
+  [#image("../artefatti/fase-c/prima-dopo/prima-dopo-home.png", width: 90%)],
   kind: image,
   caption: [Accesso e orientamento. A sinistra, la pagina pubblica di CUPweb. A destra, il cruscotto HPHP dopo l’accesso (WF-02).],
 ) <fig:comp-home>
@@ -455,7 +455,7 @@ L'attuale CUPweb si presenta con una home page testuale frammentata in silos amm
 In CUPweb l'elenco delle ricette è subordinato al flusso di prenotazione specialistica, richiede l'inserimento manuale del codice NRE di 15 cifre o rimanda a portali esterni per consultare il Fascicolo Sanitario. In HPHP la sezione #emph[Ricette e prescrizioni] è integrata nella navigazione principale, sincronizza in automatico le impegnative del Fascicolo (suddivise tra #emph[Da prenotare] e #emph[Ricette passate]) con diciture comprensibili e consente di avviare la prenotazione con un clic (Figura~#ref(<fig:comp-ricette>, supplement: none)).
 
 #figure(
-  [#image("../phase-c/before-after/before_after_ricette.png", width: 90%)],
+  [#image("../artefatti/fase-c/prima-dopo/prima-dopo-ricette.png", width: 90%)],
   kind: image,
   caption: [Prescrizioni. A sinistra, l’elenco CUPweb senza ricette prenotabili. A destra, la sezione Ricette e prescrizioni di HPHP con ricette disponibili (WF-16).],
 ) <fig:comp-ricette>
@@ -465,7 +465,7 @@ In CUPweb l'elenco delle ricette è subordinato al flusso di prenotazione specia
 Il sistema originale separa visite attive e storico in voci distinte; la ricerca delle prestazioni passate è una tabella tecnica con filtri obbligatori per anno e AUSL ed etichette sanitarie complesse. Nel redesign HPHP l'archivio unificato #emph[I miei appuntamenti] raggruppa tutte le prenotazioni con le schede #emph[Visite in programma] e #emph[Visite passate], rendendo immediati lo stato del pagamento, le istruzioni di preparazione e la disdetta protetta (Figura~#ref(<fig:comp-appuntamenti>, supplement: none)).
 
 #figure(
-  [#image("../phase-c/before-after/before_after_appuntamenti.png", width: 90%)],
+  [#image("../artefatti/fase-c/prima-dopo/prima-dopo-appuntamenti.png", width: 90%)],
   kind: image,
   caption: [Appuntamenti. A sinistra, lo storico delle visite CUPweb. A destra, la scheda Visite in programma dell’archivio HPHP (WF-11).],
 ) <fig:comp-appuntamenti>
@@ -475,7 +475,7 @@ Il sistema originale separa visite attive e storico in voci distinte; la ricerca
 Il pagamento online e il recupero delle ricevute in CUPweb rinviano a un portale esterno privo di aiuto visivo per reperire i dati sul bollettino cartaceo. In HPHP il pagamento pagoPA (WF-17) e lo scaricamento delle ricevute (WF-18) sono integrati nativamente e corredati dalla guida visiva annotata #emph[Dove trovo i dati?], con richiami numerati per codice avviso di 18 cifre e importo, e verifica immediata della validità (Figura~#ref(<fig:comp-pagamento>, supplement: none)).
 
 #figure(
-  [#image("../phase-c/before-after/before_after_pagamento.png", width: 90%)],
+  [#image("../artefatti/fase-c/prima-dopo/prima-dopo-pagamento.png", width: 90%)],
   kind: image,
   caption: [Pagamento. A sinistra, il modulo di pagamento del portale esterno pagoOnline. A destra, il modulo di pagamento HPHP affiancato dalla guida visiva all’avviso (WF-17).],
 ) <fig:comp-pagamento>

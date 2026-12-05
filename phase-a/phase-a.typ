@@ -636,7 +636,7 @@ azioni pubbliche e quelle protette; le segnalazioni sull'uso autenticato
 restano distinte dall'ispezione diretta.
 
 #figure(
-  [#image("screenshots/cupweb-home.png", width: 85%)],
+  [#image("../artefatti/fase-a/screenshots/cupweb-home.png", width: 85%)],
   kind: image,
   caption: [Home page del servizio CUPweb],
 ) <fig:cupweb-home>
@@ -736,7 +736,7 @@ standard commerciali attuali (ricerca a faccette, card con foto,
 recensioni a stelle, iconografia chiara).
 
 #figure(
-  [#image("screenshots/miodottore-home.png", width: 85%)],
+  [#image("../artefatti/fase-a/screenshots/miodottore-home.png", width: 85%)],
   kind: image,
   caption: [Home page di MioDottore],
 ) <fig:miodottore-home>
@@ -1942,7 +1942,7 @@ alla prossima iterazione di design.
 ]
 
 #figure(
-  [#image("../assets/phase-a-impact-persistence.svg", width: 96%, alt: "Diagramma delle criticità da ID-01 a ID-13 per persistenza e impatto, con soglia a 5,5.")],
+  [#image("../assets/charts/impact-persistence.svg", width: 96%, alt: "Diagramma delle criticità da ID-01 a ID-13 per persistenza e impatto, con soglia a 5,5.")],
   kind: image,
   caption: [Distribuzione delle criticità per impatto e persistenza. Gli ID con punteggi uguali condividono il punto; i richiami neri collegano le etichette ai gruppi coincidenti.],
 ) <fig:urgenza>

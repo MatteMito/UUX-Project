@@ -84,7 +84,7 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("portraits/phase-b-persona-pina.jpeg", 415, 739, 320, 78, 130) #linebreak()
+#persona-portrait("../assets/portraits/persona-pina.jpeg", 415, 739, 320, 78, 130) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  PROTAGONISTA] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento A $dot$ Utente diretta]
 ]],
@@ -120,7 +120,7 @@ Pina conserva ricette dematerializzate (NRE), ricevute e promemoria nella “bus
 #grid(
   columns: (30%, 1fr), gutter: 9pt, align: (center + horizon, top),
   [#align(center)[
-#image("charts/phase-b-persona-pina-skills.png", width: 100%, height: 2.4cm, fit: "contain")
+#image("../assets/charts/persona-pina-skills.png", width: 100%, height: 2.4cm, fit: "contain")
 ]],
   [#[
 #set text(size: 10pt)
@@ -212,7 +212,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("portraits/phase-b-persona-elena.jpeg", 400, 500, 390, 10, 0) #linebreak()
+#persona-portrait("../assets/portraits/persona-elena.jpeg", 1357, 1499, 1190, 84, 100) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  CAREGIVER A DISTANZA] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento B $dot$ Intermediaria]
 ]],
@@ -248,7 +248,7 @@ Elena contrassegna gli appuntamenti della madre con un'etichetta rossa nel propr
 #grid(
   columns: (30%, 1fr), gutter: 9pt, align: (center + horizon, top),
   [#align(center)[
-#image("charts/phase-b-persona-elena-skills.png", width: 100%, height: 3.3cm, fit: "contain")
+#image("../assets/charts/persona-elena-skills.png", width: 100%, height: 3.3cm, fit: "contain")
 ]],
   [#[
 #set text(size: 10pt)
@@ -339,7 +339,7 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("portraits/phase-b-persona-renato.jpeg", 600, 800, 480, 0, 8) #linebreak()
+#persona-portrait("../assets/portraits/persona-renato.jpeg", 600, 800, 480, 0, 8) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  CONTROLLO] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento A $dot$ Utente diretto]
 ]],
@@ -375,7 +375,7 @@ Renato usa il PC desktop nello studio domestico o il tablet in soggiorno, tenend
 #grid(
   columns: (30%, 1fr), gutter: 9pt, align: (center + horizon, top),
   [#align(center)[
-#image("charts/phase-b-persona-renato-skills.png", width: 100%, height: 3.3cm, fit: "contain")
+#image("../assets/charts/persona-renato-skills.png", width: 100%, height: 3.3cm, fit: "contain")
 ]],
   [#[
 #set text(size: 10pt)
@@ -469,7 +469,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 #grid(
   columns: (24%, 1fr), gutter: 12pt, align: (top, top),
   [#align(center)[
-#persona-portrait("portraits/phase-b-persona-amina.jpeg", 1300, 1168, 630, 345, 18) #linebreak()
+#persona-portrait("../assets/portraits/persona-amina.jpeg", 819, 1024, 790, 15, 0) #linebreak()
 #[#set text(size: 10pt); #set text(weight: "bold"); #set text(fill: grape-purple);  CAREGIVER CONVIVENTE] #linebreak()
 #[#set text(size: 8pt); #set text(weight: "bold"); #set text(fill: luma(90));  Segmento B $dot$ Intermediaria]
 ]],
@@ -505,7 +505,7 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 #grid(
   columns: (30%, 1fr), gutter: 9pt, align: (center + horizon, top),
   [#align(center)[
-#image("charts/phase-b-persona-amina-skills.png", width: 100%, height: 2.5cm, fit: "contain")
+#image("../assets/charts/persona-amina-skills.png", width: 100%, height: 2.5cm, fit: "contain")
 ]],
   [#[
 #set text(size: 10pt)
@@ -589,8 +589,8 @@ Sul computer condiviso di casa, chi agisce in delega deve poter riprendere la se
 )
 
 #align(center)[
-  #image("charts/phase-b-personas-comparison.png", width: 72%) \
-  #image("charts/phase-b-personas-overlay.png", width: 68%)
+  #image("../assets/charts/personas-comparison.png", width: 72%) \
+  #image("../assets/charts/personas-overlay.png", width: 68%)
 ]
 
 La visualizzazione comparativa sintetizza le sei dimensioni C&A del cast su scala diretta 1-5 (1 al centro, 5 al perimetro esterno). La sovrapposizione evidenzia la complementarietà dei profili: l'area interna copre l'alta fragilità di Pina, mentre le estensioni di Elena (tecnica), Renato (linguistica e dominio) e Amina (motivazione) coprono gli estremi dell'esperienza d'uso senza ridondanze.

@@ -808,7 +808,7 @@ La Figura~#ref(<fig:d-urgenza>, supplement: none) mette a confronto i rilievi di
 ]
 
 #figure(
-  [#image("../assets/phase-d-urgency-comparison.svg", width: 96%, alt: "Impatto e persistenza delle criticità prioritarie e secondarie di Fase A e dei rilievi di Fase D, con soglia a 5,5.")],
+  [#image("../assets/charts/urgency-comparison.svg", width: 96%, alt: "Impatto e persistenza delle criticità prioritarie e secondarie di Fase A e dei rilievi di Fase D, con soglia a 5,5.")],
   kind: image,
   caption: [Curva d'urgenza comparata. Le otto criticità prioritarie sono rappresentate con i valori assegnati in Fase A. Le cinque criticità secondarie di Fase A e i quattro rilievi di Fase D (da RES-01 a RES-04) si collocano sotto la soglia di 5,5.],
 ) <fig:d-urgenza>
