@@ -590,8 +590,7 @@ Le analisi di CUPweb e MioDottore adottano la griglia di usabilità web~#cite(<u
 #strong[Nome del servizio.] CUPweb (web application, www.cupweb.it), Regione
 Emilia-Romagna.
 
-#strong[Piattaforme.] Web Application fruibile tramite browser web da personal computer
-(desktop) e da dispositivi mobili (smartphone/tablet). L’attuale
+#strong[Piattaforme.] Applicazione web accessibile da computer, smartphone e tablet. L’attuale
 implementazione presenta una responsività fortemente limitata su schermi
 piccoli (layout desktop miniaturizzato non ottimizzato per touch screen).
 Queste osservazioni descrivono il servizio attuale; nel redesign, i vincoli

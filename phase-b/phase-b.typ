@@ -19,7 +19,7 @@
 
 #set heading(numbering: none)
 
-La Fase B (#emph[Feasibility Study]) usa le evidenze qualitative ed empiriche della Fase A per definire profili e competenze del cast di personas. Gli scenari descrivono come queste personas agirebbero in situazioni d'uso realistiche. Da profili e scenari si ricavano implicazioni progettuali e requisiti cumulativi per le fasi successive.
+La Fase B usa le evidenze qualitative ed empiriche della Fase A per definire profili e competenze del cast di personas. Gli scenari descrivono come queste personas agirebbero in situazioni d'uso realistiche. Da profili e scenari si ricavano implicazioni progettuali e requisiti cumulativi per le fasi successive.
 
 #heading(level: 2, numbering: none)[3\. Studio di fattibilità]
 
@@ -54,8 +54,6 @@ Gli scenari applicano le modalità co-pilota e delega completa alla prenotazione
 
 #strong[Pina] è la protagonista. Il suo profilo guida i requisiti di accessibilità su PC, tra cui il contrasto visivo, i bersagli di puntamento ampi e percorsi senza vicoli ciechi. Le due figure secondarie assistono in condizioni diverse. #strong[Elena] usa il PC d'ufficio e aiuta a distanza. #strong[Amina] convive con l'assistita e usa un portatile condiviso. La sua storia migratoria, le diverse competenze linguistiche in famiglia e l'uso discontinuo del PC incidono sul compito. Il personaggio aggiuntivo, #strong[Renato], ha priorità inferiore e serve a verificare se la semplificazione rischia di rallentare o limitare un anziano più competente, o di apparirgli paternalistica. Usa una postazione fissa a grande schermo.
 
-#pagebreak(weak: true)
-
 // --- Card 02a ----------------------------------------------------
 
 // Titolo breve: Giuseppina “Pina” Ferretti (protagonista)
@@ -76,9 +74,9 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
   radius: 7pt,
   stroke: 0.65pt + grape-purple.lighten(75%),
   fill: grape-purple.lighten(98%),
-  breakable: false,
+  breakable: true,
 )[
-// Keep the persona profile, quotation, and skill overview within one card.
+// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -147,8 +145,6 @@ Pina conserva ricette dematerializzate (NRE), ricevute e promemoria nella “bus
 )
 ]
 
-#pagebreak(weak: true)
-
 // Titolo breve: Scenario e obiettivo
 
 #heading(level: 5, numbering: none, outlined: false)[Scenario: la visita diabetologica di controllo e il timore dell'errore irreversibile]
@@ -188,8 +184,6 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
   [#strong[U1-02]<req:U1-02>: Prima dell'abbandono, un errore a monitor deve indicare con chiarezza causa, modalità di recupero e canali di assistenza in linguaggio naturale, senza azzerare i campi già compilati nel modulo web.],
 )
 
-#pagebreak(weak: true)
-
 // --- Card 02b ----------------------------------------------------
 
 // Titolo breve: Elena Ferretti (secondaria)
@@ -204,9 +198,9 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
   radius: 7pt,
   stroke: 0.65pt + grape-purple.lighten(75%),
   fill: grape-purple.lighten(98%),
-  breakable: false,
+  breakable: true,
 )[
-// Keep the persona profile, quotation, and skill overview within one card.
+// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -275,8 +269,6 @@ Elena contrassegna gli appuntamenti della madre con un'etichetta rossa nel propr
 )
 ]
 
-#pagebreak(weak: true)
-
 // Titolo breve: Scenario e obiettivo
 
 #heading(level: 5, numbering: none, outlined: false)[Scenario: la disdetta urgente durante la chiusura delle paghe]
@@ -315,8 +307,6 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
   [#strong[U2-02]<req:U2-02>: L'aggiornamento di stato deve essere in tempo reale e generare notifiche concordate verso entrambi i soggetti (SMS/notifica all'assistito e al delegato), riducendo l'ansia e la necessità di telefonate di verifica post-operazione.],
 )
 
-#pagebreak(weak: true)
-
 // --- Card 02c ----------------------------------------------------
 
 // Titolo breve: Renato Bellini (aggiuntivo)
@@ -331,9 +321,9 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
   radius: 7pt,
   stroke: 0.65pt + grape-purple.lighten(75%),
   fill: grape-purple.lighten(98%),
-  breakable: false,
+  breakable: true,
 )[
-// Keep the persona profile, quotation, and skill overview within one card.
+// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -402,8 +392,6 @@ Renato usa il PC desktop nello studio domestico o il tablet in soggiorno, tenend
 )
 ]
 
-#pagebreak(weak: true)
-
 // Titolo breve: Scenario e obiettivo
 
 #heading(level: 5, numbering: none, outlined: false)[Scenario: il controllo oculistico e il dilemma delle tariffe poco chiare]
@@ -445,8 +433,6 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
   [#strong[U3-02]<req:U3-02>: Prima della convalida definitiva, una schermata di riepilogo ben organizzata deve evidenziare con chiarezza prestazione, medico, presidio, data, regime contrattuale e costo effettivo.],
 )
 
-#pagebreak(weak: true)
-
 // --- Card 02d ----------------------------------------------------
 
 // Titolo breve: Amina Rahman (secondaria)
@@ -461,9 +447,9 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
   radius: 7pt,
   stroke: 0.65pt + grape-purple.lighten(75%),
   fill: grape-purple.lighten(98%),
-  breakable: false,
+  breakable: true,
 )[
-// Keep the persona profile, quotation, and skill overview within one card.
+// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -532,8 +518,6 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 )
 ]
 
-#pagebreak(weak: true)
-
 // Titolo breve: Scenario e obiettivo
 
 #heading(level: 5, numbering: none, outlined: false)[Scenario: la fisioterapia all'alba e l'ostacolo del gergo amministrativo]
@@ -572,8 +556,6 @@ Sul computer condiviso di casa, chi agisce in delega deve poter riprendere la se
   [#strong[U4-01]<req:U4-01>: Le interruzioni temporanee o la consultazione di aiuti testuali su schermo non devono provocare la perdita dei dati inseriti; al rientro deve essere segnalato con esattezza il passo raggiunto nel percorso di prenotazione desktop.],
   [#strong[U4-02]<req:U4-02>: L'esito finale della procedura desktop deve produrre un riepilogo sintetico facilmente stampabile e condivisibile sui canali ordinari di messaggistica/email, attestando lo stato concluso dell'operazione per prevenire prenotazioni doppie tra familiari.],
 )
-
-#pagebreak(weak: true)
 
 // --- Card 03 ----------------------------------------------------
 
