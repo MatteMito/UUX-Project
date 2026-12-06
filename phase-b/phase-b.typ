@@ -64,6 +64,7 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
 
 #heading(level: 3, numbering: none)[3.3 Personas]
 
+#block(breakable: false)[
 ==== Documento 02a: Persona & Use Case Card (protagonista) <doc:b:02a>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
@@ -76,7 +77,6 @@ Gli scenari riguardano la prenotazione ricorrente di Pina, la disdetta in delega
   fill: grape-purple.lighten(98%),
   breakable: true,
 )[
-// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -144,6 +144,7 @@ Pina conserva ricette dematerializzate (NRE), ricevute e promemoria nella “bus
 ]],
 )
 ]
+]
 
 // Titolo breve: Scenario e obiettivo
 
@@ -188,6 +189,7 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
 
 // Titolo breve: Elena Ferretti (secondaria)
 
+#block(breakable: false)[
 ==== Documento 02b: Persona & Use Case Card (personaggio secondario) <doc:b:02b>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
@@ -200,7 +202,6 @@ La gestione di controlli clinici ricorrenti richiede continuità di contesto e s
   fill: grape-purple.lighten(98%),
   breakable: true,
 )[
-// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -268,6 +269,7 @@ Elena contrassegna gli appuntamenti della madre con un'etichetta rossa nel propr
 ]],
 )
 ]
+]
 
 // Titolo breve: Scenario e obiettivo
 
@@ -311,6 +313,7 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
 
 // Titolo breve: Renato Bellini (aggiuntivo)
 
+#block(breakable: false)[
 ==== Documento 02c: Persona & Use Case Card (personaggio aggiuntivo) <doc:b:02c>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
@@ -323,7 +326,6 @@ Elena usa la delega completa per disdire l'appuntamento di Pina quando ha poco t
   fill: grape-purple.lighten(98%),
   breakable: true,
 )[
-// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -391,6 +393,7 @@ Renato usa il PC desktop nello studio domestico o il tablet in soggiorno, tenend
 ]],
 )
 ]
+]
 
 // Titolo breve: Scenario e obiettivo
 
@@ -437,6 +440,7 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
 
 // Titolo breve: Amina Rahman (secondaria)
 
+#block(breakable: false)[
 ==== Documento 02d: Persona & Use Case Card (personaggio secondario) <doc:b:02d>
 
 #heading(level: 5, numbering: none, outlined: false)[Profilo e competenze]
@@ -449,7 +453,6 @@ Il caso d'uso richiede di confrontare analiticamente le alternative e verificarl
   fill: grape-purple.lighten(98%),
   breakable: true,
 )[
-// Allow the card to continue across a page boundary.
 #set text(size: 10.5pt)
 #set par(leading: 0.73em, spacing: 1.02em, justify: false)
 #grid(
@@ -516,6 +519,7 @@ Amina coordina visite e terapie per la suocera Nasima con un calendario murale b
 )
 ]],
 )
+]
 ]
 
 // Titolo breve: Scenario e obiettivo
