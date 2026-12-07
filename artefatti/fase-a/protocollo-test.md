@@ -4,11 +4,11 @@ Il protocollo vale per entrambi i test, quello di CUPweb (06a) e quello di MioDo
 
 ## 1. Prima della sessione
 
-- [ ] Verificare che il soggetto rientri nel segmento A o B.
-- [ ] Preparare account demo/test (dove possibile) così da non toccare dati sanitari reali del soggetto.
-- [ ] Tenere pronto un dispositivo del team con la stessa configurazione, da usare se il partecipante preferisce non usare il proprio.
-- [ ] Stampare: questo protocollo, scheda dati, questionario di gradimento; avere pronto il link al modulo Google SUS del corso.
-- [ ] Assegnare i ruoli: un conduttore (parla col soggetto), un osservatore (prende note sulla scheda dati).
+- Verificare che il soggetto rientri nel segmento A o B.
+- Preparare account demo/test (dove possibile) così da non toccare dati sanitari reali del soggetto.
+- Tenere pronto un dispositivo del team con la stessa configurazione, da usare se il partecipante preferisce non usare il proprio.
+- Stampare: questo protocollo, scheda dati, questionario di gradimento; avere pronto il link al modulo Google SUS del corso.
+- Assegnare i ruoli: un conduttore (parla col soggetto), un osservatore (prende note sulla scheda dati).
 
 Chiarire inoltre:
 
@@ -46,7 +46,7 @@ Non suggerire dove cliccare. Se in un compito Thinking Aloud il partecipante res
 Prima delle sessioni con i partecipanti, svolgere **un pilot** con una persona disponibile, anche se il profilo non coincide del tutto con il target. Verificare che i compiti si capiscano, che la durata complessiva sia ragionevole e che si riesca a compilare la scheda durante la sessione.
 
 - Data pilot: 21/09/2026
-- Modifiche apportate dopo il pilot: dry run interno al team (un membro nel ruolo di partecipante, un secondo come conduttore/osservatore) su CUPweb; ha portato a consolidare 7 regole operative (conduttore non suggerisce il percorso, richieste di aiuto spontanee annotate prima di aiutare, intervento minimo consentito solo su blocco totale, tempi registrati al netto delle interruzioni, errori/esitazioni/richieste di rassicurazione come eventi distinti, nessuna azione reale di prenotazione/disdetta, citazioni testuali separate dall'interpretazione).
+- Modifiche apportate dopo il pilot: dry run interno al team (un membro nel ruolo di partecipante, un secondo come conduttore/osservatore) su CUPweb; ha portato a consolidare 6 regole operative: (1) formulare le consegne come obiettivi, senza indicare il percorso; (2) annotare le richieste di aiuto prima di intervenire, con assistenza minima solo in caso di blocco totale; (3) misurare il tempo fino all'obiettivo o all'abbandono, registrando a parte le interruzioni esterne; (4) distinguere errori di navigazione, esitazioni e richieste di rassicurazione; (5) nessuna azione reale di prenotazione o disdetta (account demo o stop prima della conferma); (6) citazioni brevi, separate dall'interpretazione.
 
 ## 4. Dopo i task --- questionari
 

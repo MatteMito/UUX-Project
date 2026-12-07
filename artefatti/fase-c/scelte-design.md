@@ -16,7 +16,7 @@
 ## Verifica e scelte rinviate
 
 - Nel pilot abbiamo esteso il primo compito alla consultazione guidata del bollettino pagoPA. Volevamo osservare se chi prenota riesce a trovare sull’avviso i dati richiesti. La guida visiva e il recupero della ricevuta sono due passaggi distinti nel flusso. [Pagamento assistito](wireframes/wf-17.png) · [Ricevute](wireframes/wf-18.png)
-- La ricerca a testo libero e un maggiore dettaglio sulle tariffe accessorie erano sotto la soglia di priorità della valutazione iniziale, quindi le abbiamo rinviate. Il percorso mantiene il confronto fra i due regimi e la guida al pagamento.
+- Le criticità sotto la soglia di priorità della Fase A (ID-03, ID-04, ID-06, ID-07, ID-11) erano classificate «Prossima release». Il redesign interviene comunque sull’impaginazione (ID-03), sul lessico e sul confronto tra i regimi (ID-04) e sul recupero del punto raggiunto (ID-11). Abbiamo rinviato la compatibilità con le tecnologie assistive (ID-06) e l’uso della cronologia e della gestione degli appuntamenti su schermo piccolo (ID-07).
 - Dopo i test abbiamo annotato tre correzioni per le schermate: distinguere l’etichetta di prossimità dai pulsanti, indicare quando parte l’SMS di disdetta e rendere la disdetta più facile da trovare nella scheda della visita. La vista compatta delle deleghe è rimasta tra gli sviluppi futuri per chi assiste più familiari.
 
-Riferimenti: [cast e scenari](../../phase-b/phase-b.typ), [scheda di progettazione e confronto prima/dopo](../../phase-c/phase-c.typ), [pilot, rilievi e raccomandazioni](../../phase-d/phase-d.typ).
+Riferimenti nel report PDF: cast e scenari (Fase B), scheda di progettazione e confronto prima/dopo (Fase C), pilot, rilievi e raccomandazioni (Fase D).
