@@ -18,7 +18,7 @@ La progettazione è partita dagli obiettivi degli utenti emersi nelle Fasi A e B
   [#strong[Scope Plane:] definisce il perimetro funzionale del portale, affiancando alla navigazione autonoma due modalità di supporto familiare: la #emph[modalità co-pilota] (collaborazione sincrona a distanza) e la #emph[modalità delega] (gestione asincrona per conto dell'assistito).],
   [#strong[Structure Plane:] organizza l'architettura dell'informazione per compiti e descrive i flussi di interazione in sei blueprint di struttura.],
   [#strong[Skeleton Plane:] definisce la gerarchia spaziale e i componenti di navigazione nei diciannove wireframe per computer desktop.],
-  [#strong[Surface Plane:] applica una codifica cromatica coerente, controlli di leggibilità del testo e un linguaggio chiaro privo di burocratismi (#emph[Plain Language]).],
+  [#strong[Surface Plane:] applica una codifica cromatica coerente, controlli di leggibilità del testo e un linguaggio chiaro privo di burocratismi.],
 )
 
 L'architettura combina un approccio #strong[top-down], che deriva le macro-aree del portale dagli obiettivi degli utenti e dal principio di #emph[empowerment non sostitutivo] dell'anziano, con un approccio #strong[bottom-up], che parte dai documenti e dati reali del dominio sanitario (impegnative del Fascicolo Sanitario Elettronico, agende CUP, esenzioni, avvisi pagoPA e deleghe) per ricomporli in flussi lineari pre-compilati.
@@ -75,7 +75,7 @@ L'interfaccia segue tre linee guida comunicative costanti:
   [#strong[Rispetto dell'autonomia:] tono istituzionale ma accogliente, che guida l'utente senza colpevolizzarlo in caso di imprevisti e mantiene in capo all'anziano il controllo finale delle scelte.],
 )
 
-Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale web per personal computer (Desktop PC)], affidando l’uso nativo su smartphone all’applicazione regionale #emph[ER Salute] (richiamata nella schermata iniziale del portale) e mantenendo una struttura modulare adattabile in modalità responsive secondaria. Lo schermo desktop consente agli utenti anziani di leggere caratteri ampi, usare il mouse su bersagli stabili, tenere i documenti cartacei affiancati sulla scrivania e visualizzare in un'unica schermata confronti tariffari, mappe e pannello co-pilota.
+Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale web per computer], affidando l’uso nativo su smartphone all’applicazione regionale #emph[ER Salute] (richiamata nella schermata iniziale del portale) e mantenendo una struttura modulare adattabile in modalità responsive secondaria. Lo schermo desktop consente agli utenti anziani di leggere caratteri ampi, usare il mouse su bersagli stabili, tenere i documenti cartacei affiancati sulla scrivania e visualizzare in un'unica schermata confronti tariffari, mappe e pannello co-pilota.
 
 // --- Card 02 ----------------------------------------------------
 
@@ -85,7 +85,7 @@ Il progetto si concentra sulla riprogettazione di #strong[CUPweb come portale we
 
 L'analisi di Fase A ha evidenziato che la principale barriera di CUPweb deriva dalla frammentazione del servizio tra portali separati (prenotazione, Fascicolo Sanitario Elettronico, pagamento) e dalla suddivisione iniziale in quattro silos amministrativi (#emph[specialistica], #emph[esami di laboratorio], #emph[sanità pubblica], #emph[medicina dello sport]) che costringono il cittadino a conoscere la struttura burocratica dell'ente (#link(<req:ID-02>)[ID-02], #link(<req:ID-05>)[ID-05]).
 
-Per superare questa impostazione, la nuova architettura dell'informazione adotta un modello #strong[orientato ai compiti (#emph[Task-Driven])] basato su una sintesi tra approccio top-down (articolazione delle sezioni di primo livello secondo gli obiettivi reali del cittadino) e bottom-up (aggregazione di ricette elettroniche, esenzioni, distanze chilometriche, fermate dei mezzi pubblici e avvisi di pagamento nei punti decisionali opportuni). L'utente non deve più classificare a priori la propria prestazione: avvia la prenotazione da un unico punto di accesso, seleziona la ricetta già sincronizzata dal Fascicolo Sanitario (o procede senza ricetta) e confronta in modo trasparente canale pubblico e libera professione.
+Per superare questa impostazione, la nuova architettura dell'informazione adotta un modello #strong[orientato ai compiti] basato su una sintesi tra approccio top-down (articolazione delle sezioni di primo livello secondo gli obiettivi reali del cittadino) e bottom-up (aggregazione di ricette elettroniche, esenzioni, distanze chilometriche, fermate dei mezzi pubblici e avvisi di pagamento nei punti decisionali opportuni). L'utente non deve più classificare a priori la propria prestazione: avvia la prenotazione da un unico punto di accesso, seleziona la ricetta già sincronizzata dal Fascicolo Sanitario (o procede senza ricetta) e confronta in modo trasparente canale pubblico e libera professione.
 
 #heading(level: 4, numbering: none, outlined: false)[Organizzazione e sistema di etichettatura]
 
@@ -115,8 +115,8 @@ Le componenti dell'architettura dell'informazione sono organizzate in quattro gr
 #list(
   [#strong[Barra di navigazione globale e testata istituzionale:] menu orizzontale persistente a 5 sezioni con contatori numerici per gli appuntamenti in programma e le ricette da prenotare, affiancato in testata dal selettore di dimensione del testo a due livelli (#emph[normale] e #emph[ingrandito]), dall'indicatore del profilo attivo e dal comando di uscita;],
   [#strong[Widget “Il tuo prossimo appuntamento” e scorciatoia “Prenotazione rapida”:] posizionati nel cruscotto della Home page, mettono in primo piano la visita imminente (con accesso diretto alle indicazioni di preparazione e al padiglione) e permettono ai pazienti cronici di avviare con un solo clic la prenotazione dell'ultima ricetta emessa dal medico;],
-  [#strong[Filo d'Arianna (#emph[breadcrumb]) e Stepper orizzontale a 4 passi:] il breadcrumb sopra il titolo di pagina mantiene sempre esplicita la posizione corrente nella gerarchia, mentre nel flusso di prenotazione uno stepper numerato scandisce visivamente i passaggi completati (spunta verde), lo step attivo e quelli successivi, offrendo sempre un collegamento esplicito per tornare al passo precedente senza perdere le selezioni effettuate;],
-  [#strong[Navigazione secondaria a schede (#emph[tab]) e piè di pagina:] le viste di elenco e di servizio utilizzano tab ad alto contrasto per separare gli stati operativi (#emph[Visite in programma] / #emph[Visite passate]\; #emph[Da prenotare] / #emph[Ricette passate]\; #emph[Chi assisto] / #emph[Le mie deleghe]\; #emph[Paga un nuovo avviso] / #emph[Scarica ricevuta di pagamento]), mentre il footer mantiene accessibili in ogni pagina i collegamenti a #emph[Cerca Medico / Pediatra (SSR)], #emph[Tempi di attesa regionali] e #emph[Privacy].],
+  [#strong[Filo d'Arianna e Stepper orizzontale a 4 passi:] il filo d’Arianna sopra il titolo di pagina mantiene sempre esplicita la posizione corrente nella gerarchia, mentre nel flusso di prenotazione uno stepper numerato scandisce visivamente i passaggi completati (spunta verde), lo step attivo e quelli successivi, offrendo sempre un collegamento esplicito per tornare al passo precedente senza perdere le selezioni effettuate;],
+  [#strong[Navigazione secondaria a schede e piè di pagina:] le viste di elenco e di servizio utilizzano schede ad alto contrasto per separare gli stati operativi (#emph[Visite in programma] / #emph[Visite passate]\; #emph[Da prenotare] / #emph[Ricette passate]\; #emph[Chi assisto] / #emph[Le mie deleghe]\; #emph[Paga un nuovo avviso] / #emph[Scarica ricevuta di pagamento]), mentre il footer mantiene accessibili in ogni pagina i collegamenti a #emph[Cerca Medico / Pediatra (SSR)], #emph[Tempi di attesa regionali] e #emph[Privacy].],
 )
 
 #heading(level: 4, numbering: none, outlined: false)[Search Aids (Supporti alla ricerca e al filtraggio)]
@@ -171,7 +171,7 @@ In modalità co-pilota, l’utente assistito mantiene il controllo del puntatore
 
 #heading(level: 4, numbering: none, outlined: false)[Legenda dei Blueprint]
 
-La legenda (Figura~#ref(<fig:bp-key>, supplement: none)) riassume la notazione grafica adottata nei diagrammi: il rettangolo rosso indica la pagina di atterraggio iniziale (#emph[Landing page]), quello azzurro il menù principale della Homepage, i rettangoli grigi le singole pagine (o un insieme di pagine se sovrapposti) e quelli bianchi con bordo nero i componenti o le azioni interne alla pagina. I riquadri tratteggiati identificano le funzioni globali di testata e la navigazione del piè di pagina, mentre il bordo arancione segnala gli elementi attivi durante l'operatività in delega; infine, la freccia indica il punto di accesso e le linee continue i legami di contenimento e navigazione.
+La legenda (Figura~#ref(<fig:bp-key>, supplement: none)) riassume la notazione grafica adottata nei diagrammi: il rettangolo rosso indica la pagina di atterraggio iniziale, quello azzurro il menù principale della Homepage, i rettangoli grigi le singole pagine (o un insieme di pagine se sovrapposti) e quelli bianchi con bordo nero i componenti o le azioni interne alla pagina. I riquadri tratteggiati identificano le funzioni globali di testata e la navigazione del piè di pagina, mentre il bordo arancione segnala gli elementi attivi durante l'operatività in delega; infine, la freccia indica il punto di accesso e le linee continue i legami di contenimento e navigazione.
 
 #figure(
   [#image("../artefatti/fase-c/blueprints/0-legenda.png", width: 50%)],
@@ -228,7 +228,7 @@ Il terzo diagramma (Figura~#ref(<fig:bp-03>, supplement: none)) illustra la gest
 Il quarto diagramma (Figura~#ref(<fig:bp-04>, supplement: none)) descrive la sezione dedicata alle prescrizioni mediche. L'elenco principale è suddiviso nelle due viste #emph[Ricette da prenotare] e #emph[Ricette passate]. Selezionando l'azione di prenotazione da una ricetta attiva, il sistema pre-carica i dati dell'impegnativa e immette l'utente direttamente nel passaggio di scelta del regime, proseguendo poi lungo il normale flusso di scelta della sede, data e ora, riepilogo, conferma e azioni successive.
 
 #figure(
-  [#image("../artefatti/fase-c/blueprints/4-ricette-prescrizioni.png", width: 92%)],
+  [#image("../artefatti/fase-c/blueprints/4-ricette-prescrizioni.png", width: 82%)],
   kind: image,
   caption: [Blueprint 4: Sezione “Ricette e prescrizioni” con innesto diretto dalla prescrizione alla scelta del regime.],
 ) <fig:bp-04>
@@ -243,7 +243,7 @@ Il quinto diagramma (Figura~#ref(<fig:bp-05>, supplement: none)) rappresenta il 
 )
 
 #figure(
-  [#image("../artefatti/fase-c/blueprints/5-delega.png", width: 90%)],
+  [#image("../artefatti/fase-c/blueprints/5-delega.png", width: 82%)],
   kind: image,
   caption: [Blueprint 5: Sezione “Deleghe” articolata tra “Assistiti” (ingresso nel menù dell'assistito) e “Le mie deleghe”.],
 ) <fig:bp-05>

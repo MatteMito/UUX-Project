@@ -314,7 +314,7 @@ Il campione comprende cinque persone. Carla B., Silvia F. e Giorgio M. hanno par
 ]
 ]
 
-#heading(level: 5, numbering: none, outlined: false)[Schede dati individuali (Test Data Card 1-5)]
+#heading(level: 5, numbering: none, outlined: false)[Schede dati individuali 1–5]
 
 Ogni scheda riporta le osservazioni per task, le citazioni, gli esiti quantitativi e le 10 risposte SUS con il punteggio finale. Nelle tabelle SUS, Σ è la somma dei contributi.
 
